@@ -1,0 +1,91 @@
+---
+title: "Dental social medicine, class 14: written assignment — preparation tasks"
+author: "Kostadin Kostadinov"
+date: "2026-11-28"
+lang: "en"
+description: "Five preparation tasks with model answers for the communication-skills assignment: criteria, problem statements, alternative approaches, dialogue writing and self-assessment."
+categories: ["English", "Social Medicine", "Communication", "Dental Medicine", "2026/2027"]
+title-meta: "Dental social medicine, class 14: written assignment — preparation tasks"
+author-meta: "Kostadin Kostadinov"
+date-meta: "2026-11-28"
+---
+
+[Slides (PDF)](../2026-2027-classes/dental-socmed-14-en.pdf) · [Assignment handout (PDF)](../2026-2027-classes/dental-socmed-14-en-assignment.pdf) · [15-minute reading](../15-minute-learning/dental-social-medicine-written-assignment-en.qmd)
+
+## How to work
+
+These are **preparation tasks** for the assignment, not the assignment itself; use **75 minutes**: **10 + 15 + 15 + 15 + 20 minutes**. They use situations that are *not* on the assignment case list, so that your graded text remains your own.
+
+## Task 1. Read the criteria — 10 minutes
+
+For each official criterion (structure and logic; originality; depth of analysis/reflection), write one sentence describing what a one-point answer contains and one describing what loses the point.
+
+::: {.callout-note collapse="true" title="Model answer: the three points"}
+
+*Structure and logic.* Earns: headings in a logical order (option 1) or a complete consultation from opening to closing (option 2), with the alternative following from the problem identified. Loses: retelling the case, jumping between ideas, conclusions that do not follow.
+
+*Originality.* Earns: your own reasoning and wording, concrete sentences a dentist could say, a personal perspective. Loses: generic lists of rules, reproduced model texts or another student's work.
+
+*Depth.* Earns: explaining why the behaviour failed, applying named principles to this patient, linking legal and ethical duties, reflecting on your own difficulty. Loses: naming techniques without using them; blaming only one person; no reflection.
+
+:::
+
+## Task 2. Write a problem statement — 15 minutes
+
+A dentist tells a patient with severe gagging: “Just breathe through your nose and stop making a fuss,” and continues taking an impression. The patient vomits and refuses to return. Write the **Problem found** and **Consequences** sections (6–8 sentences).
+
+::: {.callout-note collapse="true" title="Model answer: mechanism, not just description"}
+
+*Problem found.* The dentist treated a physiological and often anxiety-related reflex as a matter of willpower. The patient's distress was dismissed (“stop making a fuss”) instead of explored, and no control was offered: no explanation beforehand, no stop signal, no break. The dentist did not ask about previous experience with impressions or about what helps the patient. The procedure continued despite visible distress, so the patient experienced loss of control and humiliation.
+
+*Consequences.* Immediate: vomiting, an unusable impression, a repeated procedure. For the patient: increased fear of the next visit and avoidance of necessary treatment. For the clinic: a lost patient, possible complaint, wasted time and materials. The relationship is damaged because the patient has learned that his signals are ignored.
+
+:::
+
+## Task 3. Write the alternative approach — 15 minutes
+
+Continue Task 2: write the **Analysis and alternative approach** section with at least three named techniques and the exact words the dentist could use.
+
+::: {.callout-note collapse="true" title="Model answer: show the technique in words"}
+
+Before starting, the dentist should ask: “Have you had impressions taken before? Is there anything that makes it difficult for you?” (ideas, concerns, expectations). If the patient mentions gagging: “That's a very common reflex, and it's not your fault [understanding]. We'll do it together and you can stop me at any time by raising your hand [supporting, control].”
+
+The dentist explains in two chunks what will happen and how long the tray will stay in (“about two minutes”), with practical measures: an upright position, a smaller tray, breathing through the nose with a demonstration, distraction. During the procedure, a calm commentary and honouring the stop signal. After a break, the dentist checks: “What helped and what didn't?” If gagging is severe, an alternative technique or referral is discussed.
+
+The principles: respond to emotion before information (NURSE), give control, explain in chunks, and respect the patient's dignity (dental code, Art. 11(1)).
+
+:::
+
+## Task 4. Write the opening of an option 2 dialogue — 15 minutes
+
+Procedure: **fissure sealing** in a 9-year-old, with the parent present. Write the first eight lines of the dialogue, labelling techniques in brackets. The child must express a fear and the parent a question about cost or necessity.
+
+::: {.callout-note collapse="true" title="Model answer: one possible opening"}
+
+**Dentist:** Hi Maria, I'm Dr Ivanova. Today we're going to look after your back teeth. What do you know about why we're here? [ask first] \
+**Child:** Mum said you'll put something on my teeth. Will you use the drill? [fear] \
+**Dentist:** Good question. No drill today. We'll paint a special coating on the grooves of your back teeth, like a raincoat that keeps the germs out. Let me show you on your finger first. [tell–show–do, plain language] \
+**Parent:** Is it really necessary? Her teeth look fine. And is it covered? \
+**Dentist:** They do look healthy, and we want to keep them that way: the deep grooves on new back teeth are where cavities most often start, and sealing them helps prevent that. Let me explain the cost and how it is covered before we decide. [information, options and costs — dental code, Art. 15(1)] \
+**Parent:** All right. \
+**Dentist:** Maria, if you want me to stop at any time, raise your left hand like this. Can you show me? [control, check] \
+**Child:** (raises hand) \
+**Dentist:** Perfect. You've got it. [specific praise]
+
+Consent for a 9-year-old is given by the parent (Health Act, Art. 87(4)); the child is informed and asked to cooperate.
+
+:::
+
+## Task 5. Assess a sample paragraph — 20 minutes
+
+Score this paragraph against the three criteria and rewrite it to earn all three points:
+
+> “The dentist was not empathetic. Communication is very important in dentistry. The dentist should use active listening and empathy and explain everything to the patient. Then the patient will be happy and come back.”
+
+::: {.callout-note collapse="true" title="Model answer: from slogans to analysis"}
+
+*Assessment.* Structure: weak — no headings, no link between problem and solution. Originality: weak — general statements that fit any case. Depth: absent — no mechanism, no named technique applied, no reflection. Probably 0 points.
+
+*Rewrite (for a case of dismissed questions before implant surgery).* “The central problem was that the dentist closed down the patient's question about pain instead of exploring it, so her anxiety remained and she was not prepared for normal post-operative swelling. An alternative would be to respond first to her fear — ‘It sounds as if you're worried this will hurt; that's understandable’ — and then explain in two chunks what she will feel during and after the surgery, which signs are normal and which require a call. Because implant placement is a surgical intervention, this information and her consent must also be in writing (Health Act, Art. 89(1)). A teach-back question — ‘What would you expect to see on the second day?’ — would show whether she had understood. Reflecting on this case, I realise that reassurance can feel kind to the dentist while leaving the patient alone with her uncertainty.”
+
+:::

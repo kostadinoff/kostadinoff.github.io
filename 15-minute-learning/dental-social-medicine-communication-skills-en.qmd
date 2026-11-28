@@ -1,0 +1,63 @@
+---
+title: "Communication skills in dental practice: structure, empathy, consent and difficult conversations"
+author: "Kostadin Kostadinov"
+date: "2026-11-28"
+lang: "en"
+description: "Preparation for dental social medicine class 12: Calgary–Cambridge, teach-back, shared decision making, NURSE, motivational interviewing, dental anxiety, children, consent, refusal, bad news, language barriers, aggression, complaints and team communication."
+categories: ["English", "Social Medicine", "Communication", "Dental Medicine", "2026/2027"]
+title-meta: "Communication skills in dental practice: structure, empathy, consent and difficult conversations"
+author-meta: "Kostadin Kostadinov"
+date-meta: "2026-11-28"
+---
+
+[Slides (PDF)](../2026-2027-classes/dental-socmed-12-en.pdf) · [Student tasks](../learning-tasks/dental-social-medicine-communication-skills-en.qmd)
+
+Set aside **15 minutes** to read. The [five student tasks](../learning-tasks/dental-social-medicine-communication-skills-en.qmd) offer a 75-minute practical route after the reading; the deck has its own 90-minute schedule.
+
+## Why communication is a clinical skill
+
+A 45-year-old woman asks whether her implant surgery will hurt. The dentist answers: “It's okay, everything will be fine, there is no need for so many questions”, and no written consent is obtained. Afterwards she has marked swelling and pain, decides that something went wrong, stops attending and posts a negative review. The surgery may have been technically correct; the communication was not. Nobody told her what is normal after implant surgery, so she interpreted expected swelling as an error.
+
+Good communication produces an accurate history and medication list, a plan the patient understands and accepts, consent that is genuinely informed, adherence to instructions and less anxiety. A literature review describes good dentist–patient communication as clear, correct, concise, complete and cohesive: [Ho et al., 2024, DOI: 10.2147/PPA.S465221](https://doi.org/10.2147/PPA.S465221). In general practice, clinician empathy has been associated with higher satisfaction and lower patient anxiety: [Derksen et al., 2013, DOI: 10.3399/bjgp13X660814](https://doi.org/10.3399/bjgp13X660814). Most of this evidence is observational; communication is necessary for good care, not a substitute for it.
+
+The duty is also legal. The Bulgarian **Health Act** gives every patient the right to clear and accessible information about their health and treatment methods, in accessible language (Art. 86(1), items 7–8), and requires information to be given in a timely manner and in an appropriate volume and form, enabling free choice of treatment (Art. 88(2)). The **dental ethics code** lists what must be explained before treatment: investigations, the proposed treatment and all reasonable alternatives with their risks and approximate cost, duration, expected results with and without treatment, and how costs are covered (Art. 15(1)). Treatment may not start before this and informed consent (Art. 15(2)).
+
+The dental chair adds its own barriers: the patient lies back with a light in the face, cannot speak with instruments in the mouth, sees little of the dentist's face behind a mask and cannot see the procedure. Explain while the patient is upright, agree a stop signal and announce sensations before they happen.
+
+## A structure for the consultation
+
+The **Calgary–Cambridge guide** divides the consultation into five tasks — initiating the session, gathering information, physical examination, explanation and planning, closing — with two tasks running throughout: providing structure and building the relationship ([Kurtz et al., 2003, DOI: 10.1097/00001888-200308000-00011](https://doi.org/10.1097/00001888-200308000-00011)).
+
+Gather information from **open to closed**: “Tell me about the pain” before “Is it worse with cold?”. Ask about **ideas, concerns and expectations (ICE)**: what the patient thinks is wrong, what worries them most and what they hope for today. Use encouraging, reflecting and summarising to show that you have listened.
+
+Explain with **ask–tell–ask** and **chunk and check**: find out what the patient knows, give one piece of information, pause and check. Replace jargon (“periapical lesion”) with plain words (“an infection at the tip of the root”) and show radiographs or models.
+
+**Teach-back** checks understanding: “So that I know I explained it clearly, can you tell me in your own words what you will avoid today?” It tests the explanation, not the patient. A systematic review found that teach-back improved outcomes in 19 of 20 heterogeneous studies: [Talevski et al., 2020, DOI: 10.1371/journal.pone.0231350](https://doi.org/10.1371/journal.pone.0231350). “Do you understand?” almost always receives “yes”.
+
+**Shared decision making** has three steps: choice talk (there is a choice), option talk (options including doing nothing, with benefits, harms and costs) and decision talk (preferences and decision): [Elwyn et al., 2012, DOI: 10.1007/s11606-012-2077-6](https://doi.org/10.1007/s11606-012-2077-6). This is the core of the consent conversation required by Health Act Art. 88(1). For surgical, invasive and other higher-risk methods, information and consent must be written (Art. 89(1)); the dental code also requires written consent for complex or expensive treatment (Art. 15(3)).
+
+## Empathy and motivation
+
+Fear or anger makes information harder to take in. The **NURSE** statements — Naming, Understanding, Respecting, Supporting, Exploring — offer a short empathic response before explanation: “It sounds as if you are worried about the injection… After a painful experience as a child, that makes sense” ([Back et al., 2005, DOI: 10.3322/canjclin.55.3.164](https://doi.org/10.3322/canjclin.55.3.164)).
+
+**Motivational interviewing** is a collaborative, person-centred way of guiding that elicits the patient's own reasons for change ([Miller & Rollnick, 2009, DOI: 10.1017/S1352465809005128](https://doi.org/10.1017/S1352465809005128)). Its core skills are open questions, affirmations, reflections and summaries (OARS). A review for general dental practice found positive effects in all five randomised trials it included, although the evidence base is small: [Kay et al., 2016, DOI: 10.1038/sj.bdj.2016.952](https://doi.org/10.1038/sj.bdj.2016.952). Compare “Looks like you haven't seen a toothbrush in a long time!” with elicit–provide–elicit: “What have you noticed about your teeth? … May I tell you what I see? … How does that sound to you?” Shame drives avoidance; respect for dignity is also a code duty (Art. 11(1)).
+
+## Dental anxiety, children and parents
+
+Dental fear is common. A meta-analysis of 31 population-based studies (72,577 adults) estimated dental fear and anxiety at 15.3% (95% CI 10.2–21.2), high fear at 12.4% and severe fear at 3.3%: [Silveira et al., 2021, DOI: 10.1016/j.jdent.2021.103632](https://doi.org/10.1016/j.jdent.2021.103632). In children and adolescents, 50 studies gave a pooled 23.9% (20.4–27.3), highest in preschoolers: [Grisolia et al., 2021, DOI: 10.1111/ipd.12712](https://doi.org/10.1111/ipd.12712). Estimates depend on the scale. The **Modified Dental Anxiety Scale** has five questions scored 5–25; 19 or more indicates high anxiety ([Humphris et al., 2009, DOI: 10.1186/1472-6831-9-20](https://doi.org/10.1186/1472-6831-9-20)).
+
+With anxious adults: ask what exactly frightens them, give control (stop signal, breaks), explain every step, describe sensations honestly and never promise “it won't hurt at all”. Severe anxiety or phobia may need referral; cognitive-behavioural therapy has the strongest evidence among treatments: [Gordon et al., 2013, DOI: 10.1016/j.janxdis.2013.04.002](https://doi.org/10.1016/j.janxdis.2013.04.002).
+
+With children use **tell–show–do**, specific praise, distraction and non-threatening words while answering their questions honestly, and speak to the child directly ([Roberts et al., 2010, DOI: 10.1007/BF03262738](https://doi.org/10.1007/BF03262738)). Agree the plan with the parent and give the parent a helpful role. Under the Health Act, consent for a child under 14 is given by a parent or guardian; for a 14–17-year-old both the minor and a parent or curator consent; from 16, parental consent is not needed for consultations and preventive examinations specified by ordinance (Art. 87).
+
+## Difficult conversations
+
+- **Refusal.** Explore reasons, explain consequences and alternatives, respect the decision of a capable adult (Health Act, Art. 90(1)), record it with the patient's signature or, if they will not sign, with the dentist's and a witness's (Art. 90(2)–(3)), and keep the door open (Art. 90(5)).
+- **Bad news.** SPIKES — Setting, Perception, Invitation, Knowledge, Emotions, Strategy and summary — structures, for example, the need to biopsy a suspicious lesion ([Baile et al., 2000, DOI: 10.1634/theoncologist.5-4-302](https://doi.org/10.1634/theoncologist.5-4-302)). A patient may decline information about the disease and prognosis or planned activities and their risks, unless their condition endangers others, and this is recorded in writing (Health Act, Art. 92(2)–(3)); declining information is not refusing referral or treatment.
+- **Language barrier.** Use a professional interpreter, not a child; speak to the patient; short sentences, pictures, translated written instructions and teach-back. Professional interpreters are associated with fewer errors and better comprehension: [Karliner et al., 2007, DOI: 10.1111/j.1475-6773.2006.00629.x](https://doi.org/10.1111/j.1475-6773.2006.00629.x).
+- **Aggression.** Safety first, then a calm voice, acknowledgement, clear limits and a concrete way forward. The code allows declining care when trust is absent (Art. 11(3)) but keeps the emergency duty (Art. 13).
+- **Complaints.** Listen, acknowledge, apologise for the experience, establish facts, explain and follow up. If a patient announces a complaint, the dentist must make every reasonable effort to resolve it on the spot (code, Art. 15(4)); disparaging colleagues is prohibited (Arts 17–18).
+- **Withheld information.** Normalise disclosure (“Many people take blood thinners…”) and make the medication check a routine before every invasive procedure, documented in the record (Art. 25(1)).
+- **Team communication.** SBAR — Situation, Background, Assessment, Recommendation — structures handovers ([Haig et al., 2006, DOI: 10.1016/S1553-7250(06)32022-3](https://doi.org/10.1016/S1553-7250(06)32022-3)). A recorded allergy must be visible and override any “standard protocol”.
+
+Communication skills can be learned: a Cochrane review of 76 studies concluded that training may improve overall skills and empathy, mainly in expert-rated assessments and with low-quality evidence ([Gilligan et al., 2021, DOI: 10.1002/14651858.CD012418.pub2](https://doi.org/10.1002/14651858.CD012418.pub2)). The next class practises them in role plays.

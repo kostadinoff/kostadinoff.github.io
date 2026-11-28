@@ -1647,6 +1647,120 @@ window.TEACHING_DATA = {
                       "href": "learning-tasks/dental-social-medicine-stress-burnout-en.html"
                     }
                   ]
+                },
+                {
+                  "title": "Class 12 · Communication skills in dental practice",
+                  "description": "The Calgary–Cambridge consultation; ideas, concerns and expectations; chunk and check, teach-back and shared decision making; NURSE and motivational interviewing; dental anxiety, children and parents; consent and refusal under the Health Act and the dental code; SPIKES, language barriers, aggressive patients, complaints, withheld information and SBAR in the dental team.",
+                  "tags": [
+                    "communication",
+                    "informed consent",
+                    "dental anxiety",
+                    "empathy"
+                  ],
+                  "date": "2026-11-28",
+                  "version": "1.0",
+                  "files": [
+                    {
+                      "label": "Slides (PDF)",
+                      "href": "2026-2027-classes/dental-socmed-12-en.pdf",
+                      "kind": "pdf"
+                    }
+                  ],
+                  "links": [
+                    {
+                      "label": "15-minute reading",
+                      "href": "15-minute-learning/dental-social-medicine-communication-skills-en.html"
+                    },
+                    {
+                      "label": "Student tasks",
+                      "href": "learning-tasks/dental-social-medicine-communication-skills-en.html"
+                    }
+                  ]
+                },
+                {
+                  "title": "Class 13 · Role plays in dental communication",
+                  "description": "Ground rules for safe simulation; dentist, patient and observer roles in rotating trios; a Calgary–Cambridge observer checklist; feedback with advocacy and inquiry; eight dental scenarios built from the department's cases (anxiety and consent, shame and motivation, post-extraction instructions, an undisclosed anticoagulant, a child and parent, a language barrier, an angry patient, a suspicious lesion and refusal); an SBAR exercise and a structured debrief.",
+                  "tags": [
+                    "role play",
+                    "communication",
+                    "simulation",
+                    "feedback"
+                  ],
+                  "date": "2026-11-28",
+                  "version": "1.0",
+                  "files": [
+                    {
+                      "label": "Slides (PDF)",
+                      "href": "2026-2027-classes/dental-socmed-13-en.pdf",
+                      "kind": "pdf"
+                    }
+                  ],
+                  "links": [
+                    {
+                      "label": "15-minute reading",
+                      "href": "15-minute-learning/dental-social-medicine-role-plays-en.html"
+                    },
+                    {
+                      "label": "Student tasks",
+                      "href": "learning-tasks/dental-social-medicine-role-plays-en.html"
+                    }
+                  ]
+                },
+                {
+                  "title": "Class 14 · Individual written assignment: challenging dentist–patient communication",
+                  "description": "The department's communication-skills assignment: two options (analysis of a clinical communication situation, or an educational dentist–patient dialogue), up to two pages, three criteria of one point each; the case list, worked examples and a self-check. Written individually in class.",
+                  "tags": [
+                    "assignment",
+                    "communication",
+                    "case analysis"
+                  ],
+                  "date": "2026-11-28",
+                  "version": "1.0",
+                  "files": [
+                    {
+                      "label": "Slides (PDF)",
+                      "href": "2026-2027-classes/dental-socmed-14-en.pdf",
+                      "kind": "pdf"
+                    }
+                  ],
+                  "links": [
+                    {
+                      "label": "15-minute reading",
+                      "href": "15-minute-learning/dental-social-medicine-written-assignment-en.html"
+                    },
+                    {
+                      "label": "Student tasks",
+                      "href": "learning-tasks/dental-social-medicine-written-assignment-en.html"
+                    }
+                  ]
+                },
+                {
+                  "title": "Class 15 · Seminar: review and exam preparation",
+                  "description": "Structure and scoring of the SMME examination and how the assignments count; how to write a full-mark short answer; review of classes 8–14 (research methods, literature review, ethical principles, stress and burnout, communication); practice open questions with model answers and multiple-choice questions.",
+                  "tags": [
+                    "seminar",
+                    "revision",
+                    "exam preparation"
+                  ],
+                  "date": "2026-11-28",
+                  "version": "1.0",
+                  "files": [
+                    {
+                      "label": "Slides (PDF)",
+                      "href": "2026-2027-classes/dental-socmed-15-en.pdf",
+                      "kind": "pdf"
+                    }
+                  ],
+                  "links": [
+                    {
+                      "label": "15-minute reading",
+                      "href": "15-minute-learning/dental-social-medicine-seminar-en.html"
+                    },
+                    {
+                      "label": "Student tasks",
+                      "href": "learning-tasks/dental-social-medicine-seminar-en.html"
+                    }
+                  ]
                 }
               ],
               handouts: [
@@ -1657,6 +1771,24 @@ window.TEACHING_DATA = {
                   date: "2026-11-01",
                   version: "1.0",
                   files: [{ label: "Handout (PDF)", href: "2026-2027-classes/dental-socmed-09-en-assignment.pdf", kind: "pdf" }]
+                },
+                {
+                  "title": "Class 14 · Assignment handout: communicative skills of the dental practitioner",
+                  "description": "The official task text, the two options and the three criteria (3 points); the department's five cases and four additional situations with analysis questions; worked examples for both options; practical arrangements, a self-check and the observer checklist.",
+                  "tags": [
+                    "assignment",
+                    "communication",
+                    "handout"
+                  ],
+                  "date": "2026-11-28",
+                  "version": "1.0",
+                  "files": [
+                    {
+                      "label": "Handout (PDF)",
+                      "href": "2026-2027-classes/dental-socmed-14-en-assignment.pdf",
+                      "kind": "pdf"
+                    }
+                  ]
                 }
               ]
             }

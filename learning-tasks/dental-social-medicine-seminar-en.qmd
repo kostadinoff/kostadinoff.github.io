@@ -1,0 +1,75 @@
+---
+title: "Dental social medicine, class 15: seminar — practice tasks"
+author: "Kostadin Kostadinov"
+date: "2026-11-28"
+lang: "en"
+description: "Five revision tasks with model answers in the 5–6 sentence examination format, covering research methods, literature review, ethics, burnout and communication in dental practice."
+categories: ["English", "Social Medicine", "Medical Ethics", "Dental Medicine", "2026/2027"]
+title-meta: "Dental social medicine, class 15: seminar — practice tasks"
+author-meta: "Kostadin Kostadinov"
+date-meta: "2026-11-28"
+---
+
+[Slides (PDF)](../2026-2027-classes/dental-socmed-15-en.pdf) · [15-minute reading](../15-minute-learning/dental-social-medicine-seminar-en.qmd)
+
+## How to work
+
+Use **75 minutes**: **10 + 15 + 15 + 15 + 20 minutes**. Write each answer by hand in **5–6 sentences** before opening the model answer, as in the examination. These questions are written for revision; they are not examination questions. Tasks 1–4 contain the four peer-marking questions from the seminar.
+
+## Task 1. Systematic and narrative reviews — 10 minutes
+
+What is a systematic review, and how does it differ from a narrative review?
+
+::: {.callout-note collapse="true" title="Model answer"}
+
+A systematic review answers a focused question, usually structured as PICO, using a pre-specified protocol, a comprehensive and reproducible search of several databases, explicit inclusion criteria and an assessment of the risk of bias of included studies. A narrative review summarises literature selected by the author, without a reproducible search or formal appraisal. The Cochrane review of fluoride varnish for preventing caries in children is an example of a systematic review with a meta-analysis. Meta-analysis is a statistical method that may be used within a systematic review, not a synonym for it. Because its methods are transparent, a systematic review is less vulnerable to selective citation, although its conclusions are limited by the quality of the included studies. It is reported according to PRISMA 2020 and can be appraised with AMSTAR 2.
+
+:::
+
+## Task 2. The job demands–resources model — 15 minutes
+
+Explain the job demands–resources model with a dental example.
+
+::: {.callout-note collapse="true" title="Model answer"}
+
+The job demands–resources model describes two groups of working conditions: demands, which require sustained physical or psychological effort, and resources, which help people meet those demands and achieve their goals. When high demands persist without adequate recovery and resources are lacking, exhaustion and disengagement, the core of burnout, become more likely. In a dental clinic, demands include overbooked lists, time pressure, anxious patients and administrative work; resources include autonomy, assistance, supervision, fair feedback and protected breaks. The model directs prevention to the mechanism: for example, revising appointment lengths reduces a demand, and a named supervisor adds a resource. It is an explanatory framework, not a diagnostic test or an equation. It shows why burnout prevention cannot rely only on individual coping ([Demerouti et al., DOI: 10.1037/0021-9010.86.3.499](https://doi.org/10.1037/0021-9010.86.3.499)).
+
+:::
+
+## Task 3. Motivational interviewing — 15 minutes
+
+What is motivational interviewing? Why is a judgemental remark counterproductive?
+
+::: {.callout-note collapse="true" title="Model answer"}
+
+Motivational interviewing is a collaborative, person-centred way of guiding that elicits and strengthens a person's own motivation for change. It rests on partnership, acceptance, compassion and evocation, and uses open questions, affirmations, reflections and summaries (OARS) to bring out “change talk”. A judgemental remark, such as “Looks like you haven't seen a toothbrush in a long time!”, provokes shame and defensiveness; the patient stops talking and may avoid future visits. In dentistry, the elicit–provide–elicit sequence lets the dentist give information about findings while the patient chooses an achievable step. A review for general dental practice found positive effects in all five included randomised trials, although the evidence base is small ([Kay et al., DOI: 10.1038/sj.bdj.2016.952](https://doi.org/10.1038/sj.bdj.2016.952)). Respect for the patient's dignity is also a duty under the dental code (Art. 11(1)).
+
+:::
+
+## Task 4. The aggressive patient — 15 minutes
+
+Describe how a dentist should respond to an aggressive patient.
+
+::: {.callout-note collapse="true" title="Model answer"}
+
+The first priority is the safety of staff and other patients: keep a clear exit, remove instruments and do not remain alone with a threatening person. The dentist then de-escalates with a calm voice, an open posture and space for the patient to speak, avoiding argument or “Calm down!”. Acknowledging the cause of anger — for example a long wait in pain — is not an admission of fault and often lowers the tension. Clear limits are stated without threats (“I want to help you, and I can do that if we speak without shouting”), followed by a concrete way forward, such as pain relief and a time. The dental code allows a dentist to decline treatment where the necessary trust is absent (Art. 11(3)), but the duty to help a patient in an emergency remains (Art. 13). Afterwards the incident is recorded and reviewed with the team, including its causes, such as waiting-time communication.
+
+:::
+
+## Task 5. Mixed practice — 20 minutes
+
+Answer in 5–6 sentences each: (a) What is the difference between a cross-sectional and a cohort study? (b) Why is a signature on a consent form not enough for informed consent? Then answer three multiple-choice questions, with one best answer each:
+
+1. Which principle is most directly breached when a dentist discloses a patient's diagnosis to the patient's employer without consent? A. Justice · B. Confidentiality as part of respect for autonomy · C. Beneficence · D. Veracity towards the employer
+2. Which tool is used to assess the risk of bias of a randomised trial? A. PRISMA · B. RoB 2 · C. STROBE · D. MDAS
+3. A Modified Dental Anxiety Scale score of 21 indicates: A. a diagnosis of specific phobia · B. high dental anxiety on a screening scale · C. no anxiety · D. burnout
+
+::: {.callout-note collapse="true" title="Model answers"}
+
+(a) A cross-sectional study measures exposure and outcome at one point in time in a defined population and estimates prevalence, as in a national survey of periodontitis. A cohort study follows people classified by exposure over time and records new cases of the outcome, estimating incidence and relative risk, as in the Dunedin birth cohort of socioeconomic disadvantage and adult oral health. Because exposure precedes outcome in a cohort, temporality can be established, which a cross-sectional study usually cannot. Cross-sectional studies are quicker and cheaper but are affected by the duration of disease in prevalence estimates. Cohorts are costly and lose participants to follow-up. The choice depends on whether the question concerns how common a condition is or what predicts its occurrence.
+
+(b) Informed consent is a process in which a capable patient receives understandable information, understands it and decides voluntarily. The Health Act requires information on diagnosis, the nature and aims of treatment, reasonable alternatives, risks and the consequences of refusal (Art. 88), and the dental code adds approximate costs (Art. 15(1)). For surgical and other higher-risk interventions the information and consent must be written (Art. 89(1)), but the form only documents the conversation. A patient who signs without understanding, for example because of a language barrier, has not given informed consent. Understanding can be checked with teach-back. The signature is evidence of the process, not a substitute for it.
+
+MCQ: 1 — B (dental code, Art. 25(2); Health Act patient right to protection of health data, Art. 86(1), item 5) · 2 — B · 3 — B (scores range 5–25; 19 or more indicates high anxiety; screening is not diagnosis).
+
+:::

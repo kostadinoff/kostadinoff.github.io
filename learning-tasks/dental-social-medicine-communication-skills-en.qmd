@@ -1,0 +1,93 @@
+---
+title: "Dental social medicine, class 12: communication skills — student tasks"
+author: "Kostadin Kostadinov"
+date: "2026-11-28"
+lang: "en"
+description: "Five tasks with model answers: consultation structure, teach-back, empathy and motivation, consent and refusal, and difficult conversations in dental practice."
+categories: ["English", "Social Medicine", "Communication", "Dental Medicine", "2026/2027"]
+title-meta: "Dental social medicine, class 12: communication skills — student tasks"
+author-meta: "Kostadin Kostadinov"
+date-meta: "2026-11-28"
+---
+
+[Slides (PDF)](../2026-2027-classes/dental-socmed-12-en.pdf) · [15-minute reading](../15-minute-learning/dental-social-medicine-communication-skills-en.qmd)
+
+## How to work
+
+Read the [15-minute preparation](../15-minute-learning/dental-social-medicine-communication-skills-en.qmd), then use **75 minutes** for the five tasks: **10 + 15 + 15 + 15 + 20 minutes**. Work in pairs or trios and open each model answer only after agreeing your own. These are learning exercises; the graded communication assignment is written in class 14.
+
+## Task 1. Structure a first visit — 10 minutes
+
+A new patient says: “I have had some pain on the left for a while.” Write the first five things you would say or ask, in order, following the Calgary–Cambridge guide. Include at least one open question, one question about ideas, concerns or expectations, and one summary.
+
+::: {.callout-note collapse="true" title="Model answer: open, explore, summarise"}
+
+1. Greeting and introduction: “Good morning, I am Dr Petrova, one of the dentists here. What brings you in today?”
+2. Screening for further concerns: “Is there anything else you would like us to look at today?”
+3. Open question about the problem: “Tell me about the pain — when did it start and what is it like?” Then focused questions about triggers, duration, night pain and swelling, and the medical history and medicines.
+4. ICE: “What do you think might be causing it? Is there anything that particularly worries you? What were you hoping we could do today?”
+5. Summary: “Let me check I have this right: for about two weeks you have had pain on the lower left with cold drinks, it is getting worse, and you are worried you might lose the tooth. Is that right?”
+
+The structure follows the guide's initiating and information-gathering tasks ([Kurtz et al., DOI: 10.1097/00001888-200308000-00011](https://doi.org/10.1097/00001888-200308000-00011)). Starting with closed questions risks missing the patient's real concern.
+
+:::
+
+## Task 2. Teach-back after an extraction — 15 minutes
+
+Use course case 4: after a complex extraction the dentist gave oral instructions only, and the patient smoked and ate spicy food the same day. Write (a) the instructions in three plain-language chunks, (b) a teach-back question, and (c) your answer to the patient who returns two days later and says: “You botched it.”
+
+::: {.callout-note collapse="true" title="Model answer: chunk, check, then respond without blame"}
+
+(a) *Chunk 1:* “Please don't smoke for at least the next three days — smoking can stop the wound from healing and cause a very painful socket.” (The course case mentions 24 hours; current after-care leaflets usually advise longer for smoking — follow the clinic's protocol.) *Chunk 2:* “Eat only soft, cool food today, chew on the other side and avoid spicy or hard food.” *Chunk 3:* “Don't rinse your mouth today; if it bleeds, bite on a gauze for 30 minutes. If bleeding does not stop, or pain gets worse after two or three days, call us.” Give the same points in writing.
+
+(b) “I've given you quite a lot of information. So that I know I explained it clearly, could you tell me what you will avoid today and why?”
+
+(c) First assess and treat: pain two days after an extraction may be dry socket, normal post-operative inflammation or infection, and smoking is a risk factor rather than proof of cause. Then: “I'm sorry this has been so painful. Let's look at what happened together. Can you tell me how the first day went?” If smoking and spicy food emerge, explain the link factually and without accusation, review the instructions and agree a plan. Make every reasonable effort to resolve a threatened complaint on the spot (dental code, Art. 15(4)). Teach-back is supported by a systematic review ([Talevski et al., DOI: 10.1371/journal.pone.0231350](https://doi.org/10.1371/journal.pone.0231350)).
+
+:::
+
+## Task 3. From judgement to motivation — 15 minutes
+
+Course case 2: the dentist told a 28-year-old with long-standing caries, “Looks like you haven't seen a toothbrush in a long time!” He did not return. (a) Explain why the remark failed. (b) Rewrite the conversation using elicit–provide–elicit and at least one NURSE statement. (c) What is the role of non-verbal signals?
+
+::: {.callout-note collapse="true" title="Model answer: respect, curiosity and one achievable step"}
+
+(a) The remark shames the patient. Shame and fear lead to avoidance, so the patient stops asking questions and stays away — the opposite of the clinical aim. It also disregards the duty to respect dignity (dental code, Art. 11(1)) and gives no information he can use.
+
+(b) *Respecting:* “I'm glad you came in — it isn't easy after a long break.” *Elicit:* “What have you noticed about your teeth? What would you like to change?” *Provide:* “May I show you what I see? There are several cavities; most can be repaired if we start soon. Fluoride toothpaste twice a day helps protect the rest.” *Elicit:* “How does that sound? What would make brushing twice a day realistic for you?” Agree one step, such as booking the first filling.
+
+(c) Tone, facial expression, posture and eye contact carry the attitude behind the words. A joking tone with a judgemental message is heard as contempt; sitting at eye level, a calm voice and removing the mask for the explanation signal respect. Motivational interviewing is promising in dental practice ([Kay et al., DOI: 10.1038/sj.bdj.2016.952](https://doi.org/10.1038/sj.bdj.2016.952)).
+
+:::
+
+## Task 4. Consent and refusal — 15 minutes
+
+Course case 1 again: an anxious 45-year-old before implant surgery. (a) List the elements the dentist should have explained, with the legal basis. (b) The patient then says she does not want the implant after all. What should the dentist do and record?
+
+::: {.callout-note collapse="true" title="Model answer: a conversation, a written record, a respected decision"}
+
+(a) The diagnosis and aim; the nature of the treatment (stages, anaesthesia, healing time); reasonable alternatives such as a bridge, a removable denture or leaving the gap, with risks and approximate costs; the expected course, including swelling and pain for several days; risks such as infection, bleeding, nerve injury and failure to integrate; warning signs and whom to contact; and the consequences of not treating. Basis: Health Act Art. 88(1); dental code Art. 15(1). Because implant placement is surgical, information and consent must be in writing (Health Act, Art. 89(1)). Her anxiety should be addressed first (NURSE, stop signal).
+
+(b) Explore the reason (fear, cost, a friend's experience), correct misunderstandings and explain the consequences and alternatives once more. A capable adult may refuse at any time (Art. 90(1)). The refusal is certified in the records with her signature; if she will not sign, with the dentist's and a witness's signatures (Art. 90(2)–(3)). Tell her she can change her mind (Art. 90(5)) and offer a follow-up appointment.
+
+:::
+
+## Task 5. Three difficult conversations — 20 minutes
+
+Choose two of the following and write the first three sentences you would say, then explain the principles behind them: (a) a patient with limited English needs an extraction and her 11-year-old son offers to interpret; (b) a patient shouts in the waiting area after waiting 90 minutes in pain; (c) you have found a persistent white-red patch on the tongue of a 58-year-old smoker; (d) your assistant is about to prescribe the “standard” antibiotic to a patient whose penicillin allergy you were told about but did not record.
+
+::: {.callout-note collapse="true" title="Model answer: principles first, words second"}
+
+(a) “Thank you for offering to help. For something as important as your mother's treatment, we will use a professional interpreter by telephone.” Speak to the patient directly, in short sentences, with pictures; check understanding through the interpreter and give translated written instructions. Patients have a right to clear information in accessible language (Health Act, Art. 86(1)); professional interpreters reduce errors ([Karliner et al., DOI: 10.1111/j.1475-6773.2006.00629.x](https://doi.org/10.1111/j.1475-6773.2006.00629.x)).
+
+(b) Keep safe (exit, colleagues nearby). “You have been waiting in pain for a long time, and I can see why you are angry. I want to help you, and I can do that if we talk without shouting. I can see you in ten minutes and we will deal with the pain first.” Acknowledge, set limits, offer a concrete step; afterwards record and review the waiting-time problem.
+
+(c) SPIKES: patient upright, mask off. “What have you noticed about this area?” … “I'd like to explain what I see. There is an area on your tongue that I cannot identify from the examination alone. It needs prompt assessment by a specialist and possibly a small tissue test.” Pause, respond to emotion, arrange the referral with a time frame ([Baile et al., DOI: 10.1634/theoncologist.5-4-302](https://doi.org/10.1634/theoncologist.5-4-302)).
+
+(d) SBAR to the assistant: “Mr P. is in today with a dental infection (S). He told me last time that he is allergic to penicillin, and I didn't record it — I'm adding it now (B). The penicillin-based antibiotic in our standard protocol must not be given to him (A). Please check with me before any prescription; I will decide whether an antibiotic is indicated at all and, if so, which (R).” Then record the allergy visibly (code, Art. 25(1)) and review why the protocol could override a contraindication ([Haig et al., DOI: 10.1016/S1553-7250(06)32022-3](https://doi.org/10.1016/S1553-7250(06)32022-3)).
+
+:::
+
+## Feedback criteria
+
+A complete response uses a named technique correctly, writes words a dentist could actually say, responds to emotion before information, checks understanding, respects the patient's right to decide, and links consent, refusal, records and complaints to the Health Act and the dental code.

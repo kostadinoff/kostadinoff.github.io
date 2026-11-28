@@ -1,0 +1,49 @@
+---
+title: "Seminar: review of dental social medicine classes 8–14 and exam preparation"
+author: "Kostadin Kostadinov"
+date: "2026-11-28"
+lang: "en"
+description: "Preparation for the final dental social medicine seminar: examination structure and scoring, how to write a full-mark short answer, and a compact review of research methods, evidence, ethics, burnout and communication."
+categories: ["English", "Social Medicine", "Medical Ethics", "Dental Medicine", "2026/2027"]
+title-meta: "Seminar: review of dental social medicine classes 8–14 and exam preparation"
+author-meta: "Kostadin Kostadinov"
+date-meta: "2026-11-28"
+---
+
+[Slides (PDF)](../2026-2027-classes/dental-socmed-15-en.pdf) · [Practice tasks](../learning-tasks/dental-social-medicine-seminar-en.qmd)
+
+Set aside **15 minutes** to read. The [practice tasks](../learning-tasks/dental-social-medicine-seminar-en.qmd) contain model answers in the 5–6 sentence format of the examination. The practice questions are written for revision; they are not questions from the examination.
+
+## The examination
+
+The final SMME examination for dental students combines Bioethics and Biostatistics in one **75-minute** test. Each subject has **10 open questions** requiring a short text answer (**3.5 points** each) and **15 multiple-choice questions** with one correct answer (**1 point** each), giving 50 points per subject and **100** in total. An open answer that is correct and complete within 5–6 sentences earns 3.5 points; a correct but incomplete answer earns 1 point.
+
+Grades: ≤ 60 points fail (2); 61–70 average (3); 71–80 good (4); 81–90 very good (5); 91–100 excellent (6). The social medicine assignments (scientific writing; communicative skills) give the highest-rated assignments a combined maximum of 5 points added to the examination score; your teacher confirms how each assignment is organised in your group; the Biostatistics case studies can add up to 5 points, valid for the regular session. (Source: SMME exam structure and students' assessment standard, Dental Medicine, departmental protocol No. 24/24.09.2026.)
+
+## How to write a full-mark short answer
+
+Use five moves: **define** the concept; **explain** its elements or mechanism; give a **dental example**; state a **limit, distinction or legal rule**; and **conclude** with why it matters. A bare definition is “correct but incomplete”. Confusing related terms — bias and confounding, prevalence and incidence, reporting and appraisal, burnout and depression — is the most common way to lose points.
+
+## Class 8: from a clinical question to a research plan
+
+A good question is **FINER** (feasible, interesting, novel, ethical, relevant) and structured as **PICO/PECO**. Designs answer different questions: cross-sectional studies estimate prevalence; case–control studies suit rare outcomes and estimate odds ratios; cohorts estimate incidence and relative risk; randomised trials test interventions; systematic reviews synthesise evidence; qualitative studies explore experience. A plan-programme defines the object, unit and technical unit of observation, sampling, sample size, variables and analysis. Error comes from **chance**, **bias** (systematic error) and **confounding** (a third factor associated with both exposure and outcome). Research on humans requires written informed consent and a positive ethics-committee opinion (Health Act, Arts 199, 203).
+
+## Class 9: literature review and appraisal
+
+Reviews range from narrative to scoping (mapping a field), systematic (focused question, explicit methods, risk-of-bias assessment), meta-analysis (statistical pooling), umbrella and rapid reviews. In PubMed, combine synonyms with OR within a concept and concepts with AND, using MeSH and free text. **Reporting guidelines** say what to report (CONSORT, STROBE, PRISMA 2020, STARD, COREQ/SRQR); **appraisal tools** judge trustworthiness (CASP, JBI, RoB 2, ROBINS-I, AMSTAR 2, GRADE). A non-significant result is not proof of no effect — read the confidence interval. Beware predatory journals.
+
+## Class 10: ethical principles
+
+Morality is the lived system of norms; ethics reflects on it systematically; law is enforceable; deontology concerns professional duties. The main theories are consequentialism, deontology, virtue ethics and the ethics of care. The four principles — respect for autonomy, beneficence, non-maleficence and justice — are applied by specification and balancing. Bulgarian sources include the Health Act (consent, Art. 87; information, Art. 88; written form, Art. 89; refusal, Art. 90) and the Code of Professional Ethics of Dentists (dignity, Art. 11; patient safety above loyalty, Art. 12; information and no unnecessary treatment, Art. 15; records and confidentiality, Art. 25).
+
+## Class 11: stress and burnout
+
+A stressor, a stress response and a long-term outcome are different. In the **job demands–resources model**, demands consume effort and resources help to meet them. The WHO describes burn-out (ICD-11 QD85) as an **occupational phenomenon**, not a medical condition, with exhaustion, mental distance or cynicism, and reduced professional efficacy. Instruments (MBI, CBI, BAT) measure dimensions; scores are not diagnoses. Pooled prevalence was 13% (95% CI 6–23%) in dentists ([Long et al., DOI: 10.1080/13548506.2023.2208364](https://doi.org/10.1080/13548506.2023.2208364)) and 26.5% (16.9–36.0%) in dental students ([Mak et al., DOI: 10.1186/s12909-026-08891-8](https://doi.org/10.1186/s12909-026-08891-8)) — different populations and definitions, not a trajectory. Prevention acts at individual, team and organisational levels.
+
+## Classes 12–14: communication
+
+The **Calgary–Cambridge** guide structures the consultation. Ask about ideas, concerns and expectations; explain in chunks; check with **teach-back**; decide together. Respond to emotion with **NURSE**; deliver bad news with **SPIKES**; motivate with **motivational interviewing** rather than judgement. Dental anxiety is common (15.3% of adults, 23.9% of children in pooled estimates). Children need tell–show–do and a parent with a helpful role; consent for a child under 14 is given by a parent. Respect and record refusal (Health Act, Art. 90); use professional interpreters; de-escalate aggression safely; resolve complaints on the spot where possible (dental code, Art. 15(4)); hand over with **SBAR**. The role plays and the written assignment practised these skills.
+
+## One idea that connects everything
+
+A clinic where anxious patients do not return is a research question (class 8), a literature search (9), an ethical and legal matter of consent and honesty (10), an occupational problem of overrunning sessions (11) and a communication problem (12–14). In the dental chair, evidence, ethics and communication are part of the same decision.

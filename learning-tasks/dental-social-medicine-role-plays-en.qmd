@@ -1,0 +1,115 @@
+---
+title: "Dental social medicine, class 13: role plays — student tasks"
+author: "Kostadin Kostadinov"
+date: "2026-11-28"
+lang: "en"
+description: "Five tasks with model answers: observer checklist, feedback, rewriting ineffective phrases, a paediatric scenario and an SBAR handover for dental communication role plays."
+categories: ["English", "Social Medicine", "Communication", "Dental Medicine", "2026/2027"]
+title-meta: "Dental social medicine, class 13: role plays — student tasks"
+author-meta: "Kostadin Kostadinov"
+date-meta: "2026-11-28"
+---
+
+[Slides (PDF)](../2026-2027-classes/dental-socmed-13-en.pdf) · [15-minute reading](../15-minute-learning/dental-social-medicine-role-plays-en.qmd)
+
+## How to work
+
+Read the [15-minute preparation](../15-minute-learning/dental-social-medicine-role-plays-en.qmd), then use **75 minutes** for the five tasks: **10 + 15 + 15 + 15 + 20 minutes**. The tasks can be done as an alternative to, or after, the role plays in class. They are not graded.
+
+## Observer checklist
+
+| Behaviour | Not done | Partly | Done | Exact phrase |
+|---|:-:|:-:|:-:|---|
+| Greets, introduces self and role, clarifies the reason for the visit | | | | |
+| Starts with open questions and lets the patient finish | | | | |
+| Explores ideas, concerns and expectations | | | | |
+| Responds to emotion (NURSE) before giving information | | | | |
+| Explains in chunks, in plain language, without jargon | | | | |
+| Presents options, risks and costs; involves the patient in the decision | | | | |
+| Checks understanding with teach-back | | | | |
+| Non-verbal: eye level, posture, tone, pace, mask off for key points | | | | |
+| Closes: summary, next steps, warning signs, documentation | | | | |
+
+## Task 1. Observe a transcript — 10 minutes
+
+Use the checklist on this short consultation and give two strengths and one suggestion.
+
+> **Dentist:** Hello, sit down. Open wide. … Right, the lower left molar needs a root canal.
+> **Patient:** A root canal? I've heard it's awful.
+> **Dentist:** It's fine. Nowadays it's nothing. It's 150 euros; we can start now.
+> **Patient:** … OK.
+> **Dentist:** Good. Do you understand? Any questions? No? Let's start.
+
+::: {.callout-note collapse="true" title="Model answer: few strengths, clear suggestions"}
+
+Strengths are limited: the dentist states the diagnosis and the cost openly, and asks about questions. Missing: no introduction, no reason for the visit, no open question, no response to the patient's fear (“It's fine” dismisses it), no explanation of the procedure or alternatives (extraction, delaying), no shared decision, “Do you understand?” instead of teach-back, and the “OK” is not informed consent.
+
+Suggestion with an exact phrase: “When she said ‘I've heard it's awful’, you could respond: ‘Many people have heard that, so it's understandable you're worried. Today it is usually no more uncomfortable than a filling, and you can raise your hand to stop me at any time.’” Then present the options with costs (dental code, Art. 15(1)) and close with teach-back.
+
+:::
+
+## Task 2. Turn impressions into feedback — 15 minutes
+
+Rewrite each comment as specific, behaviour-based feedback using advocacy and inquiry: (a) “You were too cold.” (b) “Good empathy!” (c) “You talked too much.”
+
+::: {.callout-note collapse="true" title="Model answer: what you saw, its effect, and a question"}
+
+(a) “When the patient said she was frightened, you looked at the screen and went straight to the treatment plan. I noticed she became quieter after that. What were you focusing on at that moment?”
+
+(b) “When you said ‘It took courage to come in today’, the patient relaxed and started to ask questions. That was a clear ‘respecting’ statement — keep it.”
+
+(c) “You explained five risks in one block without a pause. I wasn't sure the patient took them in. What would happen if you gave two, then asked what worried her most?”
+
+Specific, observable and future-oriented feedback is easier to act on than a verdict ([Rudolph et al., DOI: 10.1097/01266021-200600110-00006](https://doi.org/10.1097/01266021-200600110-00006)).
+
+:::
+
+## Task 3. Rewrite the ineffective phrases — 15 minutes
+
+Rewrite and name the technique: (a) “Stop being a baby, it's just a small prick.” (b) “If you can't behave, leave.” (c) “Who did this terrible filling?” (d) “You must have this done.” (e) “Calm down!”
+
+::: {.callout-note collapse="true" title="Model answer: respect, honesty and choice"}
+
+(a) “You look worried about the injection [naming]. You will feel a short pinch, then pressure. If you want me to stop, raise your hand.” — NURSE, control, honest description.
+
+(b) “I can see you are very upset after waiting so long [acknowledging]. I want to help, and I can do that if we talk without shouting [limit]. I can see you in ten minutes [way forward].” — de-escalation.
+
+(c) “This filling needs replacing; let me show you why.” — no disparaging of colleagues (dental code, Arts 17–18).
+
+(d) “I recommend this because…; the other options are…; what matters most to you?” — shared decision making.
+
+(e) “I can see you are upset. Tell me what happened.” — acknowledgement before explanation.
+
+:::
+
+## Task 4. Plan scenario 5: a child and a parent — 15 minutes
+
+A 6-year-old needs a small filling; the nervous parent keeps saying “It won't hurt, don't cry like last time.” Write (a) what you say to the parent before starting, (b) a tell–show–do sequence for the child, and (c) who gives consent under Bulgarian law.
+
+::: {.callout-note collapse="true" title="Model answer: prepare the parent, then talk to the child"}
+
+(a) “Thank you for bringing her. Children pick up a lot from what we say, so I'll use words like ‘sleepy juice’ and ‘tooth tickler’. It helps most if you hold her hand and tell her how well she is doing. Could we leave out ‘hurt’ and ‘cry’?”
+
+(b) *Tell:* “I'm going to put some sleepy juice next to your tooth so it goes to sleep.” *Show:* demonstrate the air–water syringe on her finger, let her hold the mirror. *Do:* proceed, with continuous, specific praise: “You're keeping your mouth wide open — brilliant!” Speak directly to the child throughout ([Roberts et al., DOI: 10.1007/BF03262738](https://doi.org/10.1007/BF03262738)).
+
+(c) For a child under 14, informed consent is given by a parent or guardian (Health Act, Art. 87(4)). The child is still informed in age-appropriate words and asked to cooperate.
+
+:::
+
+## Task 5. SBAR and disclosure (course case 3) — 20 minutes
+
+A patient told the dentist about a penicillin allergy; it was not recorded, and at the next visit the assistant prescribed a penicillin-containing antibiotic. The patient had an allergic reaction and complained. (a) Write an SBAR handover that would have prevented the incident. (b) Write the first sentences of the conversation with the patient after the reaction. (c) Propose two system changes.
+
+::: {.callout-note collapse="true" title="Model answer: communicate, disclose, change the system"}
+
+(a) *S:* “Mr P. is in today with a dental infection.” *B:* “He reported a penicillin allergy — rash and swelling after amoxicillin. It is now in his record and on the alert screen.” *A:* “The penicillin-based antibiotic in our standard protocol must not be given to him.” *R:* “Please check with me before any prescription; I will decide whether an antibiotic is indicated at all and, if so, which.” ([Haig et al., DOI: 10.1016/S1553-7250(06)32022-3](https://doi.org/10.1016/S1553-7250(06)32022-3))
+
+(b) After ensuring the reaction is treated: “I am very sorry. You told us about your allergy, and we did not record it; as a result you were given an antibiotic you should not have had. I want to explain what happened and what we are changing.” Honest disclosure and apology, then listening, then concrete steps; make every reasonable effort to resolve the complaint on the spot (dental code, Art. 15(4)).
+
+(c) A mandatory, visible allergy field confirmed aloud before every prescription; a rule that a recorded contraindication always overrides a “standard protocol”; complete records as a professional duty (code, Art. 25(1)); a team review of the incident without blame.
+
+:::
+
+## Feedback criteria
+
+A complete response uses the checklist behaviours, writes exact phrases, gives feedback as observation plus inquiry, applies named techniques correctly, and links scenarios to consent, records and complaint duties.

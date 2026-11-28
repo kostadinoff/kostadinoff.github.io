@@ -1,0 +1,75 @@
+---
+title: "Role plays in dental communication: how to practise, observe and give feedback"
+author: "Kostadin Kostadinov"
+date: "2026-11-28"
+lang: "en"
+description: "Preparation for dental social medicine class 13: why role play works, the three roles, ground rules, the observer checklist, feedback and debriefing, and the eight dental scenarios."
+categories: ["English", "Social Medicine", "Communication", "Dental Medicine", "2026/2027"]
+title-meta: "Role plays in dental communication: how to practise, observe and give feedback"
+author-meta: "Kostadin Kostadinov"
+date-meta: "2026-11-28"
+---
+
+[Slides (PDF)](../2026-2027-classes/dental-socmed-13-en.pdf) · [Student tasks](../learning-tasks/dental-social-medicine-role-plays-en.qmd)
+
+Set aside **15 minutes** to read before the class. Today's role plays are practice: they are not graded.
+
+## Why role play?
+
+Class 12 introduced the tools: the Calgary–Cambridge structure, ideas–concerns–expectations, chunk and check, teach-back, shared decision making, NURSE, SPIKES, motivational interviewing and SBAR. Knowing a model does not mean being able to use it with an anxious or angry person in front of you and a schedule running late. Under pressure people fall back on habits; rehearsal in a safe setting builds new ones.
+
+Simulated patients and peer role-play improve communication skills when combined with feedback and repeated practice: [Lane & Rollnick, 2007, DOI: 10.1016/j.pec.2007.02.011](https://doi.org/10.1016/j.pec.2007.02.011). A Cochrane review of communication training for medical students concluded that training may improve overall communication skills and empathy, mainly in expert-rated assessments, with low-quality evidence and varying effect sizes: [Gilligan et al., 2021, DOI: 10.1002/14651858.CD012418.pub2](https://doi.org/10.1002/14651858.CD012418.pub2). The learning happens in the debrief, when what was done is linked to the effect it had.
+
+## Ground rules
+
+1. **Everything is fiction.** Do not bring real patients, colleagues or your own health into a role.
+2. **What happens in the role stays in the room.** Feedback concerns behaviour, not the person.
+3. **Stay in role** until the timekeeper ends the scene.
+4. **Time-out.** Anyone may pause or stop the scene, without explanation.
+5. **Play realistically, not to win.** Patients react to what the dentist actually does; do not make the task impossible.
+6. **Step out of role** explicitly at the end.
+
+Simulation educators start from the assumption that everyone is intelligent, capable and trying to do their best; this makes honest feedback possible ([Rudolph et al., 2006, DOI: 10.1097/01266021-200600110-00006](https://doi.org/10.1097/01266021-200600110-00006)).
+
+## Three roles and three rounds
+
+You will work in **trios**. The *dentist* reads only the dentist card and plans the aim, two techniques and the first sentence. The *patient* reads only the patient card and builds the character's feelings and worries. The *observer* reads all cards, keeps time and completes the checklist with exact phrases. Each round lasts 18 minutes — 3 minutes preparation, 8 minutes role play and 7 minutes feedback — and roles rotate so that everyone plays the dentist once. If numbers do not divide by three, a group of four has a second observer, who plays the dentist in the whole-group SBAR exercise.
+
+## What the observer looks for
+
+The checklist follows the Calgary–Cambridge guide ([Kurtz et al., 2003, DOI: 10.1097/00001888-200308000-00011](https://doi.org/10.1097/00001888-200308000-00011)):
+
+- greeting, introduction and the reason for the visit;
+- open questions, letting the patient finish;
+- ideas, concerns and expectations;
+- a response to emotion before information;
+- explanation in chunks, in plain language;
+- options, risks and costs, and involvement in the decision;
+- teach-back;
+- non-verbal behaviour: eye level, posture, tone, pace, mask off for key points;
+- closing: summary, next steps, warning signs and documentation.
+
+The checklist structures observation; it is not a score. Write down **exact phrases** — “It sounds as if you're worried about the needle” is more useful feedback than “good empathy”.
+
+## Giving and receiving feedback
+
+The sequence in the trio is: the dentist reflects first (what went well, what to change); the patient says how it felt and which sentence helped or closed the conversation; the observer gives two strengths and one suggestion, each with an exact phrase; the dentist names one thing to try next time.
+
+Combine **advocacy and inquiry**: state what you saw and your view, then ask about the reasoning. “I noticed that you listed the risks before asking what worried her. I wondered whether she was still listening. What were you thinking at that moment?” This keeps feedback specific and respectful, and it often reveals a reasonable intention behind an ineffective action.
+
+## The eight scenarios
+
+1. **The anxious implant patient** (course case 1): anxiety and the written consent conversation.
+2. **Long-standing caries and shame** (course case 2): motivation without judgement.
+3. **Post-extraction instructions and blame** (course case 4): teach-back, then a complaint two days later.
+4. **The undisclosed anticoagulant** (course case 5): a medication history that makes disclosure safe.
+5. **A child, a parent and a first filling:** tell–show–do and the parent's role.
+6. **Toothache and a language barrier:** a child offers to interpret; a professional service is available.
+7. **An angry patient in the waiting area:** safety, de-escalation and limits.
+8. **A suspicious lesion and a refusal:** SPIKES and a patient who does not want to know.
+
+Course case 3, the unrecorded penicillin allergy, is used as a whole-group SBAR exercise. Each trio plays three scenarios; across the room, all eight should be covered.
+
+## Debrief and transfer
+
+The plenary debrief has three phases: **reactions** (how did it feel?), **analysis** (which sentence changed the conversation, which technique was forgotten under pressure, where did a legal duty shape what had to be said?) and **summary** (one phrase to keep, one habit to change, what a clinic would need to make this possible every day). Keep your observer notes: they are useful for the written assignment in class 14.
