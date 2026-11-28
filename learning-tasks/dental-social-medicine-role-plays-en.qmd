@@ -35,9 +35,13 @@ Read the [15-minute preparation](../15-minute-learning/dental-social-medicine-ro
 Use the checklist on this short consultation and give two strengths and one suggestion.
 
 > **Dentist:** Hello, sit down. Open wide. … Right, the lower left molar needs a root canal.
+>
 > **Patient:** A root canal? I've heard it's awful.
+>
 > **Dentist:** It's fine. Nowadays it's nothing. It's 150 euros; we can start now.
+>
 > **Patient:** … OK.
+>
 > **Dentist:** Good. Do you understand? Any questions? No? Let's start.
 
 ::: {.callout-note collapse="true" title="Model answer: few strengths, clear suggestions"}
