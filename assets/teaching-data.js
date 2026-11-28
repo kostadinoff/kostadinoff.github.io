@@ -59,7 +59,7 @@
    ========================================================================== */
 
 window.TEACHING_DATA = {
-  updated: "2026-11-12",
+  updated: "2026-11-28",
 
   /* The year currently being taught. Used only for labelling — the filter
      itself opens on the newest academic year that has materials. */
@@ -1345,6 +1345,62 @@ window.TEACHING_DATA = {
                       "href": "learning-tasks/dental-public-health-case-control-en.html"
                     }
                   ]
+                },
+                {
+                  "title": "Class 13 · Questionnaire and interview",
+                  "description": "A 90-minute practical on sociological research in dentistry: questionnaire construction, wording, Likert and VAS, OHIP-14, DAS/MDAS, sampling and response, piloting, validity and Cronbach alpha, interview types and focus groups, consent and GDPR. Dental examples and five tasks with model answers.",
+                  "tags": [
+                    "sociological methods",
+                    "questionnaire",
+                    "interview"
+                  ],
+                  "date": "2026-11-28",
+                  "version": "1.0",
+                  "files": [
+                    {
+                      "label": "Slides (PDF)",
+                      "href": "2026-2027-classes/dental-13-en.pdf",
+                      "kind": "pdf"
+                    }
+                  ],
+                  "links": [
+                    {
+                      "label": "15-minute reading",
+                      "href": "15-minute-learning/dental-public-health-questionnaire-interview-en.html"
+                    },
+                    {
+                      "label": "Student tasks",
+                      "href": "learning-tasks/dental-public-health-questionnaire-interview-en.html"
+                    }
+                  ]
+                },
+                {
+                  "title": "Class 14 · Observation and documentary methods",
+                  "description": "A 90-minute practical on observation roles, checklists, agreement and reactivity; clinical records, registers, NHIF and official NSI/NCPHA statistics; data extraction, content analysis, triangulation and mixed-methods integration. Dental examples and five tasks with model answers.",
+                  "tags": [
+                    "sociological methods",
+                    "observation",
+                    "documentary method"
+                  ],
+                  "date": "2026-11-28",
+                  "version": "1.0",
+                  "files": [
+                    {
+                      "label": "Slides (PDF)",
+                      "href": "2026-2027-classes/dental-14-en.pdf",
+                      "kind": "pdf"
+                    }
+                  ],
+                  "links": [
+                    {
+                      "label": "15-minute reading",
+                      "href": "15-minute-learning/dental-public-health-observation-documentary-en.html"
+                    },
+                    {
+                      "label": "Student tasks",
+                      "href": "learning-tasks/dental-public-health-observation-documentary-en.html"
+                    }
+                  ]
                 }
               ],
               handouts: [
@@ -1535,6 +1591,62 @@ window.TEACHING_DATA = {
                     {
                       "label": "Задачи за студенти",
                       "href": "learning-tasks/dental-public-health-case-control-bg.html"
+                    }
+                  ]
+                },
+                {
+                  "title": "Упражнение 13 · Анкетен метод и интервю",
+                  "description": "90-минутно упражнение: социологическо проучване в денталната медицина, въпросник и формулировки, Ликерт и ВАС, OHIP-14 и DAS/MDAS, извадка и отговори, пилот, валидност и алфа на Кронбах, интервю и фокус група, съгласие и GDPR. Дентални примери и пет задачи с отговори.",
+                  "tags": [
+                    "sociological methods",
+                    "questionnaire",
+                    "interview"
+                  ],
+                  "date": "2026-11-28",
+                  "version": "1.0",
+                  "files": [
+                    {
+                      "label": "Слайдове (PDF)",
+                      "href": "2026-2027-classes/dental-13-bg.pdf",
+                      "kind": "pdf"
+                    }
+                  ],
+                  "links": [
+                    {
+                      "label": "15-минутна подготовка",
+                      "href": "15-minute-learning/dental-public-health-questionnaire-interview-bg.html"
+                    },
+                    {
+                      "label": "Задачи за студенти",
+                      "href": "learning-tasks/dental-public-health-questionnaire-interview-bg.html"
+                    }
+                  ]
+                },
+                {
+                  "title": "Упражнение 14 · Наблюдение и документален метод",
+                  "description": "90-минутно упражнение: видове наблюдение, карти, съгласие и реактивност; клинични документи, регистри, НЗОК и статистика на НСИ/НЦОЗА; извличане, контент-анализ, триангулация и смесени методи. Дентални примери и пет задачи с отговори.",
+                  "tags": [
+                    "sociological methods",
+                    "observation",
+                    "documentary method"
+                  ],
+                  "date": "2026-11-28",
+                  "version": "1.0",
+                  "files": [
+                    {
+                      "label": "Слайдове (PDF)",
+                      "href": "2026-2027-classes/dental-14-bg.pdf",
+                      "kind": "pdf"
+                    }
+                  ],
+                  "links": [
+                    {
+                      "label": "15-минутна подготовка",
+                      "href": "15-minute-learning/dental-public-health-observation-documentary-bg.html"
+                    },
+                    {
+                      "label": "Задачи за студенти",
+                      "href": "learning-tasks/dental-public-health-observation-documentary-bg.html"
                     }
                   ]
                 }

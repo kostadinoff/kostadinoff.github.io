@@ -1,0 +1,77 @@
+---
+title: "13. Questionnaire and interview — Group tasks"
+author: "Kostadin Kostadinov"
+date: 2026-11-28
+lang: en
+description: "Questionnaire and interview"
+categories: [English, Dental Public Health, "Dental Medicine", "2026/2027", Sociological methods]
+---
+
+[PDF](../2026-2027-classes/dental-13-en.pdf) · [BG / EN](dental-public-health-questionnaire-interview-bg.qmd) · [Reading](../15-minute-learning/dental-public-health-questionnaire-interview-en.qmd)
+
+Work in groups of three or four. These five tasks form a 20-minute workshop within the practical, followed by 5 minutes of shared feedback. Compare reasoning before opening each answer. All cases, quotations and numbers are hypothetical.
+
+## Task 1. Repair wording and routing
+
+Rewrite “Do you brush and floss regularly and agree that our excellent clinic is affordable?” into neutral separate questions with recall periods and response options. Add a filter for delayed care.
+
+::: {.callout-note collapse="true" title="Model answer"}
+
+Ask separately about brushing frequency in the past seven days and days of interdental cleaning (0–7). Ask whether care was needed in the past 12 months; if yes, whether any was delayed or forgone and why. Include cost alongside time, fear and other reasons, with appropriate nonresponse options. These new teaching items need cognitive testing.
+
+:::
+
+## Task 2. Identify the denominator
+
+Of 200 confirmed eligible selected adults, 120 complete, with no partial interviews or unknown eligibility; 36 report delay. Calculate the complete response rate and delay proportion. What is known about all 200?
+
+::: {.callout-note collapse="true" title="Model answer"}
+
+Complete response rate 60%; delay among respondents 30%. If the 80 unknown outcomes were all no or all yes, delay among all 200 would be between 36/200 = 18% and 116/200 = 58%. These extreme bounds are not a confidence interval or a correction. Population inference also depends on coverage and selection.
+
+:::
+
+## Task 3. Score and appraise scales
+
+MDAS responses are 3, 4, 4, 3, 5. A separate four-item teaching scale has sum of item variances 4 and total-score variance 10. Calculate MDAS and alpha. Can the MDAS answers be relabelled Corah DAS?
+
+::: {.callout-note collapse="true" title="Model answer"}
+
+MDAS = 19/25, a common high-anxiety flag, not a phobia diagnosis. Alpha = (4/3)(1−4/10) = 0.80 for the separate sample-based scale: internal consistency, not proof of validity or unidimensionality. Five MDAS answers are not four-item DAS; items and ranges differ.
+
+:::
+
+## Task 4. Plan a semi-structured interview
+
+Choose contrasting experiences for purposive recruitment into interviews about delayed dental care. Write an opening and two neutral probes. Explain why the interviews do not estimate prevalence.
+
+::: {.callout-note collapse="true" title="Model answer"}
+
+Include people with and without delay, varying relevant age, location and resources. Open with the last time they considered care. Probe “What happened next?” and “What made it easier or harder?” Document the interviewer’s relationship to care and reflexive decisions. Purposive recruitment seeks variation, not known population selection probabilities; themes are not population percentages.
+
+:::
+
+## Task 5. Protect voluntary participation and privacy
+
+A treating dentist recruits recorded interviews and claims that codes make recordings anonymous. Correct the plan, including consent, GDPR and a possible focus group.
+
+::: {.callout-note collapse="true" title="Model answer"}
+
+Minimise pressure; refusal must not affect care. Explain recording, quotations and withdrawal; obtain appropriate review. Establish Article 6 basis and an Article 9 condition for health data. Codes are pseudonymisation if re-identification remains possible; voice and rare stories also identify. Restrict access, separate keys, set retention and explain withdrawal limits. In focus groups request discretion without guaranteeing confidentiality outside the group.
+
+:::
+
+## Sources
+
+- [Slade GD (1997). OHIP-14 development and validation. DOI: 10.1111/j.1600-0528.1997.tb00941.x.](https://doi.org/10.1111/j.1600-0528.1997.tb00941.x)
+- [Corah NL (1969). Development of a dental anxiety scale. DOI: 10.1177/00220345690480041801.](https://doi.org/10.1177/00220345690480041801)
+- [Humphris GM et al. (2009). MDAS UK norms and psychometrics. DOI: 10.1186/1472-6831-9-20.](https://doi.org/10.1186/1472-6831-9-20)
+- [Cronbach LJ (1951). Coefficient alpha. DOI: 10.1007/BF02310555.](https://doi.org/10.1007/BF02310555)
+- [Tavakol M, Dennick R (2011). Making sense of alpha. DOI: 10.5116/ijme.4dfb.8dfd.](https://doi.org/10.5116/ijme.4dfb.8dfd)
+- [Hawker GA et al. (2011). Measures of adult pain. DOI: 10.1002/acr.20543.](https://doi.org/10.1002/acr.20543)
+- [Britten N (1995). Qualitative interviews. DOI: 10.1136/bmj.311.6999.251.](https://doi.org/10.1136/bmj.311.6999.251)
+- [Kitzinger J (1995). Focus groups. DOI: 10.1136/bmj.311.7000.299.](https://doi.org/10.1136/bmj.311.7000.299)
+- [AAPOR. Best Practices for Survey Research (official guidance; no DOI).](https://aapor.org/standards-and-ethics/best-practices/)
+- [AAPOR. Standard Definitions (dispositions and outcome rates; no DOI).](https://aapor.org/standards-and-ethics/standard-definitions/)
+- [University of St Andrews. MDAS scoring and interpretation (official guidance; no DOI).](https://dentalanxiety.wp.st-andrews.ac.uk/frequently-asked-questions/)
+- [Regulation (EU) 2016/679 (GDPR), Arts 5, 6, 9, 13–14, 32, 89; no DOI.](https://eur-lex.europa.eu/eli/reg/2016/679/oj)

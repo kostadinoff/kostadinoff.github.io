@@ -12,6 +12,1968 @@
 <generator>quarto-1.11.9</generator>
 <lastBuildDate>Fri, 27 Nov 2026 22:00:00 GMT</lastBuildDate>
 <item>
+  <title>14. Наблюдение и документален метод — 15-минутна подготовка</title>
+  <dc:creator>Kostadin Kostadinov</dc:creator>
+  <link>https://kostadinoff.github.io/15-minute-learning/dental-public-health-observation-documentary-bg.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+
+<p><a href="../2026-2027-classes/dental-14-bg.pdf">PDF</a> · <a href="../15-minute-learning/dental-public-health-observation-documentary-en.html">BG / EN</a> · <a href="../learning-tasks/dental-public-health-observation-documentary-bg.html">Задачи</a></p>
+<p>Прочетете преди занятието, като проследите разграниченията и примерите. Всички числови набори и цитати за задачите са условни. Текстът подготвя 90-минутно упражнение.</p>
+<section id="съпоставете-поведение-преживяване-и-документи" class="level2">
+<h2 class="anchored" data-anchor-id="съпоставете-поведение-преживяване-и-документи">Съпоставете поведение, преживяване и документи</h2>
+<p>Да определим единица и карта за наблюдение; да разграничим роли и реактивност; да извлечем и оценим документални данни; да кодираме съдържание; да свържем методи, без да смесваме дейност и заболяване.</p>
+<p>90-минутно упражнение: систематично наблюдение, дентални документи и официални данни, контент-анализ, триангулация и пет групови задачи.</p>
+</section>
+<section id="изберете-данните-според-въпроса" class="level2">
+<h2 class="anchored" data-anchor-id="изберете-данните-според-въпроса">Изберете данните според въпроса</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Въпрос</th>
+<th>Източник</th>
+<th>Ограничение</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Обяснена ли е профилактиката?</td>
+<td>Пряко наблюдение</td>
+<td>Ненаблюдавани срещи; лично разбиране</td>
+</tr>
+<tr class="even">
+<td>Документирана ли е?</td>
+<td>Клиничен запис</td>
+<td>Незаписана комуникация</td>
+</tr>
+<tr class="odd">
+<td>Как е преживяна?</td>
+<td>Интервю с пациента</td>
+<td>Припомняне и споделяне</td>
+</tr>
+<tr class="even">
+<td>Какво е заплатено?</td>
+<td>Дейност на НЗОК</td>
+<td>Неотчетена/частна помощ</td>
+</tr>
+</tbody>
+</table>
+<p>Упражнение 13 разгледа съобщеното преживяване. Тук добавяме действия и следи, създадени за други цели.</p>
+</section>
+<section id="наблюдението-изисква-въпрос-и-протокол" class="level2">
+<h2 class="anchored" data-anchor-id="наблюдението-изисква-въпрос-и-протокол">Наблюдението изисква въпрос и протокол</h2>
+<p>Систематично записвайте събития, взаимодействия и контекст по ясни правила. Впечатлението „пациентите изглеждат объркани“ е изходен въпрос, а не възпроизводим набор данни.</p>
+<p>Наблюдавайте проверката на разбирането при допустими профилактични консултации на възрастни. Определете среда, участници, граници, позиция на наблюдателя и запис.</p>
+<p>Наблюдателният дизайн и методът на наблюдение са различни класификации. Прякото наблюдение участва в одит, качествено изследване или оценка със смесени методи.</p>
+</section>
+<section id="роля-структура-и-откритост-са-отделни-измерения" class="level2">
+<h2 class="anchored" data-anchor-id="роля-структура-и-откритост-са-отделни-измерения">Роля, структура и откритост са отделни измерения</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Измерение</th>
+<th>Възможности</th>
+<th>Решение</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Роля</td>
+<td>Включено / невключено</td>
+<td>Участва ли изследователят?</td>
+</tr>
+<tr class="even">
+<td>Структура</td>
+<td>Структурирано / неструктурирано</td>
+<td>Карта или свободни теренни записки?</td>
+</tr>
+<tr class="odd">
+<td>Откритост</td>
+<td>Открито / скрито</td>
+<td>Знаят ли хората за изследването?</td>
+</tr>
+</tbody>
+</table>
+<p>Невключен наблюдател може открито да използва структурирана карта. Участващ също може да ползва категории. Скритото клинично наблюдение изисква специална етична обосновка; не е обичайното решение срещу реактивност.</p>
+</section>
+<section id="определете-събитието-преди-картата" class="level2">
+<h2 class="anchored" data-anchor-id="определете-събитието-преди-картата">Определете събитието преди картата</h2>
+<p>Единица: една цяла допустима консултация. Събитие: специалистът изрично моли пациента да обясни със свои думи уговорения домашен план. Записвайте наличие веднъж за срещата, а не броя повторени подкани.</p>
+<p>Определете допустимостта предварително. Разделете „да“, „не“, „ненаблюдаемо“ и „неприложимо“. „Не“ означава цялостно наблюдавана възможност без събитие; отсъствието на наблюдателя не е „не“.</p>
+<p>Учебната карта за комуникация не е клиничен стандарт или валидиран инструмент за качество.</p>
+</section>
+<section id="използвайте-наблюдаеми-показатели" class="level2">
+<h2 class="anchored" data-anchor-id="използвайте-наблюдаеми-показатели">Използвайте наблюдаеми показатели</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Показател</th>
+<th>Операционално правило</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Обяснен домашен план</td>
+<td>Поне едно изрично действие за пациента</td>
+</tr>
+<tr class="even">
+<td>Покана за въпроси</td>
+<td>Изрична покана, не извод от мълчание</td>
+</tr>
+<tr class="odd">
+<td>Проверено разбиране</td>
+<td>Молба пациентът да обясни със свои думи</td>
+</tr>
+<tr class="even">
+<td>Прекъсване</td>
+<td>Външна намеса прекъсва разговора; контекст</td>
+</tr>
+</tbody>
+</table>
+<p>Записвайте код, наблюдател, сесия, продължителност и видимост. Избягвайте имена и ненужни подробности. Отказът от молба не е обективна мярка за „несътрудничещ пациент“.</p>
+</section>
+<section id="подбирайте-сесии-не-само-срещи" class="level2">
+<h2 class="anchored" data-anchor-id="подбирайте-сесии-не-само-срещи">Подбирайте сесии, не само срещи</h2>
+<p>Обхванете подходящи дни, часове, специалисти и срещи. Уточнете дали наблюдавате всички допустими срещи в сесията или избрани събития. Една спокойна сутрин не представя практиката.</p>
+<p>Отзивчивите клиницисти могат да се различават от отказалите; сложните срещи може да са следобед. Опишете изключвания, откази, видимост и повторни посещения.</p>
+<p>Срещите при един специалист или в една клиника могат да са свързани. Сто срещи при един лекар не представляват сто независими лекари.</p>
+</section>
+<section id="отделете-описанието-от-тълкуването" class="level2">
+<h2 class="anchored" data-anchor-id="отделете-описанието-от-тълкуването">Отделете описанието от тълкуването</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Описателен запис</th>
+<th>Тълкуване за проверка</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Пациентът погледна часовника два пъти след цената</td>
+<td>Пациентът се тревожеше за цената</td>
+</tr>
+<tr class="even">
+<td>Лекарят продължи, когато пациентът започна да говори</td>
+<td>Лекарят пренебрегна пациента</td>
+</tr>
+<tr class="odd">
+<td>Пациентът попита какво означава указанието</td>
+<td>Пациентът има ниска здравна грамотност</td>
+</tr>
+</tbody>
+</table>
+<p>Водете аналитични записки за ролята и допусканията на наблюдателя. Пазете ред, контекст и алтернативни обяснения. Тълкуването изисква проследима връзка с теренния материал.</p>
+</section>
+<section id="съгласието-изисква-общи-правила" class="level2">
+<h2 class="anchored" data-anchor-id="съгласието-изисква-общи-правила">Съгласието изисква общи правила</h2>
+<p>20 срещи: и двамата „да“ 6; А „да“/Б „не“ 2; А „не“/Б „да“ 2; и двамата „не“ 10. Наблюдавано съгласие = 16/20 = 80%. Всеки има 8/20 „да“. Очаквано = 0,4² + 0,6² = 0,52.</p>
+<p>κ = (наблюдавано − очаквано)/(1 − очаквано) = (0,80 − 0,52)/(1 − 0,52) ≈ 0,58. Съгласието не е валидност: и двамата могат да ползват грешно определение. Честотата на категориите влияе на κ.</p>
+<p>Обучете, пилотирайте независимо, прегледайте разминаванията и фиксирайте правилата.</p>
+</section>
+<section id="наблюдението-може-да-променя-поведението" class="level2">
+<h2 class="anchored" data-anchor-id="наблюдението-може-да-променя-поведението">Наблюдението може да променя поведението</h2>
+<p>Осъзнаването на участието може да промени поведението. Посоката и размерът зависят от контекста; няма универсален коригиращ процент. Точният запис на наблюдаваната сесия може да не представя обичайната практика.</p>
+<p>Постоянна ненатрапчива позиция, привикване, повторни сесии, без обратна връзка при измерване; съпоставка с други източници. Това не доказва изчезнала реактивност.</p>
+<p>Не снимайте тайно клинична помощ за премахване на ефекта. Планирайте съгласие, поверителност, достъп и оценка, включително влиянието върху персонала.</p>
+</section>
+<section id="документът-се-създава-с-определена-цел" class="level2">
+<h2 class="anchored" data-anchor-id="документът-се-създава-с-определена-цел">Документът се създава с определена цел</h2>
+<p>Систематичен подбор, оценка, извличане и тълкуване на съществуващи записи: клинични документи, регистри, административни масиви, листовки, политики и официални таблици. Количественото извличане и качественото тълкуване отговарят на различни въпроси.</p>
+<p>Клиничният запис служи за лечение и отчетност; отчетът — за заплащане; листовката — за информиране или убеждаване. Не са непременно създадени за вашето изследване. Установете автор, адресат, момент и правила.</p>
+</section>
+<section id="оценете-преди-извличането-на-числа" class="level2">
+<h2 class="anchored" data-anchor-id="оценете-преди-извличането-на-числа">Оценете преди извличането на числа</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Проверка</th>
+<th>Дентален пример</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Автентичност/произход</td>
+<td>Първичен запис или по-късен препис?</td>
+</tr>
+<tr class="even">
+<td>Достоверност</td>
+<td>Навременно и последователно отразяване?</td>
+</tr>
+<tr class="odd">
+<td>Покритие/подбор</td>
+<td>Липсва ли частна помощ, непосещаващи или закрити клиники?</td>
+</tr>
+<tr class="even">
+<td>Смисъл/съпоставимост</td>
+<td>Какво е означавал този код през годината?</td>
+</tr>
+</tbody>
+</table>
+<p>Запишете версия, достъп, отчетен период и допустимост. Ревизираната официална таблица може основателно да се различава от ранна публикация.</p>
+</section>
+<section id="използвайте-формуляр-и-речник-на-данните" class="level2">
+<h2 class="anchored" data-anchor-id="използвайте-формуляр-и-речник-на-данните">Използвайте формуляр и речник на данните</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Поле</th>
+<th>Правило</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Код/дата</td>
+<td>Изследователски код и необходима точност на датата</td>
+</tr>
+<tr class="even">
+<td>Допустимост</td>
+<td>Еднаква съвкупност и период за включване</td>
+</tr>
+<tr class="odd">
+<td>Документиран съвет</td>
+<td>Изричен запис; без извод от код за плащане</td>
+</tr>
+<tr class="even">
+<td>Липсващо/неприложимо</td>
+<td>Различни кодове и причини, ако има</td>
+</tr>
+<tr class="odd">
+<td>Източник/извличащ</td>
+<td>Проследимо поле/страница; без идентификатори в резултата</td>
+</tr>
+</tbody>
+</table>
+<p>Пилот, независимо двойно извличане на част, разрешаване на разминавания, проверка на дубликати, диапазони и хронология. Защитен първичен извлек и възпроизводима история на поправките.</p>
+</section>
+<section id="липса-на-запис-не-винаги-е-липса-на-събитие" class="level2">
+<h2 class="anchored" data-anchor-id="липса-на-запис-не-винаги-е-липса-на-събитие">Липса на запис не винаги е липса на събитие</h2>
+<p>100 допустими записа: 70 изрично отразяват съвет, 10 изрично липса на съвет, 20 мълчат. Документиране = 70/100 = 70%. Сред 80 изрични записа 70/80 = 87,5% посочват съвет.</p>
+<p>Мълчанието не се кодира като липса на действителен съвет без обосновано правило. Дори изричните записи могат да са неточни. Документирането не е истинската честота на консултирането.</p>
+<p>Липсите зависят от натоварване, сложност и софтуер. Проверете процеса, не само броя.</p>
+</section>
+<section id="регистърът-изисква-съвкупност-и-правило-за-включване" class="level2">
+<h2 class="anchored" data-anchor-id="регистърът-изисква-съвкупност-и-правило-за-включване">Регистърът изисква съвкупност и правило за включване</h2>
+<p>Пациентският регистър проследява лица; масивът от процедури — събития; професионалният — специалисти. Определете обхват, задължителност на отчитане, обновяване и активен запис.</p>
+<p>Един човек има много процедури и клинични записи. Новият запис може да е преместване или административна промяна, а не ново заболяване. Грешното свързване разделя един човек или слива различни.</p>
+<p>Лица, посещения, зъби и процедури са различни знаменатели.</p>
+</section>
+<section id="дейността-на-нзок-не-е-честота-на-заболяванията" class="level2">
+<h2 class="anchored" data-anchor-id="дейността-на-нзок-не-е-честота-на-заболяванията">Дейността на НЗОК не е честота на заболяванията</h2>
+<p>Отчетите на Националната здравноосигурителна каса описват договорни партньори, отчетена/заплатена дейност или разход според масива. Проверете лица спрямо процедури и период на дейността спрямо плащането.</p>
+<p>Заплатената помощ не включва всяка частна услуга и неудовлетворена потребност. Пакет, кодове, отхвърлени отчети и ревизии влияят. Повече обтурации не доказват по-висока заболеваемост от кариес.</p>
+<p>НЗИС публикува електронно отчетени дентални лечения. Обхватът не е взаимозаменяем с плащанията на НЗОК. Посочете действителната система и метаданните.</p>
+</section>
+<section id="прочетете-метаданните-на-нси-и-нцоза" class="level2">
+<h2 class="anchored" data-anchor-id="прочетете-метаданните-на-нси-и-нцоза">Прочетете метаданните на НСИ и НЦОЗА</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Източник</th>
+<th>Употреба</th>
+<th>Проверка</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Национален статистически институт (НСИ)</td>
+<td>Население, ресурси, изследвания</td>
+<td>Местоживеене, дата, възраст, тегла</td>
+</tr>
+<tr class="even">
+<td>Национален център по обществено здраве и анализи (НЦОЗА)</td>
+<td>Здравна отчетност и справочни таблици</td>
+<td>Отчетна единица, покритие, определения</td>
+</tr>
+<tr class="odd">
+<td>Регионална съпоставка</td>
+<td>Ресурси или дейност на човек</td>
+<td>Еднаква територия/време; възрастов състав</td>
+</tr>
+</tbody>
+</table>
+<p>Използвайте годината на данните, не само на издаване. Справочникът „Здравеопазване“ ползва институционална отчетност; официалната таблица не е непременно изследване на заболявания.</p>
+</section>
+<section id="запазете-мерната-единица-при-изчисляване-на-дейност" class="level2">
+<h2 class="anchored" data-anchor-id="запазете-мерната-единица-при-изчисляване-на-дейност">Запазете мерната единица при изчисляване на дейност</h2>
+<p>А: 1 200 заплатени процедури за 10 000 жители. Б: 900 за 5 000. Дейност 120 срещу 180 процедури на 1 000 жители за годината, а не 12% срещу 18% болни.</p>
+<p>Проверете място на изпълнителя спрямо местоживеене, покритие, възраст и кодове. Един човек има няколко процедури. Повече дейност отразява достъп, капацитет, потребност, отчитане или финансиране.</p>
+<p>Процедурите сами не установяват риск от кариес, болестност от нелекувано заболяване или неудовлетворена потребност.</p>
+</section>
+<section id="определете-корпуса-и-единицата-за-кодиране" class="level2">
+<h2 class="anchored" data-anchor-id="определете-корпуса-и-единицата-за-кодиране">Определете корпуса и единицата за кодиране</h2>
+<p>Подберете корпус, например всички допустими листовки през определен месец. Определете единица: листовка, абзац или смислова единица. Решете за повече от един код и за подразбиращ се смисъл.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Подход</th>
+<th>Изходна основа</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Конвенционален</td>
+<td>Категории от материала</td>
+</tr>
+<tr class="even">
+<td>Насочен</td>
+<td>Категории от теоретична рамка</td>
+</tr>
+<tr class="odd">
+<td>Сумативен</td>
+<td>Броене и контекстуално тълкуване</td>
+</tr>
+</tbody>
+</table>
+<p>Броенето на дума не е тълкуване на смисъл. Липсата на „цена“ не доказва липса на финансово съдържание.</p>
+</section>
+<section id="направете-кодирането-проверимо" class="level2">
+<h2 class="anchored" data-anchor-id="направете-кодирането-проверимо">Направете кодирането проверимо</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Код</th>
+<th>Включване</th>
+<th>Изключване</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Цена</td>
+<td>Такса/невъзможност за плащане влияе на достъпа</td>
+<td>Пътуване без финансово твърдение</td>
+</tr>
+<tr class="even">
+<td>Страх</td>
+<td>Тревожност/очаквана болка влияе на посещение</td>
+<td>Болка без посочено избягване</td>
+</tr>
+<tr class="odd">
+<td>Организация</td>
+<td>Часове, записване, чакане влияе на достъпа</td>
+<td>Само общо недоволство</td>
+</tr>
+</tbody>
+</table>
+<p>„Страхувах се от инжекцията и не можех да платя таксата.“ Кодирайте цена и страх, ако е допустимо. Запазете контекста. Пилотирайте независимо, обсъдете неяснотите и пазете версиите и решенията.</p>
+</section>
+<section id="дял-на-листовки-не-е-дял-на-пациенти" class="level2">
+<h2 class="anchored" data-anchor-id="дял-на-листовки-не-е-дял-на-пациенти">Дял на листовки не е дял на пациенти</h2>
+<p>20 листовки: 8 споменават такси, 5 страх, 3 и двете. Такси: 40%; страх: 25%; поне едно: (8 + 5 − 3)/20 = 50%. Категориите се припокриват.</p>
+<p>Това са дялове листовки, а не пациенти с пречки или тревожност. Версии от една клиника не са непременно независими. Съветът в текста не доказва прочитане, разбиране или изпълнение.</p>
+<p>Обяснете подбор, дубликати/версии, кодове и разминавания с примери.</p>
+</section>
+<section id="триангулацията-изследва-съвпадения-и-разминавания" class="level2">
+<h2 class="anchored" data-anchor-id="триангулацията-изследва-съвпадения-и-разминавания">Триангулацията изследва съвпадения и разминавания</h2>
+<p>Използвайте различни методи, източници или изследователи за един въпрос. Съвпадението подкрепя тълкуване, но обща систематична грешка също създава съгласие. Разминаването се изследва, не се осреднява.</p>
+<p>Документът отразява съвет; наблюдението — кратко указание; пациентът не помни ясен план. Определения, време, правила за запис или неразбиране могат да обяснят това. Съгласувайте лице/среща и време.</p>
+<p>Повече методи не установяват автоматично причинност или една безспорна истина.</p>
+</section>
+<section id="смесените-методи-изискват-интеграция" class="level2">
+<h2 class="anchored" data-anchor-id="смесените-методи-изискват-интеграция">Смесените методи изискват интеграция</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Дизайн</th>
+<th>Дентално приложение</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Проучвателен последователен</td>
+<td>Интервюта откриват пречки → съставяне и проверка на въпросник</td>
+</tr>
+<tr class="even">
+<td>Обяснителен последователен</td>
+<td>Закономерност в анкета → интервюта за обяснение</td>
+</tr>
+<tr class="odd">
+<td>Конвергентен</td>
+<td>Паралелни качествени и количествени данни → съпоставка</td>
+</tr>
+</tbody>
+</table>
+<p>Уточнете как един етап определя подбора или инструмента, или съставете обща таблица на резултатите. Полето за свободен текст само не установява дизайн със смесени методи.</p>
+</section>
+<section id="общата-таблица-подпомага-обяснението" class="level2">
+<h2 class="anchored" data-anchor-id="общата-таблица-подпомага-обяснението">Общата таблица подпомага обяснението</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Условна находка</th>
+<th>Тълкуване</th>
+<th>Следваща проверка</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>70/100 записа отразяват съвет</td>
+<td>Документирането е често</td>
+<td>Същото определение при наблюдение?</td>
+</tr>
+<tr class="even">
+<td>Пациенти описват прибързани обяснения</td>
+<td>Записът може да надхвърля разбирането</td>
+<td>Проверява ли се разбирането?</td>
+</tr>
+<tr class="odd">
+<td>Вечерните пациенти имат по-малък избор</td>
+<td>Графикът влияе на достъпа</td>
+<td>Други сесии; правила за записване</td>
+</tr>
+</tbody>
+</table>
+<p>Редовете свързват различни данни, а не пряко сравними проценти. Запазете ограниченията и изследвайте противоречащите случаи.</p>
+</section>
+<section id="съществуващите-записи-също-изискват-защита" class="level2">
+<h2 class="anchored" data-anchor-id="съществуващите-записи-също-изискват-защита">Съществуващите записи също изискват защита</h2>
+<p>Определете минимални полета, институционално разрешение и приложима етична оценка, законосъобразност, сигурност и достъп до ключа. Съществуващият запис не допуска неограничено вторично изследване.</p>
+<p>Отстранете преки и косвени идентификатори. Оценете редки диагнози, малки клетки и дословни разкази. Публичните агрегати намаляват много рискове, но изискват оценка за разкриване и правилно тълкуване.</p>
+<p>Здравните данни изискват основание по чл. 6, условие по чл. 9 и приложими гаранции по чл. 89. „Ретроспективно“ само не е освобождаване от съгласие или правно основание.</p>
+</section>
+<section id="източници" class="level2">
+<h2 class="anchored" data-anchor-id="източници">Източници</h2>
+<ul>
+<li><a href="https://doi.org/10.1136/bmj.311.6998.182">Mays N, Pope C (1995). Observational methods in health care settings. DOI: 10.1136/bmj.311.6998.182.</a></li>
+<li><a href="https://doi.org/10.1016/j.jclinepi.2013.08.015">McCambridge J et al.&nbsp;(2014). Hawthorne effect review. DOI: 10.1016/j.jclinepi.2013.08.015.</a></li>
+<li><a href="https://doi.org/10.3316/QRJ0902027">Bowen GA (2009). Document analysis. DOI: 10.3316/QRJ0902027.</a></li>
+<li><a href="https://doi.org/10.1177/1049732305276687">Hsieh HF, Shannon SE (2005). Content analysis. DOI: 10.1177/1049732305276687.</a></li>
+<li><a href="https://doi.org/10.1111/1475-6773.12117">Fetters MD et al.&nbsp;(2013). Mixed-methods integration. DOI: 10.1111/1475-6773.12117.</a></li>
+<li><a href="https://www.nhif.bg/bg/nzok/anual_report">National Health Insurance Fund (НЗОК). Annual reports; no DOI.</a></li>
+<li><a href="https://www.nsi.bg/index.php/statistical-data/241">NSI (НСИ). Healthcare institutional statistics and metadata; no DOI.</a></li>
+<li><a href="https://ncpha.government.bg/index/124-spravochnik-zdraveopazvane.html?lang=bg">NCPHA (НЦОЗА). Healthcare reference book and reporting sources; no DOI.</a></li>
+<li><a href="https://his.bg/bg/statistical-reports/dental/2025">National Health Information System (НЗИС). Dental care 2025; no DOI.</a></li>
+<li><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj">Regulation (EU) 2016/679 (GDPR), Arts 5, 6, 9, 13–14, 32, 89; no DOI.</a></li>
+</ul>
+
+
+</section>
+
+ ]]></description>
+  <category>Български</category>
+  <category>Обществено дентално здраве</category>
+  <category>Dental Medicine</category>
+  <category>2026/2027</category>
+  <category>Социологически методи</category>
+  <guid>https://kostadinoff.github.io/15-minute-learning/dental-public-health-observation-documentary-bg.html</guid>
+  <pubDate>Fri, 27 Nov 2026 22:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>14. Observation and documentary methods — 15-minute reading</title>
+  <dc:creator>Kostadin Kostadinov</dc:creator>
+  <link>https://kostadinoff.github.io/15-minute-learning/dental-public-health-observation-documentary-en.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+
+<p><a href="../2026-2027-classes/dental-14-en.pdf">PDF</a> · <a href="../15-minute-learning/dental-public-health-observation-documentary-bg.html">BG / EN</a> · <a href="../learning-tasks/dental-public-health-observation-documentary-en.html">Tasks</a></p>
+<p>Read before class, following the distinctions and worked examples. All numerical datasets and exercise quotations are hypothetical. This text prepares a 90-minute practical.</p>
+<section id="compare-action-experience-and-documentary-traces" class="level2">
+<h2 class="anchored" data-anchor-id="compare-action-experience-and-documentary-traces">Compare action, experience and documentary traces</h2>
+<p>Define an observation unit and checklist; distinguish observer roles and reactivity; extract and appraise documentary data; code content; integrate methods without confusing activity with disease.</p>
+<p>90-minute practical: systematic observation, dental records and official data, content analysis, triangulation and five group tasks.</p>
+</section>
+<section id="choose-evidence-that-answers-the-question" class="level2">
+<h2 class="anchored" data-anchor-id="choose-evidence-that-answers-the-question">Choose evidence that answers the question</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Source</th>
+<th>Limit</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Was prevention explained?</td>
+<td>Direct observation</td>
+<td>Unobserved encounters; private understanding</td>
+</tr>
+<tr class="even">
+<td>Was it documented?</td>
+<td>Clinical record</td>
+<td>Undocumented communication</td>
+</tr>
+<tr class="odd">
+<td>How was it experienced?</td>
+<td>Patient interview</td>
+<td>Recall and disclosure</td>
+</tr>
+<tr class="even">
+<td>What was reimbursed?</td>
+<td>NHIF administrative activity</td>
+<td>Unclaimed/private care</td>
+</tr>
+</tbody>
+</table>
+<p>Class 13 examined reported experience. This class adds observed actions and traces created for other purposes.</p>
+</section>
+<section id="observation-needs-a-question-and-protocol" class="level2">
+<h2 class="anchored" data-anchor-id="observation-needs-a-question-and-protocol">Observation needs a question and protocol</h2>
+<p>Systematically record events, interactions and context using explicit rules. A casual impression that patients seem confused is a starting question, not a reproducible dataset.</p>
+<p>Observe whether understanding is checked during eligible adult preventive consultations. Define setting, participants, encounter boundaries, observer position and recording procedure.</p>
+<p>An observational design and the observation method are different classifications. Direct observation can contribute to an audit, qualitative study or mixed-methods evaluation.</p>
+</section>
+<section id="role-structure-and-disclosure-are-separate-axes" class="level2">
+<h2 class="anchored" data-anchor-id="role-structure-and-disclosure-are-separate-axes">Role, structure and disclosure are separate axes</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Axis</th>
+<th>Alternatives</th>
+<th>Decision</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Role</td>
+<td>Participant / non-participant</td>
+<td>Does the researcher take part?</td>
+</tr>
+<tr class="even">
+<td>Structure</td>
+<td>Structured / unstructured</td>
+<td>Checklist or open field notes?</td>
+</tr>
+<tr class="odd">
+<td>Disclosure</td>
+<td>Overt / covert</td>
+<td>Do people know they are studied?</td>
+</tr>
+</tbody>
+</table>
+<p>A non-participant may openly use a structured checklist. A participant can use systematic categories. Covert clinical observation requires specific ethical justification; it is not the routine solution to reactivity.</p>
+</section>
+<section id="define-the-event-before-the-checklist" class="level2">
+<h2 class="anchored" data-anchor-id="define-the-event-before-the-checklist">Define the event before the checklist</h2>
+<p>Unit: one eligible whole consultation. Event: the professional explicitly asks the patient to explain the agreed home-care plan in their own words. Record occurrence once per encounter, not the number of repeated prompts.</p>
+<p>Define eligibility in advance. Distinguish yes, no, not observable and not applicable. No means a complete eligible opportunity was observed without the event; observer absence is not no.</p>
+<p>This teaching communication checklist is not a clinical standard or a validated quality instrument.</p>
+</section>
+<section id="use-observable-indicators" class="level2">
+<h2 class="anchored" data-anchor-id="use-observable-indicators">Use observable indicators</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Operational rule</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Home-care plan stated</td>
+<td>At least one explicit patient-specific action</td>
+</tr>
+<tr class="even">
+<td>Invitation for questions</td>
+<td>An explicit invitation, not inferred from silence</td>
+</tr>
+<tr class="odd">
+<td>Understanding checked</td>
+<td>Patient asked to explain plan in own words</td>
+</tr>
+<tr class="even">
+<td>Interruption</td>
+<td>External interruption breaks conversation; record context</td>
+</tr>
+</tbody>
+</table>
+<p>Record encounter code, observer, session, duration and visibility. Avoid names and unnecessary clinical details. A declined request is not an objective measure of an “uncooperative patient”.</p>
+</section>
+<section id="sample-sessions-as-well-as-encounters" class="level2">
+<h2 class="anchored" data-anchor-id="sample-sessions-as-well-as-encounters">Sample sessions as well as encounters</h2>
+<p>Cover relevant days, times, providers and encounter types. Specify whether every eligible encounter in a sampled session or selected events are observed. One quiet morning does not represent the whole practice.</p>
+<p>Cooperative clinicians may differ from refusers; complex visits may cluster later in the day. Document exclusions, refusals, visibility and repeated visits.</p>
+<p>Encounters within one clinician or clinic may be correlated. A hundred encounters from one clinician do not represent a hundred independent clinicians.</p>
+</section>
+<section id="separate-description-from-interpretation" class="level2">
+<h2 class="anchored" data-anchor-id="separate-description-from-interpretation">Separate description from interpretation</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Descriptive note</th>
+<th>Interpretation to test</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Patient looked at clock twice after fee was stated</td>
+<td>Patient was anxious about price</td>
+</tr>
+<tr class="even">
+<td>Clinician continued while patient began speaking</td>
+<td>Clinician ignored patient</td>
+</tr>
+<tr class="odd">
+<td>Patient asked what an instruction meant</td>
+<td>Patient has low health literacy</td>
+</tr>
+</tbody>
+</table>
+<p>Keep analytic memos about the observer’s role and assumptions. Preserve sequence, context and alternative explanations. Interpretations need a transparent link to field material.</p>
+</section>
+<section id="agreement-requires-shared-rules" class="level2">
+<h2 class="anchored" data-anchor-id="agreement-requires-shared-rules">Agreement requires shared rules</h2>
+<p>20 encounters: both yes 6; A yes/B no 2; A no/B yes 2; both no 10. Observed agreement = 16/20 = 80%. Each labels 8/20 yes. Expected agreement = 0.4² + 0.6² = 0.52.</p>
+<p>κ = (observed − expected)/(1 − expected) = (0.80 − 0.52)/(1 − 0.52) ≈ 0.58. Agreement is not validity: both observers can use the wrong definition. Category prevalence affects κ.</p>
+<p>Train, pilot independently, inspect disagreements and freeze rules before the main study.</p>
+</section>
+<section id="observation-can-change-behaviour" class="level2">
+<h2 class="anchored" data-anchor-id="observation-can-change-behaviour">Observation can change behaviour</h2>
+<p>Awareness of research participation may change behaviour. Direction and size depend on context; no universal correction percentage exists. Accurate recording of an observed session can still misrepresent routine practice.</p>
+<p>Use a consistent unobtrusive position, familiarisation and repeated sessions; avoid feedback during measurement; compare other sources. These steps do not prove reactivity has disappeared.</p>
+<p>Do not secretly film clinical care to remove the effect. Plan consent, privacy, access and review, including effects on staff.</p>
+</section>
+<section id="a-document-is-produced-for-a-purpose" class="level2">
+<h2 class="anchored" data-anchor-id="a-document-is-produced-for-a-purpose">A document is produced for a purpose</h2>
+<p>Systematic selection, appraisal, extraction and interpretation of existing records: clinical notes, registers, administrative files, patient leaflets, policies and official tables. Quantitative abstraction and qualitative interpretation answer different questions.</p>
+<p>Notes support care and accountability; claims support reimbursement; leaflets inform or persuade. They were not necessarily created for your research. Ask who produced them, for whom, when and under which rules.</p>
+</section>
+<section id="appraise-before-extracting-numbers" class="level2">
+<h2 class="anchored" data-anchor-id="appraise-before-extracting-numbers">Appraise before extracting numbers</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Check</th>
+<th>Dental example</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Authenticity/provenance</td>
+<td>Original record or later transcription?</td>
+</tr>
+<tr class="even">
+<td>Credibility</td>
+<td>Contemporaneous and consistent recording?</td>
+</tr>
+<tr class="odd">
+<td>Coverage/selection</td>
+<td>Private care, non-attenders or closed clinics absent?</td>
+</tr>
+<tr class="even">
+<td>Meaning/comparability</td>
+<td>What did this code mean in that year?</td>
+</tr>
+</tbody>
+</table>
+<p>Record version, access date, reporting period and eligibility. A revised official table can legitimately differ from an earlier release.</p>
+</section>
+<section id="use-an-extraction-form-and-data-dictionary" class="level2">
+<h2 class="anchored" data-anchor-id="use-an-extraction-form-and-data-dictionary">Use an extraction form and data dictionary</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Field</th>
+<th>Rule</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Study ID/date</td>
+<td>Use study code and only necessary date precision</td>
+</tr>
+<tr class="even">
+<td>Eligibility</td>
+<td>Same population and inclusion window</td>
+</tr>
+<tr class="odd">
+<td>Advice documented</td>
+<td>Explicit statement; do not infer from a billing code</td>
+</tr>
+<tr class="even">
+<td>Missing/not applicable</td>
+<td>Separate codes and reasons when available</td>
+</tr>
+<tr class="odd">
+<td>Source/extractor</td>
+<td>Traceable field or page; no identifiers in output</td>
+</tr>
+</tbody>
+</table>
+<p>Pilot, independently double-extract a subset, resolve discrepancies and check duplicates, ranges and chronology. Preserve a protected raw extract and a reproducible correction history.</p>
+</section>
+<section id="no-entry-does-not-always-mean-no-event" class="level2">
+<h2 class="anchored" data-anchor-id="no-entry-does-not-always-mean-no-event">No entry does not always mean no event</h2>
+<p>100 eligible records: 70 explicitly document advice, 10 explicitly state no advice, 20 are silent. Documentation = 70/100 = 70%. Among 80 explicit records, 70/80 = 87.5% state advice.</p>
+<p>Silence cannot be coded as no actual advice without a justified rule. Even explicit entries can misclassify delivery. Documentation is not the true frequency of counselling.</p>
+<p>Missingness may depend on workload, complexity and software. Examine the process, not only the count.</p>
+</section>
+<section id="a-register-needs-a-population-and-inclusion-rule" class="level2">
+<h2 class="anchored" data-anchor-id="a-register-needs-a-population-and-inclusion-rule">A register needs a population and inclusion rule</h2>
+<p>A patient register follows people; a procedure database follows events; a professional register follows practitioners. Determine catchment, reporting obligations, update frequency and definition of an active record.</p>
+<p>One person can have several procedures and clinic records. A new entry may be a move or an administrative update, not new disease. Linkage errors can split one person or merge different people.</p>
+<p>People, visits, teeth and procedures are different denominators.</p>
+</section>
+<section id="nhif-activity-is-not-population-disease-frequency" class="level2">
+<h2 class="anchored" data-anchor-id="nhif-activity-is-not-population-disease-frequency">NHIF activity is not population disease frequency</h2>
+<p>National Health Insurance Fund reports describe contracted providers, reported/paid activity or expenditure, depending on the dataset. Check people versus procedures, and service period versus payment period.</p>
+<p>Reimbursed care excludes some privately paid services and unmet need. Benefits, coding, rejected claims and revisions affect totals. More paid restorations do not prove higher caries incidence.</p>
+<p>The National Health Information System publishes electronic dental-treatment statistics. Its scope is not interchangeable with NHIF reimbursement. Name the actual system and metadata.</p>
+</section>
+<section id="read-nsi-and-ncpha-metadata" class="level2">
+<h2 class="anchored" data-anchor-id="read-nsi-and-ncpha-metadata">Read NSI and NCPHA metadata</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Source</th>
+<th>Use</th>
+<th>Check</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>National Statistical Institute (NSI)</td>
+<td>Population, resources, surveys</td>
+<td>Residence, reference date, age, weights</td>
+</tr>
+<tr class="even">
+<td>National Center of Public Health and Analyses (NCPHA)</td>
+<td>Health reporting and reference tables</td>
+<td>Reporting unit, coverage, definitions</td>
+</tr>
+<tr class="odd">
+<td>Regional comparison</td>
+<td>Resources or activity per population</td>
+<td>Same geography/time; age composition</td>
+</tr>
+</tbody>
+</table>
+<p>Use the data year, not only publication year. The joint Healthcare reference book uses institutional reporting; an official table is not necessarily a disease survey.</p>
+</section>
+<section id="keep-the-unit-when-calculating-activity" class="level2">
+<h2 class="anchored" data-anchor-id="keep-the-unit-when-calculating-activity">Keep the unit when calculating activity</h2>
+<p>A: 1,200 reimbursed procedures for 10,000 residents. B: 900 for 5,000. Activity is 120 versus 180 procedures per 1,000 residents for the year, not 12% versus 18% diseased.</p>
+<p>Check provider location versus residence, coverage, age and code comparability. One person can contribute multiple procedures. Higher activity may reflect access, capacity, need, reporting or financing.</p>
+<p>Procedure counts alone cannot establish caries risk, untreated-disease prevalence or unmet need.</p>
+</section>
+<section id="define-the-corpus-and-coding-unit" class="level2">
+<h2 class="anchored" data-anchor-id="define-the-corpus-and-coding-unit">Define the corpus and coding unit</h2>
+<p>Select a corpus, for example all eligible clinic leaflets available in a specified month. Define a coding unit: leaflet, paragraph or meaning unit. Decide whether multiple codes and implicit meanings are allowed.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Approach</th>
+<th>Starting point</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Conventional</td>
+<td>Categories developed from material</td>
+</tr>
+<tr class="even">
+<td>Directed</td>
+<td>Categories guided by a framework</td>
+</tr>
+<tr class="odd">
+<td>Summative</td>
+<td>Counts followed by contextual interpretation</td>
+</tr>
+</tbody>
+</table>
+<p>Counting a word is not interpreting meaning. No occurrence of “cost” does not prove absence of financial content.</p>
+</section>
+<section id="make-coding-decisions-inspectable" class="level2">
+<h2 class="anchored" data-anchor-id="make-coding-decisions-inspectable">Make coding decisions inspectable</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Code</th>
+<th>Include</th>
+<th>Exclude</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cost</td>
+<td>Fee/inability to pay affects access</td>
+<td>Travel time without financial statement</td>
+</tr>
+<tr class="even">
+<td>Fear</td>
+<td>Anxiety/anticipated pain affects attendance</td>
+<td>Pain without stated avoidance</td>
+</tr>
+<tr class="odd">
+<td>Organisation</td>
+<td>Hours, booking or waiting affects access</td>
+<td>General dissatisfaction only</td>
+</tr>
+</tbody>
+</table>
+<p>“I feared the injection and could not pay the fee.” Code cost and fear if multiple coding is allowed. Preserve context. Pilot independently, discuss ambiguity and retain codebook revisions and decision records.</p>
+</section>
+<section id="a-percentage-of-leaflets-is-not-a-percentage-of-patients" class="level2">
+<h2 class="anchored" data-anchor-id="a-percentage-of-leaflets-is-not-a-percentage-of-patients">A percentage of leaflets is not a percentage of patients</h2>
+<p>20 leaflets: 8 mention fees, 5 fear, 3 both. Fees: 40%; fear: 25%; either: (8 + 5 − 3)/20 = 50%. Categories overlap.</p>
+<p>These are leaflet proportions, not patients with cost barriers or anxiety. Versions from one clinic may not be independent. Presence of advice does not show that patients saw, understood or followed it.</p>
+<p>Explain selection, duplicates/versions, code definitions and disagreements with examples.</p>
+</section>
+<section id="triangulation-examines-agreement-and-disagreement" class="level2">
+<h2 class="anchored" data-anchor-id="triangulation-examines-agreement-and-disagreement">Triangulation examines agreement and disagreement</h2>
+<p>Use different methods, sources or investigators for the same question. Agreement can strengthen an interpretation, but shared bias also creates agreement. Disagreement is evidence to investigate, not an error to average away.</p>
+<p>Records document advice; observation shows brief instructions; the patient recalls no clear plan. Definitions, timing, documentation conventions or failed understanding may explain this. Align person/encounter and time before comparing.</p>
+<p>More methods do not automatically establish causation or one unquestionable truth.</p>
+</section>
+<section id="mixed-methods-require-integration" class="level2">
+<h2 class="anchored" data-anchor-id="mixed-methods-require-integration">Mixed methods require integration</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Design</th>
+<th>Dental application</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Exploratory sequential</td>
+<td>Interviews identify barriers → build and test questionnaire</td>
+</tr>
+<tr class="even">
+<td>Explanatory sequential</td>
+<td>Survey pattern → interviews explore explanations</td>
+</tr>
+<tr class="odd">
+<td>Convergent</td>
+<td>Collect qualitative and quantitative material in parallel → compare aligned results</td>
+</tr>
+</tbody>
+</table>
+<p>Specify how one phase informs sampling or instruments, or create a joint display connecting findings. A free-text box alone does not establish a mixed-methods design.</p>
+</section>
+<section id="use-a-joint-display-to-develop-explanations" class="level2">
+<h2 class="anchored" data-anchor-id="use-a-joint-display-to-develop-explanations">Use a joint display to develop explanations</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Hypothetical finding</th>
+<th>Interpretation</th>
+<th>Next check</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>70/100 records document advice</td>
+<td>Documentation is common</td>
+<td>Same definition in observation?</td>
+</tr>
+<tr class="even">
+<td>Patients describe rushed explanations</td>
+<td>Recording may exceed understanding</td>
+<td>Observe checks of understanding</td>
+</tr>
+<tr class="odd">
+<td>Evening attenders report fewer options</td>
+<td>Schedule may shape access</td>
+<td>Sample other sessions; clarify booking</td>
+</tr>
+</tbody>
+</table>
+<p>Rows connect different evidence, not directly comparable percentages. Preserve each source’s limits and investigate contradictory cases.</p>
+</section>
+<section id="existing-records-still-require-data-governance" class="level2">
+<h2 class="anchored" data-anchor-id="existing-records-still-require-data-governance">Existing records still require data governance</h2>
+<p>Define minimum fields, obtain institutional permission and appropriate ethics review, establish lawful processing, security and access to the linkage key. Existing records do not permit unrestricted secondary research.</p>
+<p>Remove direct and indirect identifiers. Assess rare diagnoses, small cells and verbatim narratives. Public aggregates reduce many privacy risks but still need disclosure assessment and valid interpretation.</p>
+<p>Health data need an Article 6 basis, Article 9 condition and relevant Article 89 safeguards. “Retrospective” is not a consent waiver or legal basis by itself.</p>
+</section>
+<section id="sources" class="level2">
+<h2 class="anchored" data-anchor-id="sources">Sources</h2>
+<ul>
+<li><a href="https://doi.org/10.1136/bmj.311.6998.182">Mays N, Pope C (1995). Observational methods in health care settings. DOI: 10.1136/bmj.311.6998.182.</a></li>
+<li><a href="https://doi.org/10.1016/j.jclinepi.2013.08.015">McCambridge J et al.&nbsp;(2014). Hawthorne effect review. DOI: 10.1016/j.jclinepi.2013.08.015.</a></li>
+<li><a href="https://doi.org/10.3316/QRJ0902027">Bowen GA (2009). Document analysis. DOI: 10.3316/QRJ0902027.</a></li>
+<li><a href="https://doi.org/10.1177/1049732305276687">Hsieh HF, Shannon SE (2005). Content analysis. DOI: 10.1177/1049732305276687.</a></li>
+<li><a href="https://doi.org/10.1111/1475-6773.12117">Fetters MD et al.&nbsp;(2013). Mixed-methods integration. DOI: 10.1111/1475-6773.12117.</a></li>
+<li><a href="https://www.nhif.bg/bg/nzok/anual_report">National Health Insurance Fund (НЗОК). Annual reports; no DOI.</a></li>
+<li><a href="https://www.nsi.bg/index.php/statistical-data/241">NSI (НСИ). Healthcare institutional statistics and metadata; no DOI.</a></li>
+<li><a href="https://ncpha.government.bg/index/124-spravochnik-zdraveopazvane.html?lang=bg">NCPHA (НЦОЗА). Healthcare reference book and reporting sources; no DOI.</a></li>
+<li><a href="https://his.bg/bg/statistical-reports/dental/2025">National Health Information System (НЗИС). Dental care 2025; no DOI.</a></li>
+<li><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj">Regulation (EU) 2016/679 (GDPR), Arts 5, 6, 9, 13–14, 32, 89; no DOI.</a></li>
+</ul>
+
+
+</section>
+
+ ]]></description>
+  <category>English</category>
+  <category>Dental Public Health</category>
+  <category>Dental Medicine</category>
+  <category>2026/2027</category>
+  <category>Sociological methods</category>
+  <guid>https://kostadinoff.github.io/15-minute-learning/dental-public-health-observation-documentary-en.html</guid>
+  <pubDate>Fri, 27 Nov 2026 22:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>13. Анкетен метод и интервю — 15-минутна подготовка</title>
+  <dc:creator>Kostadin Kostadinov</dc:creator>
+  <link>https://kostadinoff.github.io/15-minute-learning/dental-public-health-questionnaire-interview-bg.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+
+<p><a href="../2026-2027-classes/dental-13-bg.pdf">PDF</a> · <a href="../15-minute-learning/dental-public-health-questionnaire-interview-en.html">BG / EN</a> · <a href="../learning-tasks/dental-public-health-questionnaire-interview-bg.html">Задачи</a></p>
+<p>Прочетете преди занятието, като проследите разграниченията и примерите. Всички числови набори и цитати за задачите са условни. Текстът подготвя 90-минутно упражнение.</p>
+<section id="изследвайте-социалното-преживяване-наред-със-заболяването" class="level2">
+<h2 class="anchored" data-anchor-id="изследвайте-социалното-преживяване-наред-със-заболяването">Изследвайте социалното преживяване наред със заболяването</h2>
+<p>Да превърнем проблем на достъпа в измерими въпроси; да съставим и пилотираме въпросник; да разграничим дентални инструменти и грешки на извадката; да планираме интервю и етично събиране на данни.</p>
+<p>90-минутно упражнение: изследователска логика, въпросник, качество на измерването, интервю, етично проучване и пет групови задачи.</p>
+</section>
+<section id="клиничната-находка-не-обяснява-цялото-преживяване" class="level2">
+<h2 class="anchored" data-anchor-id="клиничната-находка-не-обяснява-цялото-преживяване">Клиничната находка не обяснява цялото преживяване</h2>
+<p>Прегледът установява нелекуван кариес. Анкетата проучва разходи, възприемана потребност и дентална тревожност. Интервюто изяснява как предишно преживяване е довело до избягване на посещения.</p>
+<p>Социалните роли, ресурси, норми, доверие и организация влияят върху поведението и ползването на помощ. Съобщеното преживяване е самостоятелен резултат. То не замества клиничната диагноза.</p>
+</section>
+<section id="методът-за-събиране-и-дизайнът-са-различни" class="level2">
+<h2 class="anchored" data-anchor-id="методът-за-събиране-и-дизайнът-са-различни">Методът за събиране и дизайнът са различни</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Равнище</th>
+<th>Пример</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Въпрос</td>
+<td>Кой е отложил необходима дентална помощ поради разходите?</td>
+</tr>
+<tr class="even">
+<td>Дизайн</td>
+<td>Срезово популационно проучване</td>
+</tr>
+<tr class="odd">
+<td>Метод</td>
+<td>Самопопълване на анкета или интервю</td>
+</tr>
+<tr class="even">
+<td>Инструмент</td>
+<td>Въпроси, отговори, припомняне и правила за оценяване</td>
+</tr>
+</tbody>
+</table>
+<p>И кохортното проучване, и проучването случай–контрола могат да използват интервю. Анкетата може да събира числа и свободен текст.</p>
+</section>
+<section id="определете-понятието-преди-въпросите" class="level2">
+<h2 class="anchored" data-anchor-id="определете-понятието-преди-въпросите">Определете понятието преди въпросите</h2>
+<p>Целева съвкупност: пълнолетни жители на определен район. Понятие: неудовлетворена възприемана потребност поради разходите през последните 12 месеца. Питайте за потребност, отлагане или неполучена помощ и после за причините.</p>
+<p>Липсата на посещение не е непременно неудовлетворена потребност. Затрудненото плащане не е доход. Страхът не е болка. Преди знаменателя определете дали единицата е човек, домакинство или посещение.</p>
+</section>
+<section id="изберете-начин-който-достига-до-населението" class="level2">
+<h2 class="anchored" data-anchor-id="изберете-начин-който-достига-до-населението">Изберете начин, който достига до населението</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Начин</th>
+<th>Предимство</th>
+<th>Риск</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Самопопълване на хартия/онлайн</td>
+<td>Уединение; еднакво представяне</td>
+<td>Грамотност и цифрово изключване</td>
+</tr>
+<tr class="even">
+<td>С интервюиращ</td>
+<td>Достъпно задаване и разясняване</td>
+<td>Влияние на интервюиращия</td>
+</tr>
+<tr class="odd">
+<td>Комбиниран</td>
+<td>Възможно по-добро покритие</td>
+<td>Необходима е оценка на ефекта</td>
+</tr>
+</tbody>
+</table>
+<p>Анкетният метод обичайно се свързва със самопопълване; структурираното интервю може да използва същия въпросник. Записвайте начина и езика. Онлайн връзката сама не определя вероятностен подбор.</p>
+</section>
+<section id="съобразете-вида-въпрос-с-целта" class="level2">
+<h2 class="anchored" data-anchor-id="съобразете-вида-въпрос-с-целта">Съобразете вида въпрос с целта</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Вид</th>
+<th>Пример</th>
+<th>Анализ</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Закрит, един отговор</td>
+<td>Време от последното посещение</td>
+<td>Непресичащи се категории</td>
+</tr>
+<tr class="even">
+<td>Повече от един отговор</td>
+<td>Причини: цена, време, страх, друга</td>
+<td>Сборът може да е над 100%</td>
+</tr>
+<tr class="odd">
+<td>Открит</td>
+<td>Опишете основната пречка</td>
+<td>Систематично кодиране на смисъла</td>
+</tr>
+<tr class="even">
+<td>Филтриращ</td>
+<td>Имало ли е потребност? При „не“ пропуснете отлагането</td>
+<td>Неприложимо ≠ липсващо</td>
+</tr>
+</tbody>
+</table>
+<p>Фактологичните въпроси, нагласите и съобщените преживявания измерват различни неща.</p>
+</section>
+<section id="отстранете-грешките-във-формулировката" class="level2">
+<h2 class="anchored" data-anchor-id="отстранете-грешките-във-формулировката">Отстранете грешките във формулировката</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Проблем</th>
+<th>Поправка</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>„Миете ли зъбите и ползвате ли конец редовно?“</td>
+<td>Разделете действията; уточнете честотата</td>
+</tr>
+<tr class="even">
+<td>„Защо занемарявате зъбите си?“</td>
+<td>Неутрално попитайте за пречки и поведение</td>
+</tr>
+<tr class="odd">
+<td>„Достъпна ли е отличната ни клиника?“</td>
+<td>Без похвала; пряко за разходите</td>
+</tr>
+<tr class="even">
+<td>„Колко пъти някога сте имали болка?“</td>
+<td>Ограничен и смислен период на припомняне</td>
+</tr>
+</tbody>
+</table>
+<p>Избягвайте пресичащи се възрастови групи, предположение за посещение и двойно отрицание. При основание включете „не знам“ и „предпочитам да не отговоря“, отделно от „не“.</p>
+</section>
+<section id="изградете-последователност-и-кодировъчна-книга" class="level2">
+<h2 class="anchored" data-anchor-id="изградете-последователност-и-кодировъчна-книга">Изградете последователност и кодировъчна книга</h2>
+<p>Информация и доброволно съгласие → допустимост → лесни въпроси за преживяното → тематични блокове → чувствителни характеристики → благодарност и контакт. Дайте ясни преходи и постоянен период в блока.</p>
+<p>Определете променливите, формулировките, кодовете и знаменателите. Разделете посочен, непосочен, незададен въпрос и без отговор. Проверете преходите и пазете версията и историята на промените.</p>
+</section>
+<section id="ликертовият-въпрос-е-порядков-скалата-изисква-доказателства" class="level2">
+<h2 class="anchored" data-anchor-id="ликертовият-въпрос-е-порядков-скалата-изисква-доказателства">Ликертовият въпрос е порядков; скалата изисква доказателства</h2>
+<p>„Мога да си запиша час за дентален преглед, когато имам нужда.“ Напълно несъгласен; несъгласен; нито едното; съгласен; напълно съгласен. Това е Ликертов въпрос, а не валидирана скала за достъп.</p>
+<p>Подредбата не гарантира равни разстояния. За отделен въпрос представете категориите. Сборът от сродни въпроси изисква доказателства за понятието, посоката и правилата за оценяване. Не събирайте несвързани въпроси.</p>
+<p>Обратното кодиране следва инструмента. „Неприложимо“ не е неутрална средна категория.</p>
+</section>
+<section id="уточнете-краищата-и-периода-на-вас" class="level2">
+<h2 class="anchored" data-anchor-id="уточнете-краищата-и-периода-на-вас">Уточнете краищата и периода на ВАС</h2>
+<p>Линия от 100 mm има краища „без болка“ и „най-силната въобразима болка“. Отбележете болката сега и измерете от началото. Отметка на 37 mm дава 37 mm по 100-милиметровата скала.</p>
+<p>Изборът на цяло число от 0 до 10 е числова рейтингова скала, а не непрекъсната визуална аналогова скала. Онлайн преоразмеряване, зрение и двигателни затруднения влияят. „Сега“ и „най-силна през последната седмица“ са различни резултати.</p>
+</section>
+<section id="ohip-14-измерва-въздействието-на-оралното-здраве" class="level2">
+<h2 class="anchored" data-anchor-id="ohip-14-измерва-въздействието-на-оралното-здраве">OHIP-14 измерва въздействието на оралното здраве</h2>
+<p>Краткият Oral Health Impact Profile съдържа 14 въпроса от седем концептуални области на качеството на живот, свързано с оралното здраве. Обичайното адитивно оценяване е 0–4 на въпрос, сбор 0–56; повече точки означават по-чести неблагоприятни въздействия.</p>
+<p>Това не е брой кариозни зъби. Клиничното състояние и преживяването се различават. Първоначалната валидация е сред възрастни австралийци; валидността не се пренася автоматично.</p>
+<p>Запазете валидирания език, въпроси, отговори, период и правила за липси. Свободният превод не е валидиран български OHIP-14.</p>
+</section>
+<section id="das-и-mdas-имат-различни-диапазони" class="level2">
+<h2 class="anchored" data-anchor-id="das-и-mdas-имат-различни-диапазони">DAS и MDAS имат различни диапазони</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Инструмент</th>
+<th>Оценяване</th>
+<th>Значение</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>DAS на Corah</td>
+<td>4 въпроса × 1–5; сбор 4–20</td>
+<td>По-ранна скала за дентална тревожност</td>
+</tr>
+<tr class="even">
+<td>MDAS</td>
+<td>5 въпроса × 1–5; сбор 5–25</td>
+<td>Включва тревожност от инжектиране</td>
+</tr>
+<tr class="odd">
+<td>MDAS ≥ 19</td>
+<td>Обичаен сигнал за висока тревожност</td>
+<td>Не е диагноза фобия</td>
+</tr>
+</tbody>
+</table>
+<p>Едно число има различен смисъл при различни скали. Сборът не доказва единна латентна размерност. Проверете доказателствата за съвкупността, целта и езика.</p>
+</section>
+<section id="не-измисляйте-липсващи-отговори" class="level2">
+<h2 class="anchored" data-anchor-id="не-измисляйте-липсващи-отговори">Не измисляйте липсващи отговори</h2>
+<p>MDAS: 3, 4, 4, 3, 5 → 19/25 — обичаен сигнал за висока тревожност. Отделен OHIP-14: 0, 1, 2, 0, 1, 0, 2, 1, 0, 1, 0, 0, 1, 1 → 10/56.</p>
+<p>Пропуснат MDAS отговор не означава „без тревожност“, а пропуснат OHIP отговор — „никога“. Предварително задайте правилото на избраната версия и посочете броя изчислими сборове.</p>
+</section>
+<section id="когнитивната-проверка-и-пилотът-имат-различни-цели" class="level2">
+<h2 class="anchored" data-anchor-id="когнитивната-проверка-и-пилотът-имат-различни-цели">Когнитивната проверка и пилотът имат различни цели</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Етап</th>
+<th>Какво проверява</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Езикова адаптация</td>
+<td>Еквивалентност на понятията; експертна и пациентска оценка</td>
+</tr>
+<tr class="even">
+<td>Когнитивно интервю</td>
+<td>Разбиране, припомняне и избор на отговор</td>
+</tr>
+<tr class="odd">
+<td>Теренен пилот</td>
+<td>Набиране, натоварване, преходи и липси</td>
+</tr>
+<tr class="even">
+<td>Фиксиране на версията</td>
+<td>Документирани поправки преди основното изследване</td>
+</tr>
+</tbody>
+</table>
+<p>Пилотът проверява приложимостта. Малък удобен пилот сам не валидира скала. След промени в текста или прилагането проверете отново.</p>
+</section>
+<section id="рамката-определя-кой-може-да-бъде-достигнат" class="level2">
+<h2 class="anchored" data-anchor-id="рамката-определя-кой-може-да-бъде-достигнат">Рамката определя кой може да бъде достигнат</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Решение</th>
+<th>Пример за достъп</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Целева съвкупност</td>
+<td>Пълнолетни жители, включително непосещаващи</td>
+</tr>
+<tr class="even">
+<td>Рамка</td>
+<td>Подходящ адресен/поименен списък със законосъобразен достъп</td>
+</tr>
+<tr class="odd">
+<td>Вероятностна извадка</td>
+<td>Известни ненулеви вероятности; възможни страти/гнезда</td>
+</tr>
+<tr class="even">
+<td>Извадка по удобство</td>
+<td>Клинични доброволци или отворена онлайн връзка</td>
+</tr>
+</tbody>
+</table>
+<p>Клиничната извадка описва участвалите ползватели. По определение пропуска непосещаващите и сама не оценява потребността в района. Размерът не премахва грешката при подбора.</p>
+</section>
+<section id="посочете-знаменателя-на-дела-на-отговорилите" class="level2">
+<h2 class="anchored" data-anchor-id="посочете-знаменателя-на-дела-на-отговорилите">Посочете знаменателя на дела на отговорилите</h2>
+<p>Всичките 200 избрани са допустими; 120 завършват, без частични и неизвестна допустимост. Дял на пълните отговори = 120/200 = 60%. От отговорилите 36 отлагат: 30% от отговорилите.</p>
+<p>Отчетете завършено, частично, отказ, неустановен контакт, недопустимост и неизвестна допустимост. Показателите на AAPOR третират категориите различно. Кликовете не дават знаменател от допустими лица.</p>
+<p>Делът на отговорилите сам не измерва грешката от неотговаряне. Сравнете налични характеристики и причини за неучастие.</p>
+</section>
+<section id="надеждност-и-валидност-отговарят-на-различни-въпроси" class="level2">
+<h2 class="anchored" data-anchor-id="надеждност-и-валидност-отговарят-на-различни-въпроси">Надеждност и валидност отговарят на различни въпроси</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Свойство</th>
+<th>Доказателства</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Съдържателна валидност</td>
+<td>Обхваща ли съдържанието желаното понятие за тези пациенти?</td>
+</tr>
+<tr class="even">
+<td>Конструктна валидност</td>
+<td>Подкрепят ли структурата и връзките тълкуването?</td>
+</tr>
+<tr class="odd">
+<td>Критериална валидност</td>
+<td>Съответствие с подходящ външен критерий, ако има</td>
+</tr>
+<tr class="even">
+<td>Надеждност</td>
+<td>Постоянство между въпроси, моменти или оценители</td>
+</tr>
+</tbody>
+</table>
+<p>Хората отговарят устойчиво за „достъпна помощ“, но разбират осигурително покритие, пътуване или доход. Надеждността сама не установява желания смисъл.</p>
+</section>
+<section id="α-на-кронбах-описва-вътрешна-съгласуваност" class="level2">
+<h2 class="anchored" data-anchor-id="α-на-кронбах-описва-вътрешна-съгласуваност">α на Кронбах описва вътрешна съгласуваност</h2>
+<p>α = k/(k − 1) × (1 − Σ дисперсии на въпросите / дисперсия на общия сбор). Използват се данни от извадка; α не се изчислява от отговорите на един човек.</p>
+<p>Четири въпроса: сбор дисперсии 4, дисперсия на общия сбор 10. α = (4/3) × (1 − 4/10) = 0,80.</p>
+<p>Алфа зависи от ковариация, брой въпроси и извадка. Не доказва валидност или едномерност. Повторяемостта може да я повиши; няма универсален праг за всяка цел.</p>
+</section>
+<section id="ограничавайте-грешката-на-всеки-етап" class="level2">
+<h2 class="anchored" data-anchor-id="ограничавайте-грешката-на-всеки-етап">Ограничавайте грешката на всеки етап</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Грешка</th>
+<th>Мярка</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Покритие и подбор</td>
+<td>Подходяща рамка; описание на пропуснатите</td>
+</tr>
+<tr class="even">
+<td>Неотговаряне</td>
+<td>Достъпни начини, напомняния, анализ на контактите</td>
+</tr>
+<tr class="odd">
+<td>Припомняне и желателност</td>
+<td>Конкретен период; уединение и неутралност</td>
+</tr>
+<tr class="even">
+<td>Обработка</td>
+<td>Кодировъчна книга, диапазони/преходи, проследими поправки</td>
+</tr>
+</tbody>
+</table>
+<p>Претеглянето адресира измерени различия при допускания. Не възстановява неизмерени преживявания и не поправя автоматично лош въпрос.</p>
+</section>
+<section id="структура-и-дълбочина-са-отделни-решения" class="level2">
+<h2 class="anchored" data-anchor-id="структура-и-дълбочина-са-отделни-решения">Структура и дълбочина са отделни решения</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Подход</th>
+<th>Провеждане</th>
+<th>Цел</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Структурирано</td>
+<td>Еднакви текст, ред и правила</td>
+<td>Съпоставими анкетни отговори</td>
+</tr>
+<tr class="even">
+<td>Полуструктурирано</td>
+<td>Тематичен план и гъвкави уточнения</td>
+<td>Пречки и неочаквани обяснения</td>
+</tr>
+<tr class="odd">
+<td>Дълбочинно</td>
+<td>Подробно изучаване на преживяването</td>
+<td>Смисъл и лична история</td>
+</tr>
+</tbody>
+</table>
+<p>Дълбочинното интервю може да е полуструктурирано. Целенасоченото разнообразие изследва различни преживявания; не оценява популационни проценти. Обяснете набирането, достатъчността на информацията и позицията на изследователя.</p>
+</section>
+<section id="уточнявайте-без-да-внушавате-отговора" class="level2">
+<h2 class="anchored" data-anchor-id="уточнявайте-без-да-внушавате-отговора">Уточнявайте, без да внушавате отговора</h2>
+<p>„Разкажете за последния път, когато обмисляхте посещение при дентален лекар.“ → „Какво стана след това?“ → „Какво улесни или затрудни решението?“ → „Може ли пример?“ → „Пропуснахме ли нещо важно?“</p>
+<p>„Защото лечението беше прекалено скъпо ли?“ предлага обяснение. Тон, професионален статус и одобрение променят отговорите. Използвайте неутрални уточнения, обучение и рефлексивни записки за изследването.</p>
+</section>
+<section id="фокус-групата-използва-взаимодействието-като-данни" class="level2">
+<h2 class="anchored" data-anchor-id="фокус-групата-използва-взаимодействието-като-данни">Фокус групата използва взаимодействието като данни</h2>
+<p>Модераторът изследва съгласие, оспорване и развитие на идеи. Малка целенасочено съставена група обсъжда профилактични послания. Записвайте взаимодействието и несъгласието, а не само крайните позиции.</p>
+<p>Доминиращи участници и лекуващ лекар потискат критиката. Разделете групите при значими властови разлики. Поискайте дискретност, но обяснете, че поверителността извън групата не е гарантирана.</p>
+<p>Честотата на мнение във фокус групата не е разпространение в населението.</p>
+</section>
+<section id="съгласието-за-участие-и-основанието-по-gdpr-са-различни" class="level2">
+<h2 class="anchored" data-anchor-id="съгласието-за-участие-и-основанието-по-gdpr-са-различни">Съгласието за участие и основанието по GDPR са различни</h2>
+<p>Обяснете цел, натоварване, запис, цитати, дискомфорт и оттегляне. Отказът не влияе на лечение или оценка. Осигурете приложимата етична и институционална оценка преди набирането. Тук използвайте измислени случаи.</p>
+<p>Определете основание по чл. 6; здравните данни изискват и условие по чл. 9. Научната цел не е общо изключение. Чл. 89 предвижда минимизиране и, когато е подходящо, псевдонимизация.</p>
+<p>Изричното съгласие може да е подходящо основание в контекста. Съгласието за участие само не решава всички изисквания за защита.</p>
+</section>
+<section id="кодът-не-прави-участника-анонимен" class="level2">
+<h2 class="anchored" data-anchor-id="кодът-не-прави-участника-анонимен">Кодът не прави участника анонимен</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Състояние</th>
+<th>Последица</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Анонимни</td>
+<td>Няма разумно вероятен начин за идентифициране, включително косвен</td>
+</tr>
+<tr class="even">
+<td>Псевдонимизирани</td>
+<td>Ключ или други средства позволяват идентифициране; остават лични данни</td>
+</tr>
+<tr class="odd">
+<td>Аудио/цитати</td>
+<td>Глас, редки събития и места идентифицират без име</td>
+</tr>
+</tbody>
+</table>
+<p>Събирайте необходимото; отделете контакти и ключ; ограничете достъпа, шифровайте и определете срокове. Обяснете границите на оттегляне след действителна анонимизация; не обещавайте индивидуално заличаване от неидентифицируеми данни.</p>
+</section>
+<section id="източници" class="level2">
+<h2 class="anchored" data-anchor-id="източници">Източници</h2>
+<ul>
+<li><a href="https://doi.org/10.1111/j.1600-0528.1997.tb00941.x">Slade GD (1997). OHIP-14 development and validation. DOI: 10.1111/j.1600-0528.1997.tb00941.x.</a></li>
+<li><a href="https://doi.org/10.1177/00220345690480041801">Corah NL (1969). Development of a dental anxiety scale. DOI: 10.1177/00220345690480041801.</a></li>
+<li><a href="https://doi.org/10.1186/1472-6831-9-20">Humphris GM et al.&nbsp;(2009). MDAS UK norms and psychometrics. DOI: 10.1186/1472-6831-9-20.</a></li>
+<li><a href="https://doi.org/10.1007/BF02310555">Cronbach LJ (1951). Coefficient alpha. DOI: 10.1007/BF02310555.</a></li>
+<li><a href="https://doi.org/10.5116/ijme.4dfb.8dfd">Tavakol M, Dennick R (2011). Making sense of alpha. DOI: 10.5116/ijme.4dfb.8dfd.</a></li>
+<li><a href="https://doi.org/10.1002/acr.20543">Hawker GA et al.&nbsp;(2011). Measures of adult pain. DOI: 10.1002/acr.20543.</a></li>
+<li><a href="https://doi.org/10.1136/bmj.311.6999.251">Britten N (1995). Qualitative interviews. DOI: 10.1136/bmj.311.6999.251.</a></li>
+<li><a href="https://doi.org/10.1136/bmj.311.7000.299">Kitzinger J (1995). Focus groups. DOI: 10.1136/bmj.311.7000.299.</a></li>
+<li><a href="https://aapor.org/standards-and-ethics/best-practices/">AAPOR. Best Practices for Survey Research (official guidance; no DOI).</a></li>
+<li><a href="https://aapor.org/standards-and-ethics/standard-definitions/">AAPOR. Standard Definitions (dispositions and outcome rates; no DOI).</a></li>
+<li><a href="https://dentalanxiety.wp.st-andrews.ac.uk/frequently-asked-questions/">University of St Andrews. MDAS scoring and interpretation (official guidance; no DOI).</a></li>
+<li><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj">Regulation (EU) 2016/679 (GDPR), Arts 5, 6, 9, 13–14, 32, 89; no DOI.</a></li>
+</ul>
+
+
+</section>
+
+ ]]></description>
+  <category>Български</category>
+  <category>Обществено дентално здраве</category>
+  <category>Dental Medicine</category>
+  <category>2026/2027</category>
+  <category>Социологически методи</category>
+  <guid>https://kostadinoff.github.io/15-minute-learning/dental-public-health-questionnaire-interview-bg.html</guid>
+  <pubDate>Fri, 27 Nov 2026 22:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>13. Questionnaire and interview — 15-minute reading</title>
+  <dc:creator>Kostadin Kostadinov</dc:creator>
+  <link>https://kostadinoff.github.io/15-minute-learning/dental-public-health-questionnaire-interview-en.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+
+<p><a href="../2026-2027-classes/dental-13-en.pdf">PDF</a> · <a href="../15-minute-learning/dental-public-health-questionnaire-interview-bg.html">BG / EN</a> · <a href="../learning-tasks/dental-public-health-questionnaire-interview-en.html">Tasks</a></p>
+<p>Read before class, following the distinctions and worked examples. All numerical datasets and exercise quotations are hypothetical. This text prepares a 90-minute practical.</p>
+<section id="study-social-experience-alongside-clinical-disease" class="level2">
+<h2 class="anchored" data-anchor-id="study-social-experience-alongside-clinical-disease">Study social experience alongside clinical disease</h2>
+<p>Turn an access problem into measurable questions; construct and pilot a questionnaire; distinguish dental instruments and sampling errors; plan interviews; justify consent and data protection.</p>
+<p>90-minute practical: research logic, questionnaire design, measurement quality, interviews, ethical fieldwork and five group tasks.</p>
+</section>
+<section id="clinical-findings-do-not-explain-the-whole-experience" class="level2">
+<h2 class="anchored" data-anchor-id="clinical-findings-do-not-explain-the-whole-experience">Clinical findings do not explain the whole experience</h2>
+<p>Examination identifies untreated caries. A questionnaire asks about costs, perceived need and dental anxiety. An interview explores how a previous encounter shaped avoidance.</p>
+<p>Social roles, resources, norms, trust and organisation affect behaviour and use of services. Reported experience is an outcome in its own right. It does not replace a clinical diagnosis.</p>
+</section>
+<section id="collection-method-and-study-design-are-different" class="level2">
+<h2 class="anchored" data-anchor-id="collection-method-and-study-design-are-different">Collection method and study design are different</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Level</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Question</td>
+<td>Who postponed needed dental care because of cost?</td>
+</tr>
+<tr class="even">
+<td>Design</td>
+<td>A cross-sectional population survey</td>
+</tr>
+<tr class="odd">
+<td>Method</td>
+<td>Self-completed questionnaire or interview</td>
+</tr>
+<tr class="even">
+<td>Instrument</td>
+<td>Items, response options, recall and scoring rules</td>
+</tr>
+</tbody>
+</table>
+<p>A cohort or a case–control study can also use interviews. A survey can collect both numbers and free text.</p>
+</section>
+<section id="define-the-construct-before-writing-items" class="level2">
+<h2 class="anchored" data-anchor-id="define-the-construct-before-writing-items">Define the construct before writing items</h2>
+<p>Target: adult residents of a defined district. Construct: unmet perceived need due to cost in the past 12 months. Ask whether care was needed; whether it was delayed or forgone; then ask the reasons.</p>
+<p>Non-attendance is not necessarily unmet need. Difficulty paying is not income. Fear is not pain. Define person, household or visit as the unit before choosing a denominator.</p>
+</section>
+<section id="choose-a-mode-that-reaches-the-population" class="level2">
+<h2 class="anchored" data-anchor-id="choose-a-mode-that-reaches-the-population">Choose a mode that reaches the population</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Mode</th>
+<th>Strength</th>
+<th>Risk</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Self-completed paper/web</td>
+<td>Privacy; consistent presentation</td>
+<td>Literacy and digital exclusion</td>
+</tr>
+<tr class="even">
+<td>Interviewer-administered</td>
+<td>Accessible delivery and clarification</td>
+<td>Interviewer influence; less privacy</td>
+</tr>
+<tr class="odd">
+<td>Mixed mode</td>
+<td>May improve coverage</td>
+<td>Mode effects require assessment</td>
+</tr>
+</tbody>
+</table>
+<p>The questionnaire method commonly emphasises self-completion; a structured interview may administer the same instrument. Record mode and language. A web link alone does not define probability sampling.</p>
+</section>
+<section id="match-question-type-to-purpose" class="level2">
+<h2 class="anchored" data-anchor-id="match-question-type-to-purpose">Match question type to purpose</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Type</th>
+<th>Example</th>
+<th>Analysis</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Closed, one answer</td>
+<td>Time since last dental visit</td>
+<td>Non-overlapping categories</td>
+</tr>
+<tr class="even">
+<td>Multiple answers</td>
+<td>Reasons: cost, time, fear, other</td>
+<td>Totals may exceed 100%</td>
+</tr>
+<tr class="odd">
+<td>Open</td>
+<td>Describe the main obstacle</td>
+<td>Systematic coding of meaning</td>
+</tr>
+<tr class="even">
+<td>Filter</td>
+<td>Was care needed? If no, skip delay items</td>
+<td>Not applicable differs from missing</td>
+</tr>
+</tbody>
+</table>
+<p>Factual items, attitudes and reported experiences measure different things.</p>
+</section>
+<section id="remove-wording-errors-before-fieldwork" class="level2">
+<h2 class="anchored" data-anchor-id="remove-wording-errors-before-fieldwork">Remove wording errors before fieldwork</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Problem</th>
+<th>Repair</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>“Do you brush and floss regularly?”</td>
+<td>Separate actions; specify frequency</td>
+</tr>
+<tr class="even">
+<td>“Why do you neglect your teeth?”</td>
+<td>Ask neutrally about barriers and behaviour</td>
+</tr>
+<tr class="odd">
+<td>“Is our excellent clinic affordable?”</td>
+<td>Remove praise; ask about costs directly</td>
+</tr>
+<tr class="even">
+<td>“How often have you ever had pain?”</td>
+<td>Use a bounded, meaningful recall period</td>
+</tr>
+</tbody>
+</table>
+<p>Avoid overlapping age bands, assumed visits and double negatives. Include “do not know” or “prefer not to answer” where justified, separately from “no”.</p>
+</section>
+<section id="build-a-route-and-a-codebook" class="level2">
+<h2 class="anchored" data-anchor-id="build-a-route-and-a-codebook">Build a route and a codebook</h2>
+<p>Information and voluntary agreement → eligibility → simple experience questions → topic blocks → sensitive background → thanks and contact. Use explicit skip instructions and consistent recall within each block.</p>
+<p>Define each variable, wording, codes and denominator. Distinguish selected, not selected, not asked and no answer. Test routing and preserve the version and history of changes.</p>
+</section>
+<section id="a-likert-item-is-ordinal-a-scale-needs-evidence" class="level2">
+<h2 class="anchored" data-anchor-id="a-likert-item-is-ordinal-a-scale-needs-evidence">A Likert item is ordinal; a scale needs evidence</h2>
+<p>“I can arrange a dental appointment when I need one.” Strongly disagree; disagree; neither; agree; strongly agree. This is a Likert-type item, not a validated access scale.</p>
+<p>Ordered categories do not guarantee equal distances. Report single-item category distributions. Summing related items needs evidence for the intended construct, item direction and a scoring protocol. Do not sum unrelated questions.</p>
+<p>Reverse scoring follows the instrument. “Not applicable” is not a neutral midpoint.</p>
+</section>
+<section id="define-the-anchors-and-period-of-a-vas" class="level2">
+<h2 class="anchored" data-anchor-id="define-the-anchors-and-period-of-a-vas">Define the anchors and period of a VAS</h2>
+<p>A 100 mm line runs from “no pain” to “worst imaginable pain”. Mark pain now and measure the distance from the no-pain end. A mark at 37 mm gives a score of 37 mm on the 100 mm scale.</p>
+<p>A choice among integers 0–10 is a numerical rating scale, not a continuous-line visual analogue scale. Digital resizing, vision and motor limitations can affect administration. “Now” and “worst in the past week” are different outcomes.</p>
+</section>
+<section id="ohip-14-measures-oral-health-related-impact" class="level2">
+<h2 class="anchored" data-anchor-id="ohip-14-measures-oral-health-related-impact">OHIP-14 measures oral health-related impact</h2>
+<p>The Oral Health Impact Profile short form has 14 items spanning seven conceptual domains of oral health-related quality of life. Conventional additive scoring uses 0–4 per item, total 0–56; higher scores indicate more frequent negative impacts.</p>
+<p>This is not a count of decayed teeth. Clinical disease and perceived impact can differ. The original validation involved older Australian adults; validity is not automatically transferable.</p>
+<p>Preserve validated language, items, anchors, recall period and missing-item rules. An informal translation is not a validated Bulgarian OHIP-14.</p>
+</section>
+<section id="das-and-mdas-have-different-ranges" class="level2">
+<h2 class="anchored" data-anchor-id="das-and-mdas-have-different-ranges">DAS and MDAS have different ranges</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Instrument</th>
+<th>Scoring</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Corah DAS</td>
+<td>4 items × 1–5; total 4–20</td>
+<td>Earlier dental anxiety instrument</td>
+</tr>
+<tr class="even">
+<td>MDAS</td>
+<td>5 items × 1–5; total 5–25</td>
+<td>Includes injection anxiety</td>
+</tr>
+<tr class="odd">
+<td>MDAS ≥ 19</td>
+<td>Common high-anxiety flag</td>
+<td>Not a diagnosis of phobia</td>
+</tr>
+</tbody>
+</table>
+<p>The same number has different meaning on different scales. A total does not prove a single latent dimension. Examine evidence for the population, purpose and language.</p>
+</section>
+<section id="do-not-invent-missing-item-responses" class="level2">
+<h2 class="anchored" data-anchor-id="do-not-invent-missing-item-responses">Do not invent missing item responses</h2>
+<p>MDAS: 3, 4, 4, 3, 5 → 19/25, a common high-anxiety flag. Separate OHIP-14 vector: 0, 1, 2, 0, 1, 0, 2, 1, 0, 1, 0, 0, 1, 1 → 10/56.</p>
+<p>A skipped MDAS response is not “not anxious”; an omitted OHIP response is not “never”. Prespecify the selected version’s missing-data procedure and report how many totals were scorable.</p>
+</section>
+<section id="cognitive-testing-and-a-field-pilot-answer-different-questions" class="level2">
+<h2 class="anchored" data-anchor-id="cognitive-testing-and-a-field-pilot-answer-different-questions">Cognitive testing and a field pilot answer different questions</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Stage</th>
+<th>What it tests</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Language adaptation</td>
+<td>Conceptual equivalence; expert and patient review</td>
+</tr>
+<tr class="even">
+<td>Cognitive interview</td>
+<td>Comprehension, recall and choice of answer</td>
+</tr>
+<tr class="odd">
+<td>Field pilot</td>
+<td>Recruitment, burden, routing and missingness</td>
+</tr>
+<tr class="even">
+<td>Version freeze</td>
+<td>Document revisions before the main study</td>
+</tr>
+</tbody>
+</table>
+<p>A pilot tests feasibility. A small convenient pilot alone does not validate a scale. Recheck after changing wording or administration.</p>
+</section>
+<section id="the-frame-determines-who-can-be-reached" class="level2">
+<h2 class="anchored" data-anchor-id="the-frame-determines-who-can-be-reached">The frame determines who can be reached</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Decision</th>
+<th>Access-survey example</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Target population</td>
+<td>Adult residents, including non-attenders</td>
+</tr>
+<tr class="even">
+<td>Frame</td>
+<td>Appropriate address/person list with lawful access</td>
+</tr>
+<tr class="odd">
+<td>Probability sample</td>
+<td>Known non-zero selection probabilities; strata/clusters possible</td>
+</tr>
+<tr class="even">
+<td>Convenience sample</td>
+<td>Clinic volunteers or open social-media link</td>
+</tr>
+</tbody>
+</table>
+<p>A clinic sample describes participating users. It excludes non-attenders by construction and cannot alone estimate district-wide unmet need. Sample size does not remove selection bias.</p>
+</section>
+<section id="state-the-response-rate-denominator" class="level2">
+<h2 class="anchored" data-anchor-id="state-the-response-rate-denominator">State the response-rate denominator</h2>
+<p>All 200 selected people are confirmed eligible; 120 complete, with no partial interviews or unknown eligibility. Complete response rate = 120/200 = 60%. Of respondents, 36 report delay: 30% of respondents.</p>
+<p>Report completed, partial, refusal, non-contact, ineligible and unknown eligibility. Formal AAPOR rates differ in their treatment of these categories. Link clicks are not an eligible-person denominator.</p>
+<p>Response rate alone does not measure nonresponse bias. Compare available characteristics and reasons for nonparticipation.</p>
+</section>
+<section id="reliability-and-validity-answer-different-questions" class="level2">
+<h2 class="anchored" data-anchor-id="reliability-and-validity-answer-different-questions">Reliability and validity answer different questions</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Property</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Content validity</td>
+<td>Does content cover the intended construct for these patients?</td>
+</tr>
+<tr class="even">
+<td>Construct validity</td>
+<td>Do structure and relationships support the interpretation?</td>
+</tr>
+<tr class="odd">
+<td>Criterion validity</td>
+<td>Agreement with a suitable reference, where one exists</td>
+</tr>
+<tr class="even">
+<td>Reliability</td>
+<td>Consistency across items, occasions or raters</td>
+</tr>
+</tbody>
+</table>
+<p>People may answer “affordable care” consistently but interpret it as insurance cover, travel cost or income. Reliability alone does not establish the intended meaning.</p>
+</section>
+<section id="cronbachs-α-describes-internal-consistency" class="level2">
+<h2 class="anchored" data-anchor-id="cronbachs-α-describes-internal-consistency">Cronbach’s α describes internal consistency</h2>
+<p>α = k/(k − 1) × (1 − Σ item variances / variance of the summed score). Use item data from a sample; α cannot be calculated from one person’s answers.</p>
+<p>Four items: sum of item variances 4, variance of total 10. α = (4/3) × (1 − 4/10) = 0.80.</p>
+<p>Alpha depends on covariance, item count and sample. It does not prove validity or unidimensionality. Redundancy can inflate it; there is no universal pass threshold for every use.</p>
+</section>
+<section id="reduce-error-at-each-stage" class="level2">
+<h2 class="anchored" data-anchor-id="reduce-error-at-each-stage">Reduce error at each stage</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Error</th>
+<th>Response</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Coverage and selection</td>
+<td>Appropriate frame; document omissions</td>
+</tr>
+<tr class="even">
+<td>Nonresponse</td>
+<td>Accessible modes, reminders, disposition analysis</td>
+</tr>
+<tr class="odd">
+<td>Recall and desirability</td>
+<td>Specific periods; private neutral administration</td>
+</tr>
+<tr class="even">
+<td>Processing</td>
+<td>Codebook, range/skip checks, versioned corrections</td>
+</tr>
+</tbody>
+</table>
+<p>Weighting addresses measured differences under assumptions. It cannot recreate unmeasured experience or automatically repair a poor question.</p>
+</section>
+<section id="interview-structure-and-depth-are-separate-choices" class="level2">
+<h2 class="anchored" data-anchor-id="interview-structure-and-depth-are-separate-choices">Interview structure and depth are separate choices</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Approach</th>
+<th>Procedure</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Structured</td>
+<td>Same wording, order and response rules</td>
+<td>Comparable survey answers</td>
+</tr>
+<tr class="even">
+<td>Semi-structured</td>
+<td>Topic guide with flexible probes</td>
+<td>Barriers and unexpected explanations</td>
+</tr>
+<tr class="odd">
+<td>In-depth</td>
+<td>Detailed exploration of experience</td>
+<td>Meaning and personal trajectories</td>
+</tr>
+</tbody>
+</table>
+<p>In-depth interviews may be semi-structured. Purposive variation explores contrasting experience; it does not estimate population percentages. Explain recruitment, information adequacy and the researcher’s position.</p>
+</section>
+<section id="probe-without-supplying-the-answer" class="level2">
+<h2 class="anchored" data-anchor-id="probe-without-supplying-the-answer">Probe without supplying the answer</h2>
+<p>“Tell me about the last time you considered visiting a dentist.” → “What happened next?” → “What made it easier or harder?” → “Could you give an example?” → “Have we missed anything important?”</p>
+<p>“Was it because treatment was too expensive?” supplies an explanation. Tone, professional status and approval can alter answers. Use neutral probes, training and reflexive records of the research process.</p>
+</section>
+<section id="a-focus-group-uses-interaction-as-data" class="level2">
+<h2 class="anchored" data-anchor-id="a-focus-group-uses-interaction-as-data">A focus group uses interaction as data</h2>
+<p>A moderator explores how participants agree, challenge and develop ideas. A small purposively composed group might discuss prevention messages. Record interaction and dissent, not only final statements.</p>
+<p>Dominant voices and a treating dentist can silence criticism. Separate groups where power matters. Ask participants to respect privacy, but explain that confidentiality outside the group cannot be guaranteed.</p>
+<p>Frequency of a view in a focus group is not population prevalence.</p>
+</section>
+<section id="participation-consent-and-gdpr-basis-are-distinct" class="level2">
+<h2 class="anchored" data-anchor-id="participation-consent-and-gdpr-basis-are-distinct">Participation consent and GDPR basis are distinct</h2>
+<p>Explain purpose, burden, recording, quotations, discomfort and withdrawal. Refusal must not affect care or grades. Obtain appropriate ethics and institutional review before recruitment. Use fictional cases in this practical.</p>
+<p>Establish an Article 6 lawful basis; health data also require an Article 9 condition. Research is not a blanket exemption. Article 89 safeguards include minimisation and, where suitable, pseudonymisation.</p>
+<p>Explicit consent may be a suitable basis in context. Participation consent alone does not settle every data-protection requirement.</p>
+</section>
+<section id="a-code-does-not-make-someone-anonymous" class="level2">
+<h2 class="anchored" data-anchor-id="a-code-does-not-make-someone-anonymous">A code does not make someone anonymous</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>State</th>
+<th>Implication</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Anonymous</td>
+<td>No reasonably likely means of identification, including indirect clues</td>
+</tr>
+<tr class="even">
+<td>Pseudonymous</td>
+<td>A key or other means can re-identify; still personal data</td>
+</tr>
+<tr class="odd">
+<td>Audio/quotations</td>
+<td>Voice, rare events and places may identify without names</td>
+</tr>
+</tbody>
+</table>
+<p>Collect only necessary data; separate contacts and keys; restrict access, encrypt and set retention/deletion rules. Explain withdrawal limits after genuine anonymisation; do not promise individual removal from unidentifiable data.</p>
+</section>
+<section id="sources" class="level2">
+<h2 class="anchored" data-anchor-id="sources">Sources</h2>
+<ul>
+<li><a href="https://doi.org/10.1111/j.1600-0528.1997.tb00941.x">Slade GD (1997). OHIP-14 development and validation. DOI: 10.1111/j.1600-0528.1997.tb00941.x.</a></li>
+<li><a href="https://doi.org/10.1177/00220345690480041801">Corah NL (1969). Development of a dental anxiety scale. DOI: 10.1177/00220345690480041801.</a></li>
+<li><a href="https://doi.org/10.1186/1472-6831-9-20">Humphris GM et al.&nbsp;(2009). MDAS UK norms and psychometrics. DOI: 10.1186/1472-6831-9-20.</a></li>
+<li><a href="https://doi.org/10.1007/BF02310555">Cronbach LJ (1951). Coefficient alpha. DOI: 10.1007/BF02310555.</a></li>
+<li><a href="https://doi.org/10.5116/ijme.4dfb.8dfd">Tavakol M, Dennick R (2011). Making sense of alpha. DOI: 10.5116/ijme.4dfb.8dfd.</a></li>
+<li><a href="https://doi.org/10.1002/acr.20543">Hawker GA et al.&nbsp;(2011). Measures of adult pain. DOI: 10.1002/acr.20543.</a></li>
+<li><a href="https://doi.org/10.1136/bmj.311.6999.251">Britten N (1995). Qualitative interviews. DOI: 10.1136/bmj.311.6999.251.</a></li>
+<li><a href="https://doi.org/10.1136/bmj.311.7000.299">Kitzinger J (1995). Focus groups. DOI: 10.1136/bmj.311.7000.299.</a></li>
+<li><a href="https://aapor.org/standards-and-ethics/best-practices/">AAPOR. Best Practices for Survey Research (official guidance; no DOI).</a></li>
+<li><a href="https://aapor.org/standards-and-ethics/standard-definitions/">AAPOR. Standard Definitions (dispositions and outcome rates; no DOI).</a></li>
+<li><a href="https://dentalanxiety.wp.st-andrews.ac.uk/frequently-asked-questions/">University of St Andrews. MDAS scoring and interpretation (official guidance; no DOI).</a></li>
+<li><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj">Regulation (EU) 2016/679 (GDPR), Arts 5, 6, 9, 13–14, 32, 89; no DOI.</a></li>
+</ul>
+
+
+</section>
+
+ ]]></description>
+  <category>English</category>
+  <category>Dental Public Health</category>
+  <category>Dental Medicine</category>
+  <category>2026/2027</category>
+  <category>Sociological methods</category>
+  <guid>https://kostadinoff.github.io/15-minute-learning/dental-public-health-questionnaire-interview-en.html</guid>
+  <pubDate>Fri, 27 Nov 2026 22:00:00 GMT</pubDate>
+</item>
+<item>
   <title>Communication skills in dental practice: structure, empathy, consent and difficult conversations</title>
   <dc:creator>Kostadin Kostadinov</dc:creator>
   <link>https://kostadinoff.github.io/15-minute-learning/dental-social-medicine-communication-skills-en.html</link>
@@ -2767,242 +4729,6 @@
   <category>2026/2027</category>
   <guid>https://kostadinoff.github.io/15-minute-learning/dental-public-health-study-designs-en.html</guid>
   <pubDate>Mon, 02 Nov 2026 22:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>Епидемиология на денталните заболявания: индекси, проучвания, бреме и рискови фактори</title>
-  <dc:creator>Костадин Костадинов</dc:creator>
-  <link>https://kostadinoff.github.io/15-minute-learning/dental-public-health-dental-epidemiology-bg.html</link>
-  <description><![CDATA[ 
-
-
-
-
-
-
-<p><a href="../2026-2027-classes/dental-09-bg.pdf">Слайдове (PDF)</a> · <a href="../learning-tasks/dental-public-health-dental-epidemiology-bg.html">Задачи за студенти</a> · <a href="../15-minute-learning/dental-public-health-dental-epidemiology-en.html">English</a></p>
-<p>Отделете около <strong>15 минути</strong> за четене и размисъл. Текстът следва презентацията „Епидемиология на денталните заболявания“ и прилага мерките за честота от упражнение 8 към оралните болести. След него трябва да можете да изчислявате и тълкувате DMFT, SiC, индекса на грижа и индекса на общностна флуороза на Dean, да обяснявате защо СЗО използва индексни възрасти и pathfinder извадка, да описвате бремето на оралните болести в света и в България и да свързвате основните рискови фактори с конкретни заболявания.</p>
-<section id="от-мерките-за-честота-към-индексите" class="level2">
-<h2 class="anchored" data-anchor-id="от-мерките-за-честота-към-индексите">От мерките за честота към индексите</h2>
-<p>Мерките от упражнение 8 се появяват отново в дентален вид. Делът на хората с нелекуван кариес (D &gt; 0) или на възрастните с джоб от 6 mm или повече е <strong>болестност</strong>; DMFT &gt; 0 е <strong>делът с кариесен опит</strong>. Делът на децата без кариес, които развиват кариес за 3 години, е <strong>кумулативна заболеваемост</strong>; новите кариозни повърхности на 100 човеко-години са <strong>коефициент на заболеваемост</strong>; а средната стойност на индекс, например средният DMFT, описва тежестта. Кариесният опит е кумулативен: веднъж засегнат, зъбът остава D, M или F, затова средният DMFT описва натрупания опит към деня на прегледа, а прирастът на DMFT — новонатрупания. Всеки индекс изисква уточнение: <strong>възраст, праг на диагнозата и протокол на прегледа.</strong></p>
-<p>Индексът е стандартизирана числова скала за състояние в популация. Добрият индекс е валиден, надежден, прост и бърз за теренна работа, количествен, чувствителен към промени и приемлив за изследваните. Преди проучване изследователите се <strong>калибрират</strong>: оценяват едни и същи лица и съгласуваността им се изразява с kappa на Cohen, обикновено с праг κ ≥ 0,60. Индексът не заменя клиничната диагноза и плана на лечение.</p>
-</section>
-<section id="индекси-на-кариеса" class="level2">
-<h2 class="anchored" data-anchor-id="индекси-на-кариеса">Индекси на кариеса</h2>
-<p><strong>DMFT</strong> е броят на постоянните зъби с кариес (D), извадени поради кариес (M) или с обтурация (F) — от 0 до 32, тъй като СЗО брои и мъдреците. DMFS брои повърхностите (до 148), а dmft — временните зъби (0–20). Зъбът се брои веднъж — пломба с вторичен кариес е D — а силантите, коронките и мостовете по некариозни причини и имплантите не се броят. По правилото на СЗО за M под 30 години се броят само зъбите, извадени поради кариес; <strong>от 30 години се броят всички липсващи зъби</strong>, затова при възрастните M не е чиста мярка за кариеса. DMFT има ограничения: няма знаменател на зъбите в риск (затова винаги се представя по възраст), D, M и F имат еднакво тегло, M и F зависят от решенията на зъболекаря, а DMFT = 0 не означава „без кариес“, ако началните лезии не се регистрират.</p>
-<p>Средните стойности могат да скрият поляризацията. В клас от 12 дванадесетгодишни с DMFT 0, 0, 0, 0, 1, 1, 2, 2, 3, 4, 5 и 7 средният DMFT е 2,08 — под старата цел от 3 — а две трети имат кариесен опит. Но <strong>Significant Caries Index</strong> (SiC), средният DMFT на третината с най-висок кариесен опит (<a href="https://doi.org/10.1111/j.1875-595X.2000.tb00572.x">Bratthall, 2000</a>), е 4,75. <strong>Индексът на грижа</strong> (100 × ΣF / ΣDMFT) е 56 %, а 40 % от кариесния опит е нелекуван.</p>
-<p><strong>ICDAS</strong> разглежда кариеса като процес, а не като „дупка“, с кодове от 0 (здрава повърхност) през 1–2 (видими промени в емайла), 3 (локализирано разрушаване на емайла) и 4 (тъмна сянка от дентина) до 5–6 (ясни кавитети с видим дентин) (<a href="https://doi.org/10.1111/j.1600-0528.2007.00347.x">Ismail et al., 2007</a>). Прагът <strong>D1</strong> включва и началните лезии в емайла; <strong>D3</strong> — само лезиите до дентина. При праг D1 болестността и DMFT са по-високи, затова сравненията между държави и години са валидни само при еднакъв праг и протокол.</p>
-</section>
-<section id="пародонтални-хигиенни-и-флуорозни-индекси" class="level2">
-<h2 class="anchored" data-anchor-id="пародонтални-хигиенни-и-флуорозни-индекси">Пародонтални, хигиенни и флуорозни индекси</h2>
-<p>Историческият <strong>CPITN</strong> (Ainamo и сътр., 1982) кодира най-тежката находка във всеки от шестте секстанта — 0 здрав пародонт, 1 кървене, 2 зъбен камък, 3 джоб 4–5 mm, 4 джоб от 6 mm или повече — и свързва всеки код с нужда от лечение. <strong>Модифицираният CPI</strong> на СЗО (2013) регистрира кървенето при всички налични зъби, а от 15 години — джобовете (0, 4–5 mm, ≥ 6 mm) и загубата на прикрепване по секстанти. Тежка пародонтална болест в оценките на СЗО и GBD означава джоб от 6 mm или повече, код 4 на CPI или загуба на прикрепване над 6 mm.</p>
-<p><strong>Индексът на плаката</strong> (<a href="https://doi.org/10.3109/00016356408993968">Silness &amp; Löe, 1964</a>) и <strong>гингивалният индекс</strong> (<a href="https://doi.org/10.3109/00016356309011240">Löe &amp; Silness, 1963</a>) оценяват шест индексни зъба от 0 до 3; <strong>OHI-S</strong> (Greene &amp; Vermillion, 1964) събира индекс на наслоенията и индекс на зъбния камък на шест повърхности с обхват 0–6 (до 1,2 добра, 1,3–3,0 задоволителна, над 3,0 лоша хигиена).</p>
-<p><strong>Индексът на Dean</strong> класифицира всеки човек по двата най-засегнати зъба като нормален, съмнителен, много лек, лек, умерен или тежък случай на флуороза. <strong>Индексът на общностна флуороза</strong> (CFI) претегля категориите с 0; 0,5; 1; 2; 3 и 4 и изчислява средното. По историческите граници на Dean CFI 0,4–0,6 е гранична зона, а над 0,6 — проблем на общественото здраве. Тези тегла не са кодовете на СЗО (0–5).</p>
-</section>
-<section id="методиката-на-сзо-за-орални-проучвания" class="level2">
-<h2 class="anchored" data-anchor-id="методиката-на-сзо-за-орални-проучвания">Методиката на СЗО за орални проучвания</h2>
-<p>Ръководството на СЗО <em>Oral Health Surveys: Basic Methods</em> (5-то издание, 2013) стандартизира проучванията чрез <strong>индексни възрасти</strong>: 5 години (временни зъби, постъпване в училище), <strong>12 години</strong> — глобалната индикаторна възраст, последната, лесно достъпна чрез училищата, когато обикновено са пробили постоянните зъби без мъдреците — 15 години, 35–44 години (стандартната група възрастни) и 65–74 години. <strong>Pathfinder проучването</strong> е стратифицирана клъстерна извадка, която обхваща подгрупи с различни нива на болест (град и село, региони), с 25–50 души на възрастова група във всеки пункт — например 12 пункта × 25 души = 300 за една възраст. Подборът на пунктовете определя обобщимостта; това не е вероятностна национална извадка. Единният формуляр, кодовете, сондата на СЗО, обучението, калибрирането и повторните прегледи правят данните сравними.</p>
-<p>Целите се променят: DMFT ≤ 3 при 12-годишните до 2000 г. (FDI/СЗО), постигната в много държави още през 90-те; предложеният от Bratthall SiC &lt; 3 до 2015 г., който насочва вниманието към най-засегнатата третина; и резолюцията на СЗО за оралното здраве (2021), глобалната стратегия (2022) и <strong>Глобалният план за действие 2023–2030</strong>, които включват оралното здраве в програмите за неинфекциозни болести и във всеобщото здравно покритие. Целта се измества от „средният DMFT да падне под 3“ към равен достъп до профилактика и лечение за всички групи.</p>
-</section>
-<section id="бремето-светът-и-българия" class="level2">
-<h2 class="anchored" data-anchor-id="бремето-светът-и-българия">Бремето: светът и България</h2>
-<p>Оралните болести са най-разпространените болести на човечеството. Според глобалния доклад на СЗО за оралното здраве (2022), основан на GBD 2019, засегнати са около <strong>3,5 милиарда души</strong> — приблизително с милиард повече от случаите на петте основни неинфекциозни болести взети заедно. Нелекуваният кариес на постоянните зъби засяга около 2 милиарда души (28,7 % от тези на 5+ години), нелекуваният кариес на временните зъби — 514 милиона деца (42,7 % от тези на 1–9 години), тежката пародонтална болест — около 1 милиард (18,8 %), а едентулизмът — 350 милиона (6,8 %); последните две стойности са стандартизирани по възраст. От 1990 г. случаите са се увеличили с над милиард, главно заради нарастването и застаряването на населението.</p>
-<p>В <strong>България</strong> (профил на СЗО, 2022) нелекуван кариес имат <strong>48,1 %</strong> от децата на 1–9 години (Европейски регион 39,6 %, свят 42,7 %) и <strong>38,2 %</strong> от хората на 5+ години (регион 33,6 %, свят 28,7 %); тези показатели за нелекуван кариес са изчислени по един и същ начин и в трите източника, затова могат да се сравняват. Тежка пародонтална болест имат 13,9 % от хората на 15+ години, а едентулизъм — 13,5 % от тези на 20+. През 2020 г. е имало 455 нови случая на рак на устната и устната кухина (3,3 на 100 000, стандартизирано по възраст); наличността на захар е 74,4 g на човек дневно; <strong>39,4 %</strong> от хората на 15+ години употребяват тютюн (стандартизирано по възраст); зъболекарите са 14,0 на 10 000 души.</p>
-<p>Българските проучвания показват кой носи бремето. Сред 12-годишните в Пловдив средният DMFT е 1,57 в града и 2,92 в селата, а без кариес са съответно 38,4 % и 17,5 % (<a href="https://doi.org/10.3897/folmed.62.e47894">Онов и Белчева, 2020</a>). Сред 18-годишните в две общини средният DMFT е 7,48, като нелекуваният кариес (D) е около 52 % от него (<a href="https://doi.org/10.3390/children13081087">Kondeva и сътр., 2026</a>).</p>
-</section>
-<section id="рискови-фактори-и-социален-градиент" class="level2">
-<h2 class="anchored" data-anchor-id="рискови-фактори-и-социален-градиент">Рискови фактори и социален градиент</h2>
-<p>При кариеса <strong>свободните захари са главният рисков фактор</strong>: в систематичния обзор за СЗО 42 от 50 проучвания при деца откриват връзка, с доказателства с умерено качество, че кариесът е по-нисък при прием под 10 % от енергията (<a href="https://doi.org/10.1177/0022034513508954">Moynihan &amp; Kelly, 2014</a>). Насоката на СЗО (2015) препоръчва под 10 % (силна препоръка) и под 5 % (условна); значение имат и количеството, и честотата на приемите. <strong>Флуоридът е главният защитен фактор</strong>: пастата с флуорид намалява прираста на кариеса при децата с 24 % (95 % ДИ 21–28 %) спрямо паста без флуорид (<a href="https://doi.org/10.1002/14651858.CD002278">Marinho et al., 2003</a>); по-високите концентрации действат по-силно, но при малките деца носят по-висок риск от флуороза (<a href="https://doi.org/10.1002/14651858.CD007868.pub3">Walsh et al., 2019</a>). Общностните мерки включват флуориране на вода, сол или мляко.</p>
-<p>Тютюнопушенето е основен рисков фактор за пародонтит, а диабетът също повишава риска; тютюнът и алкохолът причиняват рак на устната кухина, като комбинацията им силно увеличава риска. В САЩ заболеваемостта от HPV-позитивен рак на орофаринкса нараства с 225 % между 1988 и 2004 г., а от HPV-негативен спада наполовина (<a href="https://doi.org/10.1200/JCO.2011.36.4596">Chaturvedi et al., 2011</a>). <strong>Подходът на общите рискови фактори</strong> (<a href="https://doi.org/10.1034/j.1600-0528.2000.028006399.x">Sheiham &amp; Watt, 2000</a>) отчита, че захарта, тютюнът, алкохолът, хигиената и стресът са общи за оралните болести, сърдечно-съдовите болести, диабета и рака, затова мерките на ниво популация — данъци върху подсладените напитки и тютюна, регулация на маркетинга, здравословна среда в училище — действат едновременно на много болести.</p>
-<p>И накрая, оралното здраве следва <strong>социален градиент</strong>. В кохортата от Дънидин, Нова Зеландия, хората, израснали в семейства с нисък, а не с висок социално-икономически статус, на 26 години имат пародонтална болест в 31,1 % срещу 11,9 % и четири или повече засегнати от кариес повърхности в 32,2 % срещу 9,9 % (<a href="https://doi.org/10.1016/S0140-6736(02)11602-3">Poulton et al., 2002</a>). Болестта нараства стъпка по стъпка от хората с благоприятно положение през целия живот до тези с неблагоприятно положение през целия живот (<a href="https://doi.org/10.1111/j.1600-0528.2004.00173.x">Thomson et al., 2004</a>). Неравенствата са стъпаловидни, а не само „бедни срещу богати“, и започват в детството — затова мерките трябва да обхващат целия градиент (<a href="https://doi.org/10.1016/S0140-6736(19)31133-X">Watt et al., 2019</a>).</p>
-<p>Преди да отворите <a href="../learning-tasks/dental-public-health-dental-epidemiology-bg.html">задачите</a>, запомнете последното изречение от упражнението: без знаменател, праг и период едно число не означава нищо — проверявайте ги при всяко сравнение.</p>
-
-
-</section>
-
- ]]></description>
-  <category>Bulgarian</category>
-  <category>Dental Public Health</category>
-  <category>Epidemiology</category>
-  <category>Dental Medicine</category>
-  <category>2026/2027</category>
-  <guid>https://kostadinoff.github.io/15-minute-learning/dental-public-health-dental-epidemiology-bg.html</guid>
-  <pubDate>Sat, 31 Oct 2026 22:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>Epidemiology of dental diseases: indices, surveys, burden and risk factors</title>
-  <dc:creator>Kostadin Kostadinov</dc:creator>
-  <link>https://kostadinoff.github.io/15-minute-learning/dental-public-health-dental-epidemiology-en.html</link>
-  <description><![CDATA[ 
-
-
-
-
-
-
-<p><a href="../2026-2027-classes/dental-09-en.pdf">Slides (PDF)</a> · <a href="../learning-tasks/dental-public-health-dental-epidemiology-en.html">Student tasks</a> · <a href="../15-minute-learning/dental-public-health-dental-epidemiology-bg.html">Български</a></p>
-<p>Set aside about <strong>15 minutes</strong> to read and reflect. The text follows the presentation “Epidemiology of dental diseases” and applies the measures of frequency from Class 8 to oral disease. Afterwards you should be able to calculate and interpret DMFT, SiC, the Care Index and Dean’s Community Fluorosis Index, explain why WHO uses index ages and a pathfinder sample, describe the burden of oral diseases worldwide and in Bulgaria, and link the main risk factors to specific diseases.</p>
-<section id="from-measures-of-frequency-to-indices" class="level2">
-<h2 class="anchored" data-anchor-id="from-measures-of-frequency-to-indices">From measures of frequency to indices</h2>
-<p>The measures of Class 8 reappear in dental form. The share of people with untreated caries (D &gt; 0) or of adults with a pocket of 6 mm or more is a <strong>prevalence</strong>; DMFT &gt; 0 is the prevalence of <strong>caries experience</strong>. The share of caries-free children who develop caries within three years is a <strong>cumulative incidence</strong>; new carious surfaces per 100 person-years is an <strong>incidence rate</strong>; and a mean index value, such as mean DMFT, describes severity. Caries experience is cumulative: once affected, a tooth stays D, M or F, so mean DMFT describes the accumulated experience on the day of examination, and the DMFT increment shows newly accumulated experience. Every index needs three specifications: <strong>age, diagnostic threshold and examination protocol.</strong></p>
-<p>An index is a standardised numerical scale for a condition in a population. A good index is valid, reliable, simple and quick enough for field use, quantitative, sensitive to change and acceptable to those examined. Before a survey, examiners are <strong>calibrated</strong>: they assess the same subjects and their agreement is expressed as Cohen’s kappa, usually with a threshold of κ ≥ 0.60. An index does not replace the clinical diagnosis and treatment plan.</p>
-</section>
-<section id="caries-indices" class="level2">
-<h2 class="anchored" data-anchor-id="caries-indices">Caries indices</h2>
-<p><strong>DMFT</strong> counts the permanent teeth that are decayed (D), missing because of caries (M) or filled (F) — 0 to 32, since WHO counts third molars. DMFS counts surfaces (up to 148), and dmft counts primary teeth (0–20). A tooth is counted once — a filling with secondary caries is D — and sealants, crowns and bridges placed for non-carious reasons and implants are not counted. Under the WHO rule for M, only teeth extracted because of caries count under the age of 30; <strong>from 30 years, all missing teeth count</strong>, so in adults M is not a pure measure of caries. DMFT has limitations: it has no denominator of teeth at risk (so it is always reported by age), D, M and F have equal weight, M and F depend on the dentist’s decisions, and DMFT = 0 does not mean caries-free if initial lesions are not recorded.</p>
-<p>Means can hide polarisation. In a class of 12 twelve-year-olds with DMFT 0, 0, 0, 0, 1, 1, 2, 2, 3, 4, 5 and 7, the mean DMFT is 2.08 — below the old goal of 3 — and two thirds have caries experience. But the <strong>Significant Caries Index</strong> (SiC), the mean DMFT of the third with the highest caries experience (<a href="https://doi.org/10.1111/j.1875-595X.2000.tb00572.x">Bratthall, 2000</a>), is 4.75. The <strong>Care Index</strong> (100 × ΣF / ΣDMFT) is 56%, and 40% of the caries experience is untreated.</p>
-<p><strong>ICDAS</strong> treats caries as a process rather than a hole, with codes from 0 (sound) through 1–2 (visual changes in enamel), 3 (localised enamel breakdown) and 4 (dark shadow from dentine) to 5–6 (distinct cavities with visible dentine) (<a href="https://doi.org/10.1111/j.1600-0528.2007.00347.x">Ismail et al., 2007</a>). The <strong>D1</strong> threshold includes initial enamel lesions; <strong>D3</strong> includes only lesions into dentine. At D1, prevalence and DMFT are higher, so comparisons between countries and years are valid only with the same threshold and protocol.</p>
-</section>
-<section id="periodontal-hygiene-and-fluorosis-indices" class="level2">
-<h2 class="anchored" data-anchor-id="periodontal-hygiene-and-fluorosis-indices">Periodontal, hygiene and fluorosis indices</h2>
-<p>The historical <strong>CPITN</strong> (Ainamo et al., 1982) coded the worst finding in each of six sextants — 0 healthy, 1 bleeding, 2 calculus, 3 a pocket of 4–5 mm, 4 a pocket of 6 mm or more — and linked each code to a treatment need. The <strong>modified CPI</strong> of WHO (2013) records bleeding on all teeth present, and from age 15 pockets (0, 4–5 mm, ≥ 6 mm) and loss of attachment by sextant. Severe periodontal disease in WHO and GBD estimates means a pocket of 6 mm or more, CPI code 4 or loss of attachment over 6 mm.</p>
-<p>The <strong>Plaque Index</strong> (<a href="https://doi.org/10.3109/00016356408993968">Silness &amp; Löe, 1964</a>) and the <strong>Gingival Index</strong> (<a href="https://doi.org/10.3109/00016356309011240">Löe &amp; Silness, 1963</a>) score six index teeth from 0 to 3; the <strong>OHI-S</strong> (Greene &amp; Vermillion, 1964) adds a debris and a calculus score on six surfaces, giving a range of 0–6 (up to 1.2 good, 1.3–3.0 fair, above 3.0 poor hygiene).</p>
-<p><strong>Dean’s fluorosis index</strong> classifies each person, on the two most affected teeth, as normal, questionable, very mild, mild, moderate or severe. The <strong>Community Fluorosis Index</strong> weights these categories 0, 0.5, 1, 2, 3 and 4 and averages them. By Dean’s historical bands, a CFI of 0.4–0.6 is borderline and above 0.6 a public health problem. These weights are not the WHO codes (0–5).</p>
-</section>
-<section id="the-who-survey-methodology" class="level2">
-<h2 class="anchored" data-anchor-id="the-who-survey-methodology">The WHO survey methodology</h2>
-<p>The WHO manual <em>Oral Health Surveys: Basic Methods</em> (5th edition, 2013) standardises surveys through <strong>index ages</strong>: 5 years (primary teeth, school entry), <strong>12 years</strong> — the global indicator age, the last age easily reached through schools, when most permanent teeth except third molars have usually erupted — 15 years, 35–44 years (the standard adult group) and 65–74 years. The <strong>pathfinder</strong> survey is a stratified cluster sample covering subgroups with different disease levels (urban and rural, regions), with 25–50 people per age group at each site — for example, 12 sites × 25 people = 300 for one age. Site selection determines generalisability; this is not a national probability sample. A single form, codes, the WHO probe, training, calibration and repeat examinations make the data comparable.</p>
-<p>Goals have evolved: DMFT ≤ 3 in 12-year-olds by 2000 (FDI/WHO), reached in many countries in the 1990s; Bratthall’s proposed SiC &lt; 3 by 2015, which turned attention to the most affected third; and the WHO resolution on oral health (2021), the global strategy (2022) and the <strong>Global Oral Health Action Plan 2023–2030</strong>, which put oral health into non-communicable disease programmes and universal health coverage. The goal shifts from “mean DMFT below 3” to equal access to prevention and treatment for all groups.</p>
-</section>
-<section id="the-burden-the-world-and-bulgaria" class="level2">
-<h2 class="anchored" data-anchor-id="the-burden-the-world-and-bulgaria">The burden: the world and Bulgaria</h2>
-<p>Oral diseases are the most widespread diseases of humankind. According to the WHO Global Oral Health Status Report (2022), based on GBD 2019, about <strong>3.5 billion people</strong> are affected — roughly a billion more than the cases of the five main non-communicable diseases combined. Untreated caries of permanent teeth affects about 2 billion people (28.7% of those aged 5+), untreated caries of primary teeth 514 million children (42.7% of those aged 1–9), severe periodontal disease about 1 billion (18.8%) and edentulism 350 million (6.8%); the last two figures are age-standardised. Cases have grown by more than a billion since 1990, mainly because of population growth and ageing.</p>
-<p>In <strong>Bulgaria</strong> (WHO country profile, 2022), untreated caries affects <strong>48.1%</strong> of children aged 1–9 (European Region 39.6%, world 42.7%) and <strong>38.2%</strong> of people aged 5+ (Region 33.6%, world 28.7%); these untreated-caries indicators are computed the same way in all three sources, so they can be compared. Severe periodontal disease affects 13.9% of people aged 15+ and edentulism 13.5% of those aged 20+. There were 455 new cases of lip and oral cavity cancer in 2020 (3.3 per 100,000, age-standardised); sugar availability was 74.4 g per person per day; <strong>39.4%</strong> of people aged 15+ used tobacco (age-standardised); and there were 14.0 dentists per 10,000 population.</p>
-<p>Bulgarian studies show who carries the burden. Among 12-year-olds in Plovdiv, mean DMFT was 1.57 in the city and 2.92 in the villages, and 38.4% vs 17.5% were caries-free (<a href="https://doi.org/10.3897/folmed.62.e47894">Onov &amp; Beltcheva, 2020</a>). Among 18-year-olds in two municipalities, mean DMFT was 7.48, of which untreated decay (D) was about 52% (<a href="https://doi.org/10.3390/children13081087">Kondeva et al., 2026</a>).</p>
-</section>
-<section id="risk-factors-and-the-social-gradient" class="level2">
-<h2 class="anchored" data-anchor-id="risk-factors-and-the-social-gradient">Risk factors and the social gradient</h2>
-<p>For caries, <strong>free sugars are the main risk factor</strong>: in the systematic review for WHO, 42 of 50 studies in children found an association, with moderate-quality evidence that caries is lower when intake is below 10% of energy (<a href="https://doi.org/10.1177/0022034513508954">Moynihan &amp; Kelly, 2014</a>). The WHO guideline (2015) recommends below 10% (strong) and below 5% (conditional); both amount and frequency matter. <strong>Fluoride is the main protective factor</strong>: fluoride toothpaste reduces the caries increment in children by 24% (95% CI 21–28%) compared with non-fluoride toothpaste (<a href="https://doi.org/10.1002/14651858.CD002278">Marinho et al., 2003</a>); higher concentrations work better but in young children carry a higher risk of fluorosis (<a href="https://doi.org/10.1002/14651858.CD007868.pub3">Walsh et al., 2019</a>). Community measures include fluoridation of water, salt or milk.</p>
-<p>Smoking is a major risk factor for periodontitis, and diabetes also raises the risk; tobacco and alcohol cause oral cancer, with a substantially higher risk when combined. The incidence of HPV-positive oropharyngeal cancer in the USA rose by 225% between 1988 and 2004 while HPV-negative cancer fell by half (<a href="https://doi.org/10.1200/JCO.2011.36.4596">Chaturvedi et al., 2011</a>). The <strong>common risk factor approach</strong> (<a href="https://doi.org/10.1034/j.1600-0528.2000.028006399.x">Sheiham &amp; Watt, 2000</a>) recognises that sugar, tobacco, alcohol, hygiene and stress are shared by oral diseases, cardiovascular disease, diabetes and cancer, so population measures — taxes on sugar-sweetened beverages and tobacco, marketing regulation, healthy school environments — act on many diseases at once.</p>
-<p>Finally, oral health follows a <strong>social gradient</strong>. In the Dunedin birth cohort in New Zealand, people who grew up in low- rather than high-socioeconomic-status families had, at age 26, periodontal disease in 31.1% vs 11.9% and four or more caries-affected surfaces in 32.2% vs 9.9% (<a href="https://doi.org/10.1016/S0140-6736(02)11602-3">Poulton et al., 2002</a>). Disease increased step by step from those who were advantaged throughout to those disadvantaged throughout (<a href="https://doi.org/10.1111/j.1600-0528.2004.00173.x">Thomson et al., 2004</a>). Inequalities are stepwise, not just “poor versus rich”, and they begin in childhood — so measures must cover the whole gradient (<a href="https://doi.org/10.1016/S0140-6736(19)31133-X">Watt et al., 2019</a>).</p>
-<p>Before opening the <a href="../learning-tasks/dental-public-health-dental-epidemiology-en.html">student tasks</a>, remember the last line of the class: without a denominator, a threshold and a period, a number means nothing — check them in every comparison.</p>
-
-
-</section>
-
- ]]></description>
-  <category>English</category>
-  <category>Dental Public Health</category>
-  <category>Epidemiology</category>
-  <category>Dental Medicine</category>
-  <category>2026/2027</category>
-  <guid>https://kostadinoff.github.io/15-minute-learning/dental-public-health-dental-epidemiology-en.html</guid>
-  <pubDate>Sat, 31 Oct 2026 22:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>Основи на епидемиологията: как измерваме оралните болести в популацията</title>
-  <dc:creator>Костадин Костадинов</dc:creator>
-  <link>https://kostadinoff.github.io/15-minute-learning/dental-public-health-epidemiology-basics-bg.html</link>
-  <description><![CDATA[ 
-
-
-
-
-
-
-<p><a href="../2026-2027-classes/dental-08-bg.pdf">Слайдове (PDF)</a> · <a href="../learning-tasks/dental-public-health-epidemiology-basics-bg.html">Задачи за студенти</a> · <a href="../15-minute-learning/dental-public-health-epidemiology-basics-en.html">English</a></p>
-<p>Отделете около <strong>15 минути</strong> за четене и размисъл. Текстът следва презентацията „Основи на епидемиологията“ — първото упражнение от епидемиологичната част на курса по обществено дентално здраве. Започваме от нулата. След него трябва да можете да дефинирате епидемиологията, да прилагате епидемиологичната триада и естествения ход на болестта към кариеса, да изчислявате болестност, кумулативна заболеваемост, коефициент на заболеваемост, смъртност и леталитет и да обяснявате защо грубите коефициенти могат да подвеждат.</p>
-<section id="що-е-епидемиология" class="level2">
-<h2 class="anchored" data-anchor-id="що-е-епидемиология">Що е епидемиология</h2>
-<p>Епидемиологията изучава честотата, разпределението и детерминантите на болестите и другите свързани със здравето състояния в човешките популации и прилага това знание за укрепване на здравето, профилактика и контрол на здравните проблеми. Всяка ключова дума има значение. Обект е <strong>популацията</strong> — всички 12-годишни в областта, а не детето в стола. <strong>Честотата</strong> прави епидемиологията количествена наука: колко души, колко нови случаи, за какво време. <strong>Разпределението</strong> се описва по личност, място и време — например в селата около Пловдив 12-годишните имат по-висок DMFT, отколкото в града (<a href="https://doi.org/10.3897/folmed.62.e47894">Онов и Белчева, 2020</a>). <strong>Детерминантите</strong> са рисковите (захари, тютюн) и протективните фактори (флуорид, силанти). <strong>Свързаните със здравето състояния</strong> включват травми, поведение като четкането на зъби и достъпа до дентална грижа. А целта е <strong>приложението</strong>: програми за профилактика, планиране на услуги, оценка на ефекта.</p>
-<p>Епидемиологията служи за диагноза на общността (колко често е нелекуваният кариес при 12-годишните?), търсене на причини (захар и кариес, тютюн и пародонтит, HPV и рак на орофаринкса), описание на естествения ход и прогнозата, оценка на интервенциите (намалява ли флуорният лак кариеса?), планиране на услуги за застаряващо население и надзор — непрекъснато събиране и анализ на данни за действие.</p>
-<p><strong>Кратка история.</strong> Хипократ свързва здравето със средата и начина на живот; Джон Граунт анализира лондонските бюлетини за смъртността през 1662 г.; Джеймс Линд сравнява шест лечения на скорбута през 1747 г. — ранно контролирано изпитване; Джон Сноу картира холерата около помпата на Broad Street през 1854 г.; след 1948 г. идват кохортата от Фрамингам и работата на Дол и Хил за тютюнопушенето и рака на белия дроб (<a href="https://doi.org/10.1136/bmj.2.4682.739">Doll &amp; Hill, 1950</a>). Денталната медицина има своя история. Между 1901 и 1916 г. Фредерик Маккей описва „колорадските кафяви петна“, по-късно разпознати като флуороза, при които кариесът е по-рядък. През 1939–1942 г. Дийн и сътрудници проучват 21 града и установяват, че с увеличаване на флуорида във водата до около 1 mg/l кариесът намалява, а флуорозата нараства с концентрацията (<a href="https://doi.org/10.2307/4584182">Dean et al., 1942</a>). През 1945 г. в Гранд Рапидс, САЩ, започва първото контролирано флуориране на питейна вода.</p>
-<p>Клиничната работа пита дали <em>този</em> пациент има нелекуван кариес; епидемиологията пита колко деца в определена група го имат, прегледани по едни и същи критерии. При 80 от 200 прегледани деца с нелекуван кариес получаваме 80/200 = 40 % — число за планиране на грижите за групата, а не „40 % кариес“ у всяко дете. Здравният проблем първо се описва чрез <strong>кой, къде, кога</strong>: кой (възраст, пол, социални условия, съзъбие), къде (град, село, училище, област) и кога (дата на прегледа, година, тенденция). Разлика, например повече нелекуван кариес в селата, отколкото в града, поражда въпроси за достъпа, храненето и профилактиката, но сама по себе си не доказва причината. Видовете проучвания са тема на упражнение 10.</p>
-<p><strong>Преди да броим, определяме случая и единицата.</strong> Работното определение на случай казва кой (деца на 12 години), какво (нелекуван кариес при еднакъв праг), кога (на датата на прегледа) и коя единица (дете с поне един засегнат зъб). Числителят и знаменателят трябва да са в една и съща единица: ако 10 от 20 деца имат по 4 кариозни временни зъба, засегнати са 50 % от <em>децата</em>, но само 40/400 = 10 % от <em>зъбите</em>.</p>
-</section>
-<section id="триадата-и-естественият-ход-на-кариеса" class="level2">
-<h2 class="anchored" data-anchor-id="триадата-и-естественият-ход-на-кариеса">Триадата и естественият ход на кариеса</h2>
-<p>Епидемиологичната триада свързва <strong>гостоприемник</strong>, <strong>агент</strong> и <strong>среда</strong>. При кариеса гостоприемник е зъбът (морфология, емайл), слюнката, възрастта и имунитетът; агент е дисбиотичният зъбен биофилм с киселинообразуващи бактерии — <em>S. mutans</em> е важен, но не единствен и не достатъчен; среда са честотата и количеството на захарите, флуоридът, хигиенните навици, доходът и достъпът до грижа; а <strong>времето</strong> има значение, защото кариесът е бавен процес. Историческата триада на Keyes поставя кариеса в пресечната точка на зъб, микрофлора и субстрат (захари); днес кариесът се разглежда като динамично, медиирано от биофилма заболяване, силно зависимо от храненето. В модела на <strong>причинния пай</strong> достатъчната причина е комплекс от компоненти. Захарта е компонентна причина: не всеки, който яде захар, развива кариес, но премахването ѝ блокира всички причинни комплекси, които я съдържат.</p>
-<p><strong>Естественият ход</strong> на болестта определя нивата на профилактика. В стадия на възприемчивост има рискови фактори, но няма болест — първична профилактика (здравно образование, флуорид, силанти, по-малко захар). В предклиничния стадий началната некавитирана („бяла“) лезия е безболезнена, но клинично откриваема и може да спре или да се реминерализира — вторична профилактика (профилактични прегледи, ранно откриване, реминерализация). Клиничният стадий носи кавитация, болка и пулпит, а изходът без лечение е спиране на лезията или прогресия до абсцес и загуба на зъба — обтурация, ендодонтско лечение и на третично ниво протезиране и рехабилитация. <strong>Липсата на болка не означава липса на болест.</strong></p>
-<p><strong>Айсбергът на заболеваемостта</strong> обяснява защо отчетите на кабинетите подценяват оралните болести. Под видимата част — регистрираните случаи — остават безсимптомните и началните случаи, хората, които не търсят помощ заради страх, цена или разстояние, самолечението и неточната регистрация. Пародонтитът и началният кариес дълго не болят. Затова популационната болестност изисква активни прегледи на представителна извадка — национално орално проучване по методиката на СЗО.</p>
-</section>
-<section id="мерки-за-честота-на-болестите" class="level2">
-<h2 class="anchored" data-anchor-id="мерки-за-честота-на-болестите">Мерки за честота на болестите</h2>
-<p><strong>Брой и коефициент.</strong> Град А регистрира 30 нови случая на рак на устната кухина годишно, а град Б — 15. Но град А има 600 000 жители, а град Б — 150 000, така че заболеваемостта е 5 и 10 на 100 000. Абсолютният брой казва колко ресурс е нужен; коефициентът позволява сравнение между групи с различен размер. Преди броене е нужна <strong>дефиниция на случая</strong>: диагностичен праг, съзъбие и единица (лице, зъб, повърхност).</p>
-<p>При <strong>пропорцията</strong> (дял) числителят е част от знаменателя (65 от 100 деца с кариесен опит → 65 %). <strong>Коефициентът</strong> (rate) брои нови събития за единица време в риск. <strong>Отношението</strong> (ratio) е частно на две величини (зъболекари на 10 000 души; при рака на устната и устната кухина в България през 2020 г. СЗО оценява 317 нови случая при мъжете и 138 при жените — отношение 2,3 : 1).</p>
-<p><strong>Болестността</strong> (prevalence) е делът на лицата, които имат болестта в даден момент (моментна болестност) или през даден период (периодна болестност), като се броят новите и старите случаи. Измерва се със срезово проучване — „снимка“ на популацията. Тя расте при по-дълга продължителност на болестта, по-ефективно поддържащо лечение (по-малко смъртни случаи), по-висока заболеваемост и по-добра диагностика; спада при висок леталитет, бързо оздравяване и по-ниска заболеваемост.</p>
-<p><strong>Кумулативната заболеваемост</strong> (риск) е броят на новите случаи през периода, разделен на лицата в риск в началото му. Тя е вероятност и винаги изисква период: „25 % за 3 години“. Знаменателят изключва съществуващите случаи. В примера от упражнението в едно училище има 300 шестгодишни, от които 120 вече имат кариес на първите постоянни молари; останалите 180 се проследяват 3 години и 45 развиват кариес, така че рискът е 45/180 = 25 % — делението на 300 би било грешка.</p>
-<p><strong>Коефициентът на заболеваемост</strong> дели новите случаи на сумата от <strong>човеко-времето</strong> в риск. Петима души, проследени 5, 2, 3, 4 и 4 години, дават 18 човеко-години; два нови случая дават 11,1 на 100 човеко-години. Коефициентът не е вероятност: единицата му е „на човеко-година“ и няма горна граница. Човеко-времето отчита различната продължителност на проследяване, но информативното отпадане все пак може да изкриви резултата. При рядко събитие и кратък период рискът ≈ коефициент × време.</p>
-<p><strong>P ≈ IR × D.</strong> В аналогията с ваната кранът е заболеваемостта, водата — болестността, а отточният отвор — оздравяването или смъртта. В стабилна популация болестността е приблизително коефициентът на заболеваемост, умножен по средната продължителност на болестта: заболеваемост 3,3 на 100 000 човеко-години и средна продължителност около 4 години дават около 13 на 100 000. Чести, но кратки епизоди, като афтите с продължителност около 10 дни, дават ниска моментна болестност.</p>
-<p><strong>Смъртността и леталитетът</strong> имат различни знаменатели. Смъртността по причина дели умрелите от причината на цялото средногодишно население; едногодишният леталитет дели умрелите до 12 месеца след диагнозата на случаите в тази кохорта. В хипотетичен град с 250 000 жители 60 нови случая на рак на устната кухина дават заболеваемост 24 на 100 000; 24 умрели от рак на устната кухина през годината дават смъртност 9,6 на 100 000; а 18 умрели от 60-те до една година — леталитет 30 %.</p>
-</section>
-<section id="груби-и-стандартизирани-коефициенти" class="level2">
-<h2 class="anchored" data-anchor-id="груби-и-стандартизирани-коефициенти">Груби и стандартизирани коефициенти</h2>
-<p>Грубите коефициенти могат да подвеждат. В два хипотетични града с по 10 000 възрастни 2 % от хората на 20–64 г. и 20 % от тези на 65+ г. са беззъби и в двата. Но град А има 2 000 възрастни на 65+ г., а град Б — 5 000, така че грубата болестност е 5,6 % в А и 11,0 % в Б. Град Б изглежда два пъти „по-болен“ само защото е по-възрастен: <strong>възрастта е смущаващ фактор (confounder) при грубото сравнение</strong>. <strong>Пряката стандартизация</strong> прилага възрастово-специфичните коефициенти на всеки град към една и съща стандартна популация (7 000 на 20–64 г. и 3 000 на 65+ г.); тогава двата града имат еднаква стандартизирана болестност — 7,4 %. Стандартизираният показател е условно число, валидно само за сравнение при един и същ стандарт; грубите числа описват реалното бреме и служат за планиране — например колко протези са нужни.</p>
-</section>
-<section id="източници-на-данни" class="level2">
-<h2 class="anchored" data-anchor-id="източници-на-данни">Източници на данни</h2>
-<p>В България демографската и здравната статистика идват от НСИ и НЦОЗА (пълен обхват, но само регистрирани събития и малко дентални данни); регистрите като Националния раков регистър (подробно проследяване, но пълнотата трябва да се проверява); административните данни на НЗОК за отчетените дентални дейности (евтини и обемни, но показват услуги, не болест); проучванията — орално проучване по методиката на СЗО или Европейското здравно интервю (оценяват популационната болестност, но са скъпи и периодични); и моделните оценки на GBD и профилите на СЗО (сравними между държавите, но оценки, а не измервания).</p>
-<p>Преди да отворите <a href="../learning-tasks/dental-public-health-epidemiology-basics-bg.html">задачите</a>, задайте си въпроса от последния слайд: преди да разделите, кой е в риск, колко време е наблюдаван и броим ли нови или всички случаи?</p>
-
-
-</section>
-
- ]]></description>
-  <category>Bulgarian</category>
-  <category>Dental Public Health</category>
-  <category>Epidemiology</category>
-  <category>Dental Medicine</category>
-  <category>2026/2027</category>
-  <guid>https://kostadinoff.github.io/15-minute-learning/dental-public-health-epidemiology-basics-bg.html</guid>
-  <pubDate>Sat, 31 Oct 2026 22:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>Epidemiology basics: counting oral disease in populations</title>
-  <dc:creator>Kostadin Kostadinov</dc:creator>
-  <link>https://kostadinoff.github.io/15-minute-learning/dental-public-health-epidemiology-basics-en.html</link>
-  <description><![CDATA[ 
-
-
-
-
-
-
-<p><a href="../2026-2027-classes/dental-08-en.pdf">Slides (PDF)</a> · <a href="../learning-tasks/dental-public-health-epidemiology-basics-en.html">Student tasks</a> · <a href="../15-minute-learning/dental-public-health-epidemiology-basics-bg.html">Български</a></p>
-<p>Set aside about <strong>15 minutes</strong> to read and reflect. The text follows the presentation “Epidemiology basics”, the first class of the epidemiology part of Dental Public Health. It starts from zero. Afterwards you should be able to define epidemiology, apply the epidemiological triad and the natural history of disease to caries, calculate prevalence, cumulative incidence, an incidence rate, mortality and case-fatality, and explain why crude rates can mislead.</p>
-<section id="what-epidemiology-is" class="level2">
-<h2 class="anchored" data-anchor-id="what-epidemiology-is">What epidemiology is</h2>
-<p>Epidemiology is the study of the frequency, distribution and determinants of diseases and other health-related conditions in human populations, and the application of this study to the promotion of health and to the prevention and control of health problems. Each key word matters. The unit is the <strong>population</strong> — all 12-year-olds in the region, not the child in the chair. <strong>Frequency</strong> makes it quantitative: how many people, how many new cases, over what time. <strong>Distribution</strong> is described by person, place and time — for example, 12-year-olds in the villages around Plovdiv have a higher DMFT than those in the city (<a href="https://doi.org/10.3897/folmed.62.e47894">Onov &amp; Beltcheva, 2020</a>). <strong>Determinants</strong> are risk factors (sugars, tobacco) and protective factors (fluoride, sealants). <strong>Health-related conditions</strong> include injuries, behaviour such as toothbrushing, and access to dental care. And the aim is <strong>application</strong>: prevention programmes, service planning, evaluation.</p>
-<p>Epidemiology is used for community diagnosis (how common is untreated caries among 12-year-olds?), finding causes (sugar and caries, tobacco and periodontitis, HPV and oropharyngeal cancer), describing natural history and prognosis, evaluating interventions (does fluoride varnish reduce caries?), planning services for an ageing population, and surveillance — the ongoing collection and analysis of data for action.</p>
-<p><strong>A short history.</strong> Hippocrates linked health to environment and way of life; John Graunt analysed the London Bills of Mortality in 1662; James Lind compared six treatments for scurvy in 1747, an early controlled trial; John Snow mapped cholera around the Broad Street pump in 1854; and after 1948 came the Framingham cohort and Doll and Hill’s work on smoking and lung cancer (<a href="https://doi.org/10.1136/bmj.2.4682.739">Doll &amp; Hill, 1950</a>). Dentistry has its own story. Between 1901 and 1916 Frederick McKay described the “Colorado brown stain”, later recognised as fluorosis, in which caries was less common. In 1939–1942 Dean and colleagues studied 21 cities and found that as the fluoride in water rises to about 1 mg/l, caries falls, while fluorosis increases with concentration (<a href="https://doi.org/10.2307/4584182">Dean et al., 1942</a>). In 1945 Grand Rapids in the USA began the first controlled fluoridation of drinking water.</p>
-<p>Clinical work asks whether <em>this</em> patient has untreated caries; epidemiology asks how many children in a defined group have it, examined with the same criteria. Of 200 examined children, 80 with untreated caries give 80/200 = 40% — a figure for planning care for the group, not “40% caries” in each child. A health problem is first described by <strong>person, place and time</strong>: who (age, sex, social circumstances, dentition), where (town, village, school, region) and when (examination date, year, trend). A difference, for example more untreated caries in villages than in the town, raises questions about access, diet and prevention; it does not by itself establish the cause. Study designs are the subject of class 10.</p>
-<p><strong>Define the case and the unit before counting.</strong> A working case definition says who (12-year-olds), what (untreated caries at a uniform threshold), when (on the examination date) and which unit (a child with at least one affected tooth). Numerator and denominator must use the same unit: if 10 of 20 children have 4 decayed primary teeth each, 50% of <em>children</em> are affected but only 40/400 = 10% of <em>teeth</em>.</p>
-</section>
-<section id="the-triad-and-the-natural-history-of-caries" class="level2">
-<h2 class="anchored" data-anchor-id="the-triad-and-the-natural-history-of-caries">The triad and the natural history of caries</h2>
-<p>The epidemiological triad links <strong>host</strong>, <strong>agent</strong> and <strong>environment</strong>. In caries, the host is the tooth (morphology, enamel), saliva, age and immunity; the agent is a dysbiotic dental biofilm with acid-producing bacteria — <em>S. mutans</em> is important, but neither the only nor a sufficient cause; the environment is the frequency and amount of sugars, fluoride, hygiene habits, income and access to care; and <strong>time</strong> matters because caries is a slow process. Keyes’ historical triad placed caries where tooth, microflora and substrate (sugars) intersect; today caries is seen as a dynamic, biofilm-mediated disease strongly driven by diet. In the <strong>causal pie</strong> model, a sufficient cause is a complex of components. Sugar is a component cause: not everyone who eats sugar develops caries, but removing it blocks every causal complex that contains it.</p>
-<p>The <strong>natural history</strong> of disease maps onto the levels of prevention. In the stage of susceptibility, risk factors are present but there is no disease — primary prevention (health education, fluoride, sealants, less sugar). In the pre-symptomatic stage, an early non-cavitated “white spot” lesion is painless but clinically detectable and can arrest or remineralise — secondary prevention (check-ups, early detection, remineralisation). The clinical stage brings cavitation, pain and pulpitis, and the outcome without treatment is arrest or progression to abscess and tooth loss — restoration, endodontics and, at the tertiary level, prosthetics and rehabilitation. <strong>Absence of pain does not mean absence of disease.</strong></p>
-<p>The <strong>iceberg of morbidity</strong> explains why practice records underestimate oral disease. Below the visible tip of registered cases lie asymptomatic and early cases, people who do not seek care because of fear, cost or distance, self-treatment and inaccurate recording. Periodontitis and early caries do not hurt for a long time. Population prevalence therefore requires active examination of a representative sample — a national oral health survey following the WHO methodology.</p>
-</section>
-<section id="measures-of-disease-frequency" class="level2">
-<h2 class="anchored" data-anchor-id="measures-of-disease-frequency">Measures of disease frequency</h2>
-<p><strong>Counts and rates.</strong> Town A registers 30 new cases of oral cancer a year and town B 15 — but town A has 600,000 inhabitants and town B 150,000, so the incidence is 5 and 10 per 100,000. The absolute number tells how much resource is needed; the rate allows comparison between groups of different size. Before counting, a <strong>case definition</strong> is needed: diagnostic threshold, dentition and unit (person, tooth, surface).</p>
-<p>A <strong>proportion</strong> has the numerator inside the denominator (65 of 100 children with caries experience → 65%). A <strong>rate</strong> counts new events per unit of time at risk. A <strong>ratio</strong> divides one quantity by another (dentists per 10,000 population; for lip and oral cavity cancer in Bulgaria in 2020, WHO estimated 317 new cases in men and 138 in women, a ratio of 2.3 : 1).</p>
-<p><strong>Prevalence</strong> is the proportion of people who have the disease at a given time (point prevalence) or during a period (period prevalence), counting new and existing cases. It is measured by a cross-sectional survey — a “snapshot”. It rises with longer duration of disease, treatment that prevents death without curing, higher incidence and better diagnosis; it falls with high case-fatality, rapid recovery and lower incidence.</p>
-<p><strong>Cumulative incidence</strong> (risk) is the number of new cases during a period divided by the people at risk at its start. It is a probability and always needs a period: “25% over 3 years”. The denominator excludes existing cases. In the class example, a school has 300 six-year-olds, 120 of whom already have caries in their first permanent molars; the remaining 180 are followed for three years and 45 develop caries, so the risk is 45/180 = 25% — dividing by 300 would be wrong.</p>
-<p>The <strong>incidence rate</strong> divides new cases by the total <strong>person-time</strong> at risk. Five people followed for 5, 2, 3, 4 and 4 years contribute 18 person-years; two new cases give 11.1 per 100 person-years. A rate is not a probability: its unit is “per person-year” and it has no upper limit. Person-time handles unequal follow-up, but informative drop-out can still bias it. For a rare event and a short period, risk ≈ rate × time.</p>
-<p><strong>P ≈ IR × D.</strong> In the bathtub analogy, the tap is incidence, the water is prevalence and the drain is recovery or death. In a stable population, prevalence is approximately the incidence rate times the mean duration: an incidence of 3.3 per 100,000 person-years and a mean duration of about 4 years give about 13 per 100,000. Frequent but short episodes, such as aphthous ulcers lasting about 10 days, give a low point prevalence.</p>
-<p><strong>Mortality and case-fatality</strong> use different denominators. Cause-specific mortality divides deaths from the cause by the whole mid-year population; the one-year case-fatality divides deaths within 12 months of diagnosis by the cases in that diagnosis cohort. In a hypothetical town of 250,000, 60 new cases of oral cancer give an incidence of 24 per 100,000; 24 deaths from oral cancer in the year give a mortality of 9.6 per 100,000; and 18 deaths among the 60 within a year give a case-fatality of 30%.</p>
-</section>
-<section id="crude-and-standardised-rates" class="level2">
-<h2 class="anchored" data-anchor-id="crude-and-standardised-rates">Crude and standardised rates</h2>
-<p>Crude rates can mislead. In two hypothetical towns of 10,000 adults, 2% of people aged 20–64 and 20% of those aged 65+ are edentulous in both. But town A has 2,000 older residents and town B 5,000, so the crude prevalence is 5.6% in A and 11.0% in B. Town B looks twice as “sick” only because it is older: <strong>age confounds the crude comparison</strong>. <strong>Direct standardisation</strong> applies each town’s age-specific rates to the same standard population (7,000 aged 20–64 and 3,000 aged 65+); both towns then have an age-standardised prevalence of 7.4%. A standardised measure is a notional number, valid only for comparison with the same standard; crude numbers describe the real burden and are used for planning — for example, how many dentures are needed.</p>
-</section>
-<section id="data-sources" class="level2">
-<h2 class="anchored" data-anchor-id="data-sources">Data sources</h2>
-<p>In Bulgaria, demographic and health statistics come from the National Statistical Institute and the National Centre of Public Health and Analyses (full coverage, but registered events only and few dental data); registries such as the National Cancer Registry (detailed follow-up, but completeness must be checked); administrative data from the National Health Insurance Fund on reported dental activities (cheap and large, but they show services, not disease); surveys such as a WHO-method oral health survey or the European Health Interview Survey (they estimate population prevalence, but are expensive and periodic); and model estimates from GBD and WHO country profiles (comparable across countries, but estimates rather than measurements).</p>
-<p>Before opening the <a href="../learning-tasks/dental-public-health-epidemiology-basics-en.html">student tasks</a>, ask yourself the question from the last slide: before you divide, who is at risk, for how long were they observed, and are you counting new or all cases?</p>
-
-
-</section>
-
- ]]></description>
-  <category>English</category>
-  <category>Dental Public Health</category>
-  <category>Epidemiology</category>
-  <category>Dental Medicine</category>
-  <category>2026/2027</category>
-  <guid>https://kostadinoff.github.io/15-minute-learning/dental-public-health-epidemiology-basics-en.html</guid>
-  <pubDate>Sat, 31 Oct 2026 22:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>

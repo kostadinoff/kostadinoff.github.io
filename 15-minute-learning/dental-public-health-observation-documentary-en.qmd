@@ -1,0 +1,274 @@
+---
+title: "14. Observation and documentary methods — 15-minute reading"
+author: "Kostadin Kostadinov"
+date: 2026-11-28
+lang: en
+description: "Observation and documentary methods"
+categories: [English, Dental Public Health, "Dental Medicine", "2026/2027", Sociological methods]
+---
+
+[PDF](../2026-2027-classes/dental-14-en.pdf) · [BG / EN](dental-public-health-observation-documentary-bg.qmd) · [Tasks](../learning-tasks/dental-public-health-observation-documentary-en.qmd)
+
+Read before class, following the distinctions and worked examples. All numerical datasets and exercise quotations are hypothetical. This text prepares a 90-minute practical.
+
+## Compare action, experience and documentary traces
+
+Define an observation unit and checklist; distinguish observer roles and reactivity; extract and appraise documentary data; code content; integrate methods without confusing activity with disease.
+
+90-minute practical: systematic observation, dental records and official data, content analysis, triangulation and five group tasks.
+
+
+## Choose evidence that answers the question
+
+| Question | Source | Limit |
+| --- | --- | --- |
+| Was prevention explained? | Direct observation | Unobserved encounters; private understanding |
+| Was it documented? | Clinical record | Undocumented communication |
+| How was it experienced? | Patient interview | Recall and disclosure |
+| What was reimbursed? | NHIF administrative activity | Unclaimed/private care |
+
+Class 13 examined reported experience. This class adds observed actions and traces created for other purposes.
+
+
+## Observation needs a question and protocol
+
+Systematically record events, interactions and context using explicit rules. A casual impression that patients seem confused is a starting question, not a reproducible dataset.
+
+Observe whether understanding is checked during eligible adult preventive consultations. Define setting, participants, encounter boundaries, observer position and recording procedure.
+
+An observational design and the observation method are different classifications. Direct observation can contribute to an audit, qualitative study or mixed-methods evaluation.
+
+
+## Role, structure and disclosure are separate axes
+
+| Axis | Alternatives | Decision |
+| --- | --- | --- |
+| Role | Participant / non-participant | Does the researcher take part? |
+| Structure | Structured / unstructured | Checklist or open field notes? |
+| Disclosure | Overt / covert | Do people know they are studied? |
+
+A non-participant may openly use a structured checklist. A participant can use systematic categories. Covert clinical observation requires specific ethical justification; it is not the routine solution to reactivity.
+
+
+## Define the event before the checklist
+
+Unit: one eligible whole consultation. Event: the professional explicitly asks the patient to explain the agreed home-care plan in their own words. Record occurrence once per encounter, not the number of repeated prompts.
+
+Define eligibility in advance. Distinguish yes, no, not observable and not applicable. No means a complete eligible opportunity was observed without the event; observer absence is not no.
+
+This teaching communication checklist is not a clinical standard or a validated quality instrument.
+
+
+## Use observable indicators
+
+| Item | Operational rule |
+| --- | --- |
+| Home-care plan stated | At least one explicit patient-specific action |
+| Invitation for questions | An explicit invitation, not inferred from silence |
+| Understanding checked | Patient asked to explain plan in own words |
+| Interruption | External interruption breaks conversation; record context |
+
+Record encounter code, observer, session, duration and visibility. Avoid names and unnecessary clinical details. A declined request is not an objective measure of an “uncooperative patient”.
+
+
+## Sample sessions as well as encounters
+
+Cover relevant days, times, providers and encounter types. Specify whether every eligible encounter in a sampled session or selected events are observed. One quiet morning does not represent the whole practice.
+
+Cooperative clinicians may differ from refusers; complex visits may cluster later in the day. Document exclusions, refusals, visibility and repeated visits.
+
+Encounters within one clinician or clinic may be correlated. A hundred encounters from one clinician do not represent a hundred independent clinicians.
+
+
+## Separate description from interpretation
+
+| Descriptive note | Interpretation to test |
+| --- | --- |
+| Patient looked at clock twice after fee was stated | Patient was anxious about price |
+| Clinician continued while patient began speaking | Clinician ignored patient |
+| Patient asked what an instruction meant | Patient has low health literacy |
+
+Keep analytic memos about the observer’s role and assumptions. Preserve sequence, context and alternative explanations. Interpretations need a transparent link to field material.
+
+
+## Agreement requires shared rules
+
+20 encounters: both yes 6; A yes/B no 2; A no/B yes 2; both no 10. Observed agreement = 16/20 = 80%. Each labels 8/20 yes. Expected agreement = 0.4² + 0.6² = 0.52.
+
+κ = (observed − expected)/(1 − expected) = (0.80 − 0.52)/(1 − 0.52) ≈ 0.58. Agreement is not validity: both observers can use the wrong definition. Category prevalence affects κ.
+
+Train, pilot independently, inspect disagreements and freeze rules before the main study.
+
+
+## Observation can change behaviour
+
+Awareness of research participation may change behaviour. Direction and size depend on context; no universal correction percentage exists. Accurate recording of an observed session can still misrepresent routine practice.
+
+Use a consistent unobtrusive position, familiarisation and repeated sessions; avoid feedback during measurement; compare other sources. These steps do not prove reactivity has disappeared.
+
+Do not secretly film clinical care to remove the effect. Plan consent, privacy, access and review, including effects on staff.
+
+
+## A document is produced for a purpose
+
+Systematic selection, appraisal, extraction and interpretation of existing records: clinical notes, registers, administrative files, patient leaflets, policies and official tables. Quantitative abstraction and qualitative interpretation answer different questions.
+
+Notes support care and accountability; claims support reimbursement; leaflets inform or persuade. They were not necessarily created for your research. Ask who produced them, for whom, when and under which rules.
+
+
+## Appraise before extracting numbers
+
+| Check | Dental example |
+| --- | --- |
+| Authenticity/provenance | Original record or later transcription? |
+| Credibility | Contemporaneous and consistent recording? |
+| Coverage/selection | Private care, non-attenders or closed clinics absent? |
+| Meaning/comparability | What did this code mean in that year? |
+
+Record version, access date, reporting period and eligibility. A revised official table can legitimately differ from an earlier release.
+
+
+## Use an extraction form and data dictionary
+
+| Field | Rule |
+| --- | --- |
+| Study ID/date | Use study code and only necessary date precision |
+| Eligibility | Same population and inclusion window |
+| Advice documented | Explicit statement; do not infer from a billing code |
+| Missing/not applicable | Separate codes and reasons when available |
+| Source/extractor | Traceable field or page; no identifiers in output |
+
+Pilot, independently double-extract a subset, resolve discrepancies and check duplicates, ranges and chronology. Preserve a protected raw extract and a reproducible correction history.
+
+
+## No entry does not always mean no event
+
+100 eligible records: 70 explicitly document advice, 10 explicitly state no advice, 20 are silent. Documentation = 70/100 = 70%. Among 80 explicit records, 70/80 = 87.5% state advice.
+
+Silence cannot be coded as no actual advice without a justified rule. Even explicit entries can misclassify delivery. Documentation is not the true frequency of counselling.
+
+Missingness may depend on workload, complexity and software. Examine the process, not only the count.
+
+
+## A register needs a population and inclusion rule
+
+A patient register follows people; a procedure database follows events; a professional register follows practitioners. Determine catchment, reporting obligations, update frequency and definition of an active record.
+
+One person can have several procedures and clinic records. A new entry may be a move or an administrative update, not new disease. Linkage errors can split one person or merge different people.
+
+People, visits, teeth and procedures are different denominators.
+
+
+## NHIF activity is not population disease frequency
+
+National Health Insurance Fund reports describe contracted providers, reported/paid activity or expenditure, depending on the dataset. Check people versus procedures, and service period versus payment period.
+
+Reimbursed care excludes some privately paid services and unmet need. Benefits, coding, rejected claims and revisions affect totals. More paid restorations do not prove higher caries incidence.
+
+The National Health Information System publishes electronic dental-treatment statistics. Its scope is not interchangeable with NHIF reimbursement. Name the actual system and metadata.
+
+
+## Read NSI and NCPHA metadata
+
+| Source | Use | Check |
+| --- | --- | --- |
+| National Statistical Institute (NSI) | Population, resources, surveys | Residence, reference date, age, weights |
+| National Center of Public Health and Analyses (NCPHA) | Health reporting and reference tables | Reporting unit, coverage, definitions |
+| Regional comparison | Resources or activity per population | Same geography/time; age composition |
+
+Use the data year, not only publication year. The joint Healthcare reference book uses institutional reporting; an official table is not necessarily a disease survey.
+
+
+## Keep the unit when calculating activity
+
+A: 1,200 reimbursed procedures for 10,000 residents. B: 900 for 5,000. Activity is 120 versus 180 procedures per 1,000 residents for the year, not 12% versus 18% diseased.
+
+Check provider location versus residence, coverage, age and code comparability. One person can contribute multiple procedures. Higher activity may reflect access, capacity, need, reporting or financing.
+
+Procedure counts alone cannot establish caries risk, untreated-disease prevalence or unmet need.
+
+
+## Define the corpus and coding unit
+
+Select a corpus, for example all eligible clinic leaflets available in a specified month. Define a coding unit: leaflet, paragraph or meaning unit. Decide whether multiple codes and implicit meanings are allowed.
+
+| Approach | Starting point |
+| --- | --- |
+| Conventional | Categories developed from material |
+| Directed | Categories guided by a framework |
+| Summative | Counts followed by contextual interpretation |
+
+Counting a word is not interpreting meaning. No occurrence of “cost” does not prove absence of financial content.
+
+
+## Make coding decisions inspectable
+
+| Code | Include | Exclude |
+| --- | --- | --- |
+| Cost | Fee/inability to pay affects access | Travel time without financial statement |
+| Fear | Anxiety/anticipated pain affects attendance | Pain without stated avoidance |
+| Organisation | Hours, booking or waiting affects access | General dissatisfaction only |
+
+“I feared the injection and could not pay the fee.” Code cost and fear if multiple coding is allowed. Preserve context. Pilot independently, discuss ambiguity and retain codebook revisions and decision records.
+
+
+## A percentage of leaflets is not a percentage of patients
+
+20 leaflets: 8 mention fees, 5 fear, 3 both. Fees: 40%; fear: 25%; either: (8 + 5 − 3)/20 = 50%. Categories overlap.
+
+These are leaflet proportions, not patients with cost barriers or anxiety. Versions from one clinic may not be independent. Presence of advice does not show that patients saw, understood or followed it.
+
+Explain selection, duplicates/versions, code definitions and disagreements with examples.
+
+
+## Triangulation examines agreement and disagreement
+
+Use different methods, sources or investigators for the same question. Agreement can strengthen an interpretation, but shared bias also creates agreement. Disagreement is evidence to investigate, not an error to average away.
+
+Records document advice; observation shows brief instructions; the patient recalls no clear plan. Definitions, timing, documentation conventions or failed understanding may explain this. Align person/encounter and time before comparing.
+
+More methods do not automatically establish causation or one unquestionable truth.
+
+
+## Mixed methods require integration
+
+| Design | Dental application |
+| --- | --- |
+| Exploratory sequential | Interviews identify barriers → build and test questionnaire |
+| Explanatory sequential | Survey pattern → interviews explore explanations |
+| Convergent | Collect qualitative and quantitative material in parallel → compare aligned results |
+
+Specify how one phase informs sampling or instruments, or create a joint display connecting findings. A free-text box alone does not establish a mixed-methods design.
+
+
+## Use a joint display to develop explanations
+
+| Hypothetical finding | Interpretation | Next check |
+| --- | --- | --- |
+| 70/100 records document advice | Documentation is common | Same definition in observation? |
+| Patients describe rushed explanations | Recording may exceed understanding | Observe checks of understanding |
+| Evening attenders report fewer options | Schedule may shape access | Sample other sessions; clarify booking |
+
+Rows connect different evidence, not directly comparable percentages. Preserve each source’s limits and investigate contradictory cases.
+
+
+## Existing records still require data governance
+
+Define minimum fields, obtain institutional permission and appropriate ethics review, establish lawful processing, security and access to the linkage key. Existing records do not permit unrestricted secondary research.
+
+Remove direct and indirect identifiers. Assess rare diagnoses, small cells and verbatim narratives. Public aggregates reduce many privacy risks but still need disclosure assessment and valid interpretation.
+
+Health data need an Article 6 basis, Article 9 condition and relevant Article 89 safeguards. “Retrospective” is not a consent waiver or legal basis by itself.
+
+## Sources
+
+- [Mays N, Pope C (1995). Observational methods in health care settings. DOI: 10.1136/bmj.311.6998.182.](https://doi.org/10.1136/bmj.311.6998.182)
+- [McCambridge J et al. (2014). Hawthorne effect review. DOI: 10.1016/j.jclinepi.2013.08.015.](https://doi.org/10.1016/j.jclinepi.2013.08.015)
+- [Bowen GA (2009). Document analysis. DOI: 10.3316/QRJ0902027.](https://doi.org/10.3316/QRJ0902027)
+- [Hsieh HF, Shannon SE (2005). Content analysis. DOI: 10.1177/1049732305276687.](https://doi.org/10.1177/1049732305276687)
+- [Fetters MD et al. (2013). Mixed-methods integration. DOI: 10.1111/1475-6773.12117.](https://doi.org/10.1111/1475-6773.12117)
+- [National Health Insurance Fund (НЗОК). Annual reports; no DOI.](https://www.nhif.bg/bg/nzok/anual_report)
+- [NSI (НСИ). Healthcare institutional statistics and metadata; no DOI.](https://www.nsi.bg/index.php/statistical-data/241)
+- [NCPHA (НЦОЗА). Healthcare reference book and reporting sources; no DOI.](https://ncpha.government.bg/index/124-spravochnik-zdraveopazvane.html?lang=bg)
+- [National Health Information System (НЗИС). Dental care 2025; no DOI.](https://his.bg/bg/statistical-reports/dental/2025)
+- [Regulation (EU) 2016/679 (GDPR), Arts 5, 6, 9, 13–14, 32, 89; no DOI.](https://eur-lex.europa.eu/eli/reg/2016/679/oj)

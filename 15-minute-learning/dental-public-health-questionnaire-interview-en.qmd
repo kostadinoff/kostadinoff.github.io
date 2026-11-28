@@ -1,0 +1,257 @@
+---
+title: "13. Questionnaire and interview — 15-minute reading"
+author: "Kostadin Kostadinov"
+date: 2026-11-28
+lang: en
+description: "Questionnaire and interview"
+categories: [English, Dental Public Health, "Dental Medicine", "2026/2027", Sociological methods]
+---
+
+[PDF](../2026-2027-classes/dental-13-en.pdf) · [BG / EN](dental-public-health-questionnaire-interview-bg.qmd) · [Tasks](../learning-tasks/dental-public-health-questionnaire-interview-en.qmd)
+
+Read before class, following the distinctions and worked examples. All numerical datasets and exercise quotations are hypothetical. This text prepares a 90-minute practical.
+
+## Study social experience alongside clinical disease
+
+Turn an access problem into measurable questions; construct and pilot a questionnaire; distinguish dental instruments and sampling errors; plan interviews; justify consent and data protection.
+
+90-minute practical: research logic, questionnaire design, measurement quality, interviews, ethical fieldwork and five group tasks.
+
+
+## Clinical findings do not explain the whole experience
+
+Examination identifies untreated caries. A questionnaire asks about costs, perceived need and dental anxiety. An interview explores how a previous encounter shaped avoidance.
+
+Social roles, resources, norms, trust and organisation affect behaviour and use of services. Reported experience is an outcome in its own right. It does not replace a clinical diagnosis.
+
+
+## Collection method and study design are different
+
+| Level | Example |
+| --- | --- |
+| Question | Who postponed needed dental care because of cost? |
+| Design | A cross-sectional population survey |
+| Method | Self-completed questionnaire or interview |
+| Instrument | Items, response options, recall and scoring rules |
+
+A cohort or a case–control study can also use interviews. A survey can collect both numbers and free text.
+
+
+## Define the construct before writing items
+
+Target: adult residents of a defined district. Construct: unmet perceived need due to cost in the past 12 months. Ask whether care was needed; whether it was delayed or forgone; then ask the reasons.
+
+Non-attendance is not necessarily unmet need. Difficulty paying is not income. Fear is not pain. Define person, household or visit as the unit before choosing a denominator.
+
+
+## Choose a mode that reaches the population
+
+| Mode | Strength | Risk |
+| --- | --- | --- |
+| Self-completed paper/web | Privacy; consistent presentation | Literacy and digital exclusion |
+| Interviewer-administered | Accessible delivery and clarification | Interviewer influence; less privacy |
+| Mixed mode | May improve coverage | Mode effects require assessment |
+
+The questionnaire method commonly emphasises self-completion; a structured interview may administer the same instrument. Record mode and language. A web link alone does not define probability sampling.
+
+
+## Match question type to purpose
+
+| Type | Example | Analysis |
+| --- | --- | --- |
+| Closed, one answer | Time since last dental visit | Non-overlapping categories |
+| Multiple answers | Reasons: cost, time, fear, other | Totals may exceed 100% |
+| Open | Describe the main obstacle | Systematic coding of meaning |
+| Filter | Was care needed? If no, skip delay items | Not applicable differs from missing |
+
+Factual items, attitudes and reported experiences measure different things.
+
+
+## Remove wording errors before fieldwork
+
+| Problem | Repair |
+| --- | --- |
+| “Do you brush and floss regularly?” | Separate actions; specify frequency |
+| “Why do you neglect your teeth?” | Ask neutrally about barriers and behaviour |
+| “Is our excellent clinic affordable?” | Remove praise; ask about costs directly |
+| “How often have you ever had pain?” | Use a bounded, meaningful recall period |
+
+Avoid overlapping age bands, assumed visits and double negatives. Include “do not know” or “prefer not to answer” where justified, separately from “no”.
+
+
+## Build a route and a codebook
+
+Information and voluntary agreement → eligibility → simple experience questions → topic blocks → sensitive background → thanks and contact. Use explicit skip instructions and consistent recall within each block.
+
+Define each variable, wording, codes and denominator. Distinguish selected, not selected, not asked and no answer. Test routing and preserve the version and history of changes.
+
+
+## A Likert item is ordinal; a scale needs evidence
+
+“I can arrange a dental appointment when I need one.” Strongly disagree; disagree; neither; agree; strongly agree. This is a Likert-type item, not a validated access scale.
+
+Ordered categories do not guarantee equal distances. Report single-item category distributions. Summing related items needs evidence for the intended construct, item direction and a scoring protocol. Do not sum unrelated questions.
+
+Reverse scoring follows the instrument. “Not applicable” is not a neutral midpoint.
+
+
+## Define the anchors and period of a VAS
+
+A 100 mm line runs from “no pain” to “worst imaginable pain”. Mark pain now and measure the distance from the no-pain end. A mark at 37 mm gives a score of 37 mm on the 100 mm scale.
+
+A choice among integers 0–10 is a numerical rating scale, not a continuous-line visual analogue scale. Digital resizing, vision and motor limitations can affect administration. “Now” and “worst in the past week” are different outcomes.
+
+
+## OHIP-14 measures oral health-related impact
+
+The Oral Health Impact Profile short form has 14 items spanning seven conceptual domains of oral health-related quality of life. Conventional additive scoring uses 0–4 per item, total 0–56; higher scores indicate more frequent negative impacts.
+
+This is not a count of decayed teeth. Clinical disease and perceived impact can differ. The original validation involved older Australian adults; validity is not automatically transferable.
+
+Preserve validated language, items, anchors, recall period and missing-item rules. An informal translation is not a validated Bulgarian OHIP-14.
+
+
+## DAS and MDAS have different ranges
+
+| Instrument | Scoring | Meaning |
+| --- | --- | --- |
+| Corah DAS | 4 items × 1–5; total 4–20 | Earlier dental anxiety instrument |
+| MDAS | 5 items × 1–5; total 5–25 | Includes injection anxiety |
+| MDAS ≥ 19 | Common high-anxiety flag | Not a diagnosis of phobia |
+
+The same number has different meaning on different scales. A total does not prove a single latent dimension. Examine evidence for the population, purpose and language.
+
+
+## Do not invent missing item responses
+
+MDAS: 3, 4, 4, 3, 5 → 19/25, a common high-anxiety flag. Separate OHIP-14 vector: 0, 1, 2, 0, 1, 0, 2, 1, 0, 1, 0, 0, 1, 1 → 10/56.
+
+A skipped MDAS response is not “not anxious”; an omitted OHIP response is not “never”. Prespecify the selected version’s missing-data procedure and report how many totals were scorable.
+
+
+## Cognitive testing and a field pilot answer different questions
+
+| Stage | What it tests |
+| --- | --- |
+| Language adaptation | Conceptual equivalence; expert and patient review |
+| Cognitive interview | Comprehension, recall and choice of answer |
+| Field pilot | Recruitment, burden, routing and missingness |
+| Version freeze | Document revisions before the main study |
+
+A pilot tests feasibility. A small convenient pilot alone does not validate a scale. Recheck after changing wording or administration.
+
+
+## The frame determines who can be reached
+
+| Decision | Access-survey example |
+| --- | --- |
+| Target population | Adult residents, including non-attenders |
+| Frame | Appropriate address/person list with lawful access |
+| Probability sample | Known non-zero selection probabilities; strata/clusters possible |
+| Convenience sample | Clinic volunteers or open social-media link |
+
+A clinic sample describes participating users. It excludes non-attenders by construction and cannot alone estimate district-wide unmet need. Sample size does not remove selection bias.
+
+
+## State the response-rate denominator
+
+All 200 selected people are confirmed eligible; 120 complete, with no partial interviews or unknown eligibility. Complete response rate = 120/200 = 60%. Of respondents, 36 report delay: 30% of respondents.
+
+Report completed, partial, refusal, non-contact, ineligible and unknown eligibility. Formal AAPOR rates differ in their treatment of these categories. Link clicks are not an eligible-person denominator.
+
+Response rate alone does not measure nonresponse bias. Compare available characteristics and reasons for nonparticipation.
+
+
+## Reliability and validity answer different questions
+
+| Property | Evidence |
+| --- | --- |
+| Content validity | Does content cover the intended construct for these patients? |
+| Construct validity | Do structure and relationships support the interpretation? |
+| Criterion validity | Agreement with a suitable reference, where one exists |
+| Reliability | Consistency across items, occasions or raters |
+
+People may answer “affordable care” consistently but interpret it as insurance cover, travel cost or income. Reliability alone does not establish the intended meaning.
+
+
+## Cronbach’s α describes internal consistency
+
+α = k/(k − 1) × (1 − Σ item variances / variance of the summed score). Use item data from a sample; α cannot be calculated from one person’s answers.
+
+Four items: sum of item variances 4, variance of total 10. α = (4/3) × (1 − 4/10) = 0.80.
+
+Alpha depends on covariance, item count and sample. It does not prove validity or unidimensionality. Redundancy can inflate it; there is no universal pass threshold for every use.
+
+
+## Reduce error at each stage
+
+| Error | Response |
+| --- | --- |
+| Coverage and selection | Appropriate frame; document omissions |
+| Nonresponse | Accessible modes, reminders, disposition analysis |
+| Recall and desirability | Specific periods; private neutral administration |
+| Processing | Codebook, range/skip checks, versioned corrections |
+
+Weighting addresses measured differences under assumptions. It cannot recreate unmeasured experience or automatically repair a poor question.
+
+
+## Interview structure and depth are separate choices
+
+| Approach | Procedure | Purpose |
+| --- | --- | --- |
+| Structured | Same wording, order and response rules | Comparable survey answers |
+| Semi-structured | Topic guide with flexible probes | Barriers and unexpected explanations |
+| In-depth | Detailed exploration of experience | Meaning and personal trajectories |
+
+In-depth interviews may be semi-structured. Purposive variation explores contrasting experience; it does not estimate population percentages. Explain recruitment, information adequacy and the researcher’s position.
+
+
+## Probe without supplying the answer
+
+“Tell me about the last time you considered visiting a dentist.” → “What happened next?” → “What made it easier or harder?” → “Could you give an example?” → “Have we missed anything important?”
+
+“Was it because treatment was too expensive?” supplies an explanation. Tone, professional status and approval can alter answers. Use neutral probes, training and reflexive records of the research process.
+
+
+## A focus group uses interaction as data
+
+A moderator explores how participants agree, challenge and develop ideas. A small purposively composed group might discuss prevention messages. Record interaction and dissent, not only final statements.
+
+Dominant voices and a treating dentist can silence criticism. Separate groups where power matters. Ask participants to respect privacy, but explain that confidentiality outside the group cannot be guaranteed.
+
+Frequency of a view in a focus group is not population prevalence.
+
+
+## Participation consent and GDPR basis are distinct
+
+Explain purpose, burden, recording, quotations, discomfort and withdrawal. Refusal must not affect care or grades. Obtain appropriate ethics and institutional review before recruitment. Use fictional cases in this practical.
+
+Establish an Article 6 lawful basis; health data also require an Article 9 condition. Research is not a blanket exemption. Article 89 safeguards include minimisation and, where suitable, pseudonymisation.
+
+Explicit consent may be a suitable basis in context. Participation consent alone does not settle every data-protection requirement.
+
+
+## A code does not make someone anonymous
+
+| State | Implication |
+| --- | --- |
+| Anonymous | No reasonably likely means of identification, including indirect clues |
+| Pseudonymous | A key or other means can re-identify; still personal data |
+| Audio/quotations | Voice, rare events and places may identify without names |
+
+Collect only necessary data; separate contacts and keys; restrict access, encrypt and set retention/deletion rules. Explain withdrawal limits after genuine anonymisation; do not promise individual removal from unidentifiable data.
+
+## Sources
+
+- [Slade GD (1997). OHIP-14 development and validation. DOI: 10.1111/j.1600-0528.1997.tb00941.x.](https://doi.org/10.1111/j.1600-0528.1997.tb00941.x)
+- [Corah NL (1969). Development of a dental anxiety scale. DOI: 10.1177/00220345690480041801.](https://doi.org/10.1177/00220345690480041801)
+- [Humphris GM et al. (2009). MDAS UK norms and psychometrics. DOI: 10.1186/1472-6831-9-20.](https://doi.org/10.1186/1472-6831-9-20)
+- [Cronbach LJ (1951). Coefficient alpha. DOI: 10.1007/BF02310555.](https://doi.org/10.1007/BF02310555)
+- [Tavakol M, Dennick R (2011). Making sense of alpha. DOI: 10.5116/ijme.4dfb.8dfd.](https://doi.org/10.5116/ijme.4dfb.8dfd)
+- [Hawker GA et al. (2011). Measures of adult pain. DOI: 10.1002/acr.20543.](https://doi.org/10.1002/acr.20543)
+- [Britten N (1995). Qualitative interviews. DOI: 10.1136/bmj.311.6999.251.](https://doi.org/10.1136/bmj.311.6999.251)
+- [Kitzinger J (1995). Focus groups. DOI: 10.1136/bmj.311.7000.299.](https://doi.org/10.1136/bmj.311.7000.299)
+- [AAPOR. Best Practices for Survey Research (official guidance; no DOI).](https://aapor.org/standards-and-ethics/best-practices/)
+- [AAPOR. Standard Definitions (dispositions and outcome rates; no DOI).](https://aapor.org/standards-and-ethics/standard-definitions/)
+- [University of St Andrews. MDAS scoring and interpretation (official guidance; no DOI).](https://dentalanxiety.wp.st-andrews.ac.uk/frequently-asked-questions/)
+- [Regulation (EU) 2016/679 (GDPR), Arts 5, 6, 9, 13–14, 32, 89; no DOI.](https://eur-lex.europa.eu/eli/reg/2016/679/oj)

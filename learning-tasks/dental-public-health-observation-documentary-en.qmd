@@ -1,0 +1,75 @@
+---
+title: "14. Observation and documentary methods — Group tasks"
+author: "Kostadin Kostadinov"
+date: 2026-11-28
+lang: en
+description: "Observation and documentary methods"
+categories: [English, Dental Public Health, "Dental Medicine", "2026/2027", Sociological methods]
+---
+
+[PDF](../2026-2027-classes/dental-14-en.pdf) · [BG / EN](dental-public-health-observation-documentary-bg.qmd) · [Reading](../15-minute-learning/dental-public-health-observation-documentary-en.qmd)
+
+Work in groups of three or four. These five tasks form a 20-minute workshop within the practical, followed by 5 minutes of shared feedback. Compare reasoning before opening each answer. All cases, quotations and numbers are hypothetical.
+
+## Task 1. Design an observation protocol
+
+Plan overt non-participant observation of checks of understanding. Define unit, eligibility, event rule, four codes, sampling and a measure to examine reactivity.
+
+::: {.callout-note collapse="true" title="Model answer"}
+
+Use one whole eligible consultation. Count an explicit request to explain the agreed home-care plan in the patient’s own words once per encounter. Codes: yes; no after full observation; not observable; not applicable. Sample varied sessions/providers, record refusals, repeat after familiarisation and examine time patterns without claiming reactivity is eliminated. Obtain appropriate consent and permission.
+
+:::
+
+## Task 2. Check observer agreement
+
+In 20 encounters: both observers yes 6, both no 10, disagreement 4 (2 each way). Calculate observed and expected agreement and kappa. Does agreement prove validity?
+
+::: {.callout-note collapse="true" title="Model answer"}
+
+Observed agreement 16/20 = 0.80. Both margins are yes 8/20, no 12/20. Expected agreement = 0.4² + 0.6² = 0.52. Kappa = 0.28/0.48 = 0.5833 ≈ 0.58. Shared misinterpretation creates agreement without validity. Inspect rules and disagreements; category prevalence affects kappa.
+
+:::
+
+## Task 3. Audit records and activity
+
+100 records: advice documented 70, explicitly absent 10, silent 20. Report documentation. Separately A and B have 1,200/10,000 and 900/5,000 procedures/residents. Compare activity. Why is neither a disease prevalence estimate?
+
+::: {.callout-note collapse="true" title="Model answer"}
+
+Documentation 70%; 87.5% of 80 explicit records state advice, a restricted denominator. Silence does not prove no advice; entries may also be wrong. Activity 120 versus 180 procedures per 1,000 residents; B/A = 1.5. Procedures are not unique people or new cases. Coverage, residence, age and financing can differ. Neither source is a population disease examination.
+
+:::
+
+## Task 4. Code a document corpus
+
+20 leaflets: fees 8, fear 5, both 3. Define codes; calculate proportions and either category. How would you code “I feared the injection and could not pay”? What is the inference unit?
+
+::: {.callout-note collapse="true" title="Model answer"}
+
+Define explicit cost and fear content, allow multiple codes, report per leaflet. Fees 40%; fear 25%; both 15%; either 50%. The invented quotation receives both codes if it meets definitions; preserve context. These are leaflet proportions, not patient barriers. Track versions, duplicates, disagreements and codebook revisions.
+
+:::
+
+## Task 5. Integrate rather than average
+
+Records often document advice, patients report rushed communication, and observation seldom shows checks of understanding. Build a joint display, two explanations and a next step. Identify conditions before record linkage.
+
+::: {.callout-note collapse="true" title="Model answer"}
+
+Display source, unit/time, finding, explanation and next check. Giving instructions and checking understanding differ; documentation and recall may also differ. Align encounters and definitions, investigate contradictory cases and interview contrasting experiences. Do not average percentages and themes. Before linkage obtain institutional/ethics permissions, Article 6 basis and applicable Article 9 condition, minimal fields, protected key and retention rules.
+
+:::
+
+## Sources
+
+- [Mays N, Pope C (1995). Observational methods in health care settings. DOI: 10.1136/bmj.311.6998.182.](https://doi.org/10.1136/bmj.311.6998.182)
+- [McCambridge J et al. (2014). Hawthorne effect review. DOI: 10.1016/j.jclinepi.2013.08.015.](https://doi.org/10.1016/j.jclinepi.2013.08.015)
+- [Bowen GA (2009). Document analysis. DOI: 10.3316/QRJ0902027.](https://doi.org/10.3316/QRJ0902027)
+- [Hsieh HF, Shannon SE (2005). Content analysis. DOI: 10.1177/1049732305276687.](https://doi.org/10.1177/1049732305276687)
+- [Fetters MD et al. (2013). Mixed-methods integration. DOI: 10.1111/1475-6773.12117.](https://doi.org/10.1111/1475-6773.12117)
+- [National Health Insurance Fund (НЗОК). Annual reports; no DOI.](https://www.nhif.bg/bg/nzok/anual_report)
+- [NSI (НСИ). Healthcare institutional statistics and metadata; no DOI.](https://www.nsi.bg/index.php/statistical-data/241)
+- [NCPHA (НЦОЗА). Healthcare reference book and reporting sources; no DOI.](https://ncpha.government.bg/index/124-spravochnik-zdraveopazvane.html?lang=bg)
+- [National Health Information System (НЗИС). Dental care 2025; no DOI.](https://his.bg/bg/statistical-reports/dental/2025)
+- [Regulation (EU) 2016/679 (GDPR), Arts 5, 6, 9, 13–14, 32, 89; no DOI.](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
