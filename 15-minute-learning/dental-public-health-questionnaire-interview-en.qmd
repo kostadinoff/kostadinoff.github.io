@@ -3,255 +3,83 @@ title: "13. Questionnaire and interview — 15-minute reading"
 author: "Kostadin Kostadinov"
 date: 2026-11-28
 lang: en
-description: "Questionnaire and interview"
+description: "Stages of an empirical sociological study, sampling, classification of questions, constructing a questionnaire, interview"
 categories: [English, Dental Public Health, "Dental Medicine", "2026/2027", Sociological methods]
 ---
 
 [PDF](../2026-2027-classes/dental-13-en.pdf) · [BG / EN](dental-public-health-questionnaire-interview-bg.qmd) · [Tasks](../learning-tasks/dental-public-health-questionnaire-interview-en.qmd)
 
-Read before class, following the distinctions and worked examples. All numerical datasets and exercise quotations are hypothetical. This text prepares a 90-minute practical.
+This text summarises the lecture. Terminology follows the department textbook (topics 32–33). The running example is a study of access to dental care among people aged 65 and over in Plovdiv; all numbers are for teaching.
 
-## Study social experience alongside clinical disease
+## 1. The sociological approach and sources of information
 
-Turn an access problem into measurable questions; construct and pilot a questionnaire; distinguish dental instruments and sampling errors; plan interviews; justify consent and data protection.
+The use of sociological methods in social medicine to collect primary information is called an **empirical sociological study (ESS)**. Information comes from three sources: the person and his or her entourage (questioning — in writing through a questionnaire survey, or orally through an interview), the person's behaviour (observation), and documents by and about the person (documentary method). By aim, an ESS may be descriptive, explanatory, prognostic or prescriptive.
 
-90-minute practical: research logic, questionnaire design, measurement quality, interviews, ethical fieldwork and five group tasks.
+## 2. Stages of an ESS
 
+The department textbook and Salchev distinguish three stages: **preparation**, **conduct** (fieldwork) and **processing and analysis**, which includes interpretation and publication. Saykova and Chakalov (1977) add a fourth stage — summarising the results and main conclusions.
 
-## Clinical findings do not explain the whole experience
+Preparation is the largest. It includes:
 
-Examination identifies untreated caries. A questionnaire asks about costs, perceived need and dental anxiety. An interview explores how a previous encounter shaped avoidance.
+- **the problem** — what is not known and why it matters; checking available information;
+- **topic, object, subject** — the object is the set of homogeneous cases (people aged 65+ in the city), the subject the aspects of the object to be studied (use, unmet need, barriers);
+- **aim and tasks** — the aim is the desired result; tasks break it down into verifiable steps;
+- **hypotheses** — descriptive ("at least one third delayed treatment"), explanatory ("delay is more frequent with low income") and about trends;
+- **population, unit of observation, respondent**;
+- **operationalisation** — the concept is broken into dimensions, each dimension shows itself through observable indicators, and indicators have categories. In the questionnaire an indicator becomes a question, and its categories the answer options;
+- **the study programme** and its dossier: rationale, programme, questionnaires, method of registration, data-processing plan, sampling method, organisational plan, fieldwork instructions;
+- **the organisational plan** — who, when, where and with what; budget; selection and training of interviewers;
+- **the pilot (trial) study** — a "micro-study" on a minimal sample or an ordinary variant with 50–100 persons; it tests the questionnaire, skips, timing and comprehension.
 
-Social roles, resources, norms, trust and organisation affect behaviour and use of services. Reported experience is an outcome in its own right. It does not replace a clinical diagnosis.
+In **processing**, forms are checked logically, coded with a codebook and entered. A contradiction between two facts (age 25 and year of birth 1897) is not corrected arbitrarily: it is better to treat the answer as "not shown". A contradiction between opinions is not corrected but analysed.
 
+## 3. Sampling
 
-## Collection method and study design are different
+A sample is representative only under three conditions (Haralampiev): **a precisely defined population** with an exhaustive list, **random selection**, and **no substitution** of persons who cannot be found. Size does not determine representativeness but precision. For a proportion with unknown p = 0.5, a ±5-point error and 95% confidence, 385 persons are needed; for a population of 2,000 (without replacement), 323; with 70% expected response, 462 are invited.
 
-| Level | Example |
+Probability models are simple random, systematic, stratified and cluster sampling; in practice they are combined. Quota and typological samples, self-selected respondents (e.g. questionnaires in a waiting room) and snowball samples are non-representative. Postal and online surveys are modes of administration; with low response they carry a risk of bias. Low response may also distort results: if 120 of 200 selected persons respond and 36 of them delayed treatment, the proportion among respondents is 30%, but among all 200 it may lie between 18% and 58%.
+
+## 4. Classification of questions
+
+| Criterion | Types |
 | --- | --- |
-| Question | Who postponed needed dental care because of cost? |
-| Design | A cross-sectional population survey |
-| Method | Self-completed questionnaire or interview |
-| Instrument | Items, response options, recall and scoring rules |
+| By content | facts, behaviour, knowledge, opinions and assessments, attitudes, motives, intentions |
+| By form of answer | open, closed, semi-closed |
+| By answer scale | dichotomous, single answer, more than one answer, ranking, Likert, VAS, semantic differential, table (matrix) |
+| By place and function | introductory (contact), filter, main, control, identification (background) |
+| By wording | ordinary direct and indirect, illustrated, case, dialogue, associative |
 
-A cohort or a case–control study can also use interviews. A survey can collect both numbers and free text.
+Closed questions are easy to process but hard to construct. Open questions give in-depth answers and are used for new phenomena; after the pilot they may be "closed". A semi-closed question makes sense only if "other" answers are processed. A Likert scale has 5 or 7 points with a midpoint or 4 points forced; separately, the textbook lists a 2-point alternative (yes/no) scale. A visual analogue scale is a 100 mm line; choosing a number 0–10 is a numerical rating scale. Table questions save space but lead to mechanical answering.
 
+**Control questions** check reliability and are placed several questions away from the one they control. A "trap question" asks about a non-existent object and is used sparingly.
 
-## Define the construct before writing items
+## 5. Wording the questions
 
-Target: adult residents of a defined district. Construct: unmet perceived need due to cost in the past 12 months. Ask whether care was needed; whether it was delayed or forgone; then ask the reasons.
+An answer is formed in three steps — decoding the words, interpreting the meaning and encoding into the chosen option; errors can occur at each step. Typical errors are double-barrelled questions, leading wording, presumption, negation and double negation, jargon, memory burden, vague periods, overlapping or non-exhaustive categories and socially desirable answers. Chengelova summarises the "golden rules": short, clear, in the respondent's language, no suggestion, one question at a time, exhaustively closed, always tested before fieldwork.
 
-Non-attendance is not necessarily unmet need. Difficulty paying is not income. Fear is not pain. Define person, household or visit as the unit before choosing a denominator.
+## 6. Constructing the questionnaire
 
+The structure is: title part (institution, type and topic, number, date), address to the respondent (aim, how the person was chosen, how information will be used, anonymity, thanks), instructions, introductory part, main part in thematic blocks, background section and closing thanks. Questions run from easy to difficult on the funnel principle; personal questions come at the end. Guides for length are 30–40 minutes for self-completion and up to 1 hour for an interview; Saykova and Chakalov recommend no more than 30–35 questions. Names and addresses are not written on the form.
 
-## Choose a mode that reaches the population
+The **codebook** is prepared before fieldwork: variable name, exact wording, codes, codes for "not applicable" and "no answer". Reliability (test–retest, internal consistency, inter-rater agreement) and validity (content, criterion, construct) are assessed separately. Established instruments such as OHIP-14 and MDAS are used in an approved version; a free translation is not a validated instrument. Participation is voluntary and really anonymous; health data are a special category under GDPR, and pseudonymisation is not anonymisation.
 
-| Mode | Strength | Risk |
-| --- | --- | --- |
-| Self-completed paper/web | Privacy; consistent presentation | Literacy and digital exclusion |
-| Interviewer-administered | Accessible delivery and clarification | Interviewer influence; less privacy |
-| Mixed mode | May improve coverage | Mode effects require assessment |
+## 7. Types of survey and the interview
 
-The questionnaire method commonly emphasises self-completion; a structured interview may administer the same instrument. Record mode and language. A web link alone does not define probability sampling.
+A survey may be direct group, direct individual, postal or online, or indirect (the interviewer completes the form from various sources). An interview is oral questioning in direct verbal communication. By degree of standardisation it is structured, semi-structured or unstructured (in-depth); by number of persons individual or group (focus group); by mode face to face, by telephone or online.
 
-
-## Match question type to purpose
-
-| Type | Example | Analysis |
-| --- | --- | --- |
-| Closed, one answer | Time since last dental visit | Non-overlapping categories |
-| Multiple answers | Reasons: cost, time, fear, other | Totals may exceed 100% |
-| Open | Describe the main obstacle | Systematic coding of meaning |
-| Filter | Was care needed? If no, skip delay items | Not applicable differs from missing |
-
-Factual items, attitudes and reported experiences measure different things.
-
-
-## Remove wording errors before fieldwork
-
-| Problem | Repair |
-| --- | --- |
-| “Do you brush and floss regularly?” | Separate actions; specify frequency |
-| “Why do you neglect your teeth?” | Ask neutrally about barriers and behaviour |
-| “Is our excellent clinic affordable?” | Remove praise; ask about costs directly |
-| “How often have you ever had pain?” | Use a bounded, meaningful recall period |
-
-Avoid overlapping age bands, assumed visits and double negatives. Include “do not know” or “prefer not to answer” where justified, separately from “no”.
-
-
-## Build a route and a codebook
-
-Information and voluntary agreement → eligibility → simple experience questions → topic blocks → sensitive background → thanks and contact. Use explicit skip instructions and consistent recall within each block.
-
-Define each variable, wording, codes and denominator. Distinguish selected, not selected, not asked and no answer. Test routing and preserve the version and history of changes.
-
-
-## A Likert item is ordinal; a scale needs evidence
-
-“I can arrange a dental appointment when I need one.” Strongly disagree; disagree; neither; agree; strongly agree. This is a Likert-type item, not a validated access scale.
-
-Ordered categories do not guarantee equal distances. Report single-item category distributions. Summing related items needs evidence for the intended construct, item direction and a scoring protocol. Do not sum unrelated questions.
-
-Reverse scoring follows the instrument. “Not applicable” is not a neutral midpoint.
-
-
-## Define the anchors and period of a VAS
-
-A 100 mm line runs from “no pain” to “worst imaginable pain”. Mark pain now and measure the distance from the no-pain end. A mark at 37 mm gives a score of 37 mm on the 100 mm scale.
-
-A choice among integers 0–10 is a numerical rating scale, not a continuous-line visual analogue scale. Digital resizing, vision and motor limitations can affect administration. “Now” and “worst in the past week” are different outcomes.
-
-
-## OHIP-14 measures oral health-related impact
-
-The Oral Health Impact Profile short form has 14 items spanning seven conceptual domains of oral health-related quality of life. Conventional additive scoring uses 0–4 per item, total 0–56; higher scores indicate more frequent negative impacts.
-
-This is not a count of decayed teeth. Clinical disease and perceived impact can differ. The original validation involved older Australian adults; validity is not automatically transferable.
-
-Preserve validated language, items, anchors, recall period and missing-item rules. An informal translation is not a validated Bulgarian OHIP-14.
-
-
-## DAS and MDAS have different ranges
-
-| Instrument | Scoring | Meaning |
-| --- | --- | --- |
-| Corah DAS | 4 items × 1–5; total 4–20 | Earlier dental anxiety instrument |
-| MDAS | 5 items × 1–5; total 5–25 | Includes injection anxiety |
-| MDAS ≥ 19 | Common high-anxiety flag | Not a diagnosis of phobia |
-
-The same number has different meaning on different scales. A total does not prove a single latent dimension. Examine evidence for the population, purpose and language.
-
-
-## Do not invent missing item responses
-
-MDAS: 3, 4, 4, 3, 5 → 19/25, a common high-anxiety flag. Separate OHIP-14 vector: 0, 1, 2, 0, 1, 0, 2, 1, 0, 1, 0, 0, 1, 1 → 10/56.
-
-A skipped MDAS response is not “not anxious”; an omitted OHIP response is not “never”. Prespecify the selected version’s missing-data procedure and report how many totals were scorable.
-
-
-## Cognitive testing and a field pilot answer different questions
-
-| Stage | What it tests |
-| --- | --- |
-| Language adaptation | Conceptual equivalence; expert and patient review |
-| Cognitive interview | Comprehension, recall and choice of answer |
-| Field pilot | Recruitment, burden, routing and missingness |
-| Version freeze | Document revisions before the main study |
-
-A pilot tests feasibility. A small convenient pilot alone does not validate a scale. Recheck after changing wording or administration.
-
-
-## The frame determines who can be reached
-
-| Decision | Access-survey example |
-| --- | --- |
-| Target population | Adult residents, including non-attenders |
-| Frame | Appropriate address/person list with lawful access |
-| Probability sample | Known non-zero selection probabilities; strata/clusters possible |
-| Convenience sample | Clinic volunteers or open social-media link |
-
-A clinic sample describes participating users. It excludes non-attenders by construction and cannot alone estimate district-wide unmet need. Sample size does not remove selection bias.
-
-
-## State the response-rate denominator
-
-All 200 selected people are confirmed eligible; 120 complete, with no partial interviews or unknown eligibility. Complete response rate = 120/200 = 60%. Of respondents, 36 report delay: 30% of respondents.
-
-Report completed, partial, refusal, non-contact, ineligible and unknown eligibility. Formal AAPOR rates differ in their treatment of these categories. Link clicks are not an eligible-person denominator.
-
-Response rate alone does not measure nonresponse bias. Compare available characteristics and reasons for nonparticipation.
-
-
-## Reliability and validity answer different questions
-
-| Property | Evidence |
-| --- | --- |
-| Content validity | Does content cover the intended construct for these patients? |
-| Construct validity | Do structure and relationships support the interpretation? |
-| Criterion validity | Agreement with a suitable reference, where one exists |
-| Reliability | Consistency across items, occasions or raters |
-
-People may answer “affordable care” consistently but interpret it as insurance cover, travel cost or income. Reliability alone does not establish the intended meaning.
-
-
-## Cronbach’s α describes internal consistency
-
-α = k/(k − 1) × (1 − Σ item variances / variance of the summed score). Use item data from a sample; α cannot be calculated from one person’s answers.
-
-Four items: sum of item variances 4, variance of total 10. α = (4/3) × (1 − 4/10) = 0.80.
-
-Alpha depends on covariance, item count and sample. It does not prove validity or unidimensionality. Redundancy can inflate it; there is no universal pass threshold for every use.
-
-
-## Reduce error at each stage
-
-| Error | Response |
-| --- | --- |
-| Coverage and selection | Appropriate frame; document omissions |
-| Nonresponse | Accessible modes, reminders, disposition analysis |
-| Recall and desirability | Specific periods; private neutral administration |
-| Processing | Codebook, range/skip checks, versioned corrections |
-
-Weighting addresses measured differences under assumptions. It cannot recreate unmeasured experience or automatically repair a poor question.
-
-
-## Interview structure and depth are separate choices
-
-| Approach | Procedure | Purpose |
-| --- | --- | --- |
-| Structured | Same wording, order and response rules | Comparable survey answers |
-| Semi-structured | Topic guide with flexible probes | Barriers and unexpected explanations |
-| In-depth | Detailed exploration of experience | Meaning and personal trajectories |
-
-In-depth interviews may be semi-structured. Purposive variation explores contrasting experience; it does not estimate population percentages. Explain recruitment, information adequacy and the researcher’s position.
-
-
-## Probe without supplying the answer
-
-“Tell me about the last time you considered visiting a dentist.” → “What happened next?” → “What made it easier or harder?” → “Could you give an example?” → “Have we missed anything important?”
-
-“Was it because treatment was too expensive?” supplies an explanation. Tone, professional status and approval can alter answers. Use neutral probes, training and reflexive records of the research process.
-
-
-## A focus group uses interaction as data
-
-A moderator explores how participants agree, challenge and develop ideas. A small purposively composed group might discuss prevention messages. Record interaction and dissent, not only final statements.
-
-Dominant voices and a treating dentist can silence criticism. Separate groups where power matters. Ask participants to respect privacy, but explain that confidentiality outside the group cannot be guaranteed.
-
-Frequency of a view in a focus group is not population prevalence.
-
-
-## Participation consent and GDPR basis are distinct
-
-Explain purpose, burden, recording, quotations, discomfort and withdrawal. Refusal must not affect care or grades. Obtain appropriate ethics and institutional review before recruitment. Use fictional cases in this practical.
-
-Establish an Article 6 lawful basis; health data also require an Article 9 condition. Research is not a blanket exemption. Article 89 safeguards include minimisation and, where suitable, pseudonymisation.
-
-Explicit consent may be a suitable basis in context. Participation consent alone does not settle every data-protection requirement.
-
-
-## A code does not make someone anonymous
-
-| State | Implication |
-| --- | --- |
-| Anonymous | No reasonably likely means of identification, including indirect clues |
-| Pseudonymous | A key or other means can re-identify; still personal data |
-| Audio/quotations | Voice, rare events and places may identify without names |
-
-Collect only necessary data; separate contacts and keys; restrict access, encrypt and set retention/deletion rules. Explain withdrawal limits after genuine anonymisation; do not promise individual removal from unidentifiable data.
+The **in-depth interview** (Chengelova) is minimally structured; its technology has eight stages, and the number of interviews is set by the saturation point. The conversation is recorded with permission and transcribed. A **focus group** brings together 8–12 participants for 1.5–2 hours with a moderator who does not judge opinions. Qualitative methods give themes and explanations, not population proportions.
 
 ## Sources
 
-- [Slade GD (1997). OHIP-14 development and validation. DOI: 10.1111/j.1600-0528.1997.tb00941.x.](https://doi.org/10.1111/j.1600-0528.1997.tb00941.x)
-- [Corah NL (1969). Development of a dental anxiety scale. DOI: 10.1177/00220345690480041801.](https://doi.org/10.1177/00220345690480041801)
-- [Humphris GM et al. (2009). MDAS UK norms and psychometrics. DOI: 10.1186/1472-6831-9-20.](https://doi.org/10.1186/1472-6831-9-20)
-- [Cronbach LJ (1951). Coefficient alpha. DOI: 10.1007/BF02310555.](https://doi.org/10.1007/BF02310555)
-- [Tavakol M, Dennick R (2011). Making sense of alpha. DOI: 10.5116/ijme.4dfb.8dfd.](https://doi.org/10.5116/ijme.4dfb.8dfd)
-- [Hawker GA et al. (2011). Measures of adult pain. DOI: 10.1002/acr.20543.](https://doi.org/10.1002/acr.20543)
+- Department of Social Medicine and Public Health, Medical University of Plovdiv. Social Medicine, topics 32–33.
+- Salchev P. Sociological method; Sociology and medicine (lecture slides). In Bulgarian.
+- Saykova I., Chakalov B. Methodology and methods of sociological research. Sofia: Nauka i izkustvo; 1977. In Bulgarian.
+- Chengelova E. The interview in the social sciences. Sofia; 2016. In Bulgarian.
+- Atanasov A. et al. The empirical sociological study of social reality. Sofia: Prof. M. Drinov Academic Publishing; 2004. In Bulgarian.
+- Haralampiev K. Models of representative and non-representative samples (teaching material). In Bulgarian.
+- Angelova P., Slaveva K. Statistical methods in empirical sociological research. Svishtov; 2017. In Bulgarian.
+- Abramson JH, Abramson ZH. Research Methods in Community Medicine. 6th ed. Wiley; 2008.
+- [Slade GD (1997). OHIP-14. DOI: 10.1111/j.1600-0528.1997.tb00941.x.](https://doi.org/10.1111/j.1600-0528.1997.tb00941.x)
+- [Humphris GM et al. (2009). MDAS. DOI: 10.1186/1472-6831-9-20.](https://doi.org/10.1186/1472-6831-9-20)
 - [Britten N (1995). Qualitative interviews. DOI: 10.1136/bmj.311.6999.251.](https://doi.org/10.1136/bmj.311.6999.251)
 - [Kitzinger J (1995). Focus groups. DOI: 10.1136/bmj.311.7000.299.](https://doi.org/10.1136/bmj.311.7000.299)
-- [AAPOR. Best Practices for Survey Research (official guidance; no DOI).](https://aapor.org/standards-and-ethics/best-practices/)
-- [AAPOR. Standard Definitions (dispositions and outcome rates; no DOI).](https://aapor.org/standards-and-ethics/standard-definitions/)
-- [University of St Andrews. MDAS scoring and interpretation (official guidance; no DOI).](https://dentalanxiety.wp.st-andrews.ac.uk/frequently-asked-questions/)
-- [Regulation (EU) 2016/679 (GDPR), Arts 5, 6, 9, 13–14, 32, 89; no DOI.](https://eur-lex.europa.eu/eli/reg/2016/679/oj)

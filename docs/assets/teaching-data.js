@@ -59,7 +59,7 @@
    ========================================================================== */
 
 window.TEACHING_DATA = {
-  updated: "2026-11-28",
+  updated: "2026-11-29",
 
   /* The year currently being taught. Used only for labelling — the filter
      itself opens on the newest academic year that has materials. */
@@ -1348,14 +1348,14 @@ window.TEACHING_DATA = {
                 },
                 {
                   "title": "Class 13 · Questionnaire and interview",
-                  "description": "A 90-minute practical on sociological research in dentistry: questionnaire construction, wording, Likert and VAS, OHIP-14, DAS/MDAS, sampling and response, piloting, validity and Cronbach alpha, interview types and focus groups, consent and GDPR. Dental examples and five tasks with model answers.",
+                  "description": "Lecture: empirical sociological research in dentistry — stages and study programme, operationalisation, sampling and representativeness, full classification of questions, wording errors, constructing a questionnaire and codebook (annotated dental example), reliability and validity, types of survey, standardised and in-depth interview, focus groups.",
                   "tags": [
                     "sociological methods",
                     "questionnaire",
                     "interview"
                   ],
-                  "date": "2026-11-28",
-                  "version": "1.0",
+                  "date": "2026-11-29",
+                  "version": "2.0",
                   "files": [
                     {
                       "label": "Slides (PDF)",
@@ -1376,14 +1376,14 @@ window.TEACHING_DATA = {
                 },
                 {
                   "title": "Class 14 · Observation and documentary methods",
-                  "description": "A 90-minute practical on observation roles, checklists, agreement and reactivity; clinical records, registers, NHIF and official NSI/NCPHA statistics; data extraction, content analysis, triangulation and mixed-methods integration. Dental examples and five tasks with model answers.",
+                  "description": "Lecture: types and procedure of observation, observer roles, observation chart with dental examples, observer errors, reactivity and kappa; documentary method — types of documents, NSI/NCPHA/NHIF/NHIS sources, document assessment, content analysis with units, categories and coding sheet; triangulation, mixed methods and comparison of the four methods.",
                   "tags": [
                     "sociological methods",
                     "observation",
                     "documentary method"
                   ],
-                  "date": "2026-11-28",
-                  "version": "1.0",
+                  "date": "2026-11-29",
+                  "version": "2.0",
                   "files": [
                     {
                       "label": "Slides (PDF)",
@@ -1596,14 +1596,14 @@ window.TEACHING_DATA = {
                 },
                 {
                   "title": "Упражнение 13 · Анкетен метод и интервю",
-                  "description": "90-минутно упражнение: социологическо проучване в денталната медицина, въпросник и формулировки, Ликерт и ВАС, OHIP-14 и DAS/MDAS, извадка и отговори, пилот, валидност и алфа на Кронбах, интервю и фокус група, съгласие и GDPR. Дентални примери и пет задачи с отговори.",
+                  "description": "Лекция: емпирично социологическо изследване в денталната медицина — етапи и програма, операционализация, извадка и представителност, пълна класификация на въпросите, грешки във формулировката, съставяне на анкетна карта и кодировъчна книга (анотиран дентален пример), надеждност и валидност, видове анкети, стандартизирано и дълбочинно интервю, фокус групи.",
                   "tags": [
                     "sociological methods",
                     "questionnaire",
                     "interview"
                   ],
-                  "date": "2026-11-28",
-                  "version": "1.0",
+                  "date": "2026-11-29",
+                  "version": "2.0",
                   "files": [
                     {
                       "label": "Слайдове (PDF)",
@@ -1624,14 +1624,14 @@ window.TEACHING_DATA = {
                 },
                 {
                   "title": "Упражнение 14 · Наблюдение и документален метод",
-                  "description": "90-минутно упражнение: видове наблюдение, карти, съгласие и реактивност; клинични документи, регистри, НЗОК и статистика на НСИ/НЦОЗА; извличане, контент-анализ, триангулация и смесени методи. Дентални примери и пет задачи с отговори.",
+                  "description": "Лекция: видове и процедура на наблюдението, роли на наблюдателя, карта за наблюдение с дентални примери, грешки на наблюдателя, реактивност и каппа; документален метод — видове документи, източници НСИ/НЦОЗА/НЗОК/НЗИС, оценка на документите, анализ на съдържанието с единици, категории и кодировъчна карта; триангулация, смесени методи и сравнение на четирите метода.",
                   "tags": [
                     "sociological methods",
                     "observation",
                     "documentary method"
                   ],
-                  "date": "2026-11-28",
-                  "version": "1.0",
+                  "date": "2026-11-29",
+                  "version": "2.0",
                   "files": [
                     {
                       "label": "Слайдове (PDF)",

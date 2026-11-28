@@ -23,471 +23,57 @@
 
 
 <p><a href="../2026-2027-classes/dental-14-bg.pdf">PDF</a> · <a href="../15-minute-learning/dental-public-health-observation-documentary-en.html">BG / EN</a> · <a href="../learning-tasks/dental-public-health-observation-documentary-bg.html">Задачи</a></p>
-<p>Прочетете преди занятието, като проследите разграниченията и примерите. Всички числови набори и цитати за задачите са условни. Текстът подготвя 90-минутно упражнение.</p>
-<section id="съпоставете-поведение-преживяване-и-документи" class="level2">
-<h2 class="anchored" data-anchor-id="съпоставете-поведение-преживяване-и-документи">Съпоставете поведение, преживяване и документи</h2>
-<p>Да определим единица и карта за наблюдение; да разграничим роли и реактивност; да извлечем и оценим документални данни; да кодираме съдържание; да свържем методи, без да смесваме дейност и заболяване.</p>
-<p>90-минутно упражнение: систематично наблюдение, дентални документи и официални данни, контент-анализ, триангулация и пет групови задачи.</p>
+<p>Текстът обобщава лекцията. Терминологията следва учебника на катедрата (теми 32–33). Всички числа в примерите са учебни.</p>
+<section id="наблюдение-определение-и-видове" class="level2">
+<h2 class="anchored" data-anchor-id="наблюдение-определение-и-видове">1. Наблюдение: определение и видове</h2>
+<p>Наблюдението е <strong>регистрация на първична информация чрез целенасочено възприятие</strong> на явления и процеси в реално време и пространство, в съответствие с програмата на изследването. Отговаря на въпросите кой, какво, как, къде, кога, защо и при какви условия. Наблюдателят фиксира фактите в момента на осъществяването им, а не по разказ на респондента.</p>
+<p>Ченгелова посочва три особености: непосредствена връзка на изследователя с обекта („очите виждат това, което искат да видят“), емоционалност на възприятието и трудна проверка на резултатите. Затова наблюдението изисква програма, предварително определени единици и категории, обучение и проверка на съгласието.</p>
+<p>Учебникът на катедрата класифицира наблюдението според извършителя (външно, самонаблюдение), условията (естествени, лабораторни), анонимността (явно, тайно), изучаваното явление (вербално, невербално, симулационно), кратността, техническите средства и степента на намеса. По степента на намеса ролите са <strong>пълен участник</strong> (вътрешно скрито), <strong>участник като наблюдател</strong> (вътрешно явно), <strong>наблюдател като участник</strong> (външно явно) и <strong>пълен наблюдател</strong> (външно скрито) — класификация на R. L. Gold (1958). Съйкова и Чакалов добавят обикновено, участващо, включено, експериментално, самонаблюдение и моментни наблюдения.</p>
+<p><strong>Включеното наблюдение</strong> според Ченгелова се ползва с най-голям авторитет: изследователят става част от групата и наблюдава спонтанното поведение. То генерира идеи, проверява индикатори и въпросници. Основният риск е изследователят да „напусне“ научната позиция и да се слее с групата. Българският пример на К. Манолов (1980) показва важността на предварителното споразумение, на бързия запис и на отказа изследователят да стане информатор на ръководството.</p>
 </section>
-<section id="изберете-данните-според-въпроса" class="level2">
-<h2 class="anchored" data-anchor-id="изберете-данните-според-въпроса">Изберете данните според въпроса</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Въпрос</th>
-<th>Източник</th>
-<th>Ограничение</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Обяснена ли е профилактиката?</td>
-<td>Пряко наблюдение</td>
-<td>Ненаблюдавани срещи; лично разбиране</td>
-</tr>
-<tr class="even">
-<td>Документирана ли е?</td>
-<td>Клиничен запис</td>
-<td>Незаписана комуникация</td>
-</tr>
-<tr class="odd">
-<td>Как е преживяна?</td>
-<td>Интервю с пациента</td>
-<td>Припомняне и споделяне</td>
-</tr>
-<tr class="even">
-<td>Какво е заплатено?</td>
-<td>Дейност на НЗОК</td>
-<td>Неотчетена/частна помощ</td>
-</tr>
-</tbody>
-</table>
-<p>Упражнение 13 разгледа съобщеното преживяване. Тук добавяме действия и следи, създадени за други цели.</p>
+<section id="процедура-и-карта-за-наблюдение" class="level2">
+<h2 class="anchored" data-anchor-id="процедура-и-карта-за-наблюдение">2. Процедура и карта за наблюдение</h2>
+<p>Етапите са: програма → обекти → <strong>единици на наблюдение</strong> (събития, действия, поведенчески модели) → <strong>категории с операционални определения</strong> → организация (кога, къде, колко наблюдатели) → инструмент (карта, дневник) → обучение и пилот → провеждане и запис → обработка и аналитичен доклад.</p>
+<p>Подборът може да е <strong>по време</strong> (моменти или интервали) или <strong>по събития</strong> (всяко настъпване на събитието). При моментните наблюдения делът на времето за дадена дейност е броят моменти с тази дейност, разделен на всички наблюдения: 46 от 200 случайни момента = 23%, т.е. около 110 минути от 8-часов работен ден.</p>
+<p><strong>Картата за наблюдение</strong> има заглавна част (код, наблюдател, дата, час, място, роля) и основна част с категориите, кодовете и място за кратки описателни бележки. Категориите трябва да са изчерпателни, взаимно изключващи се и операционално определени — напр. „демонстрира техниката“ означава, че лекарят показва движенията с четка или модел, а не само ги описва. Описанието се записва отделно от тълкуването.</p>
+<p>Типичните <strong>грешки на наблюдателя</strong> са селективното възприятие, ефектът на ореола, логическата грешка, централната тенденция, умората и „дрейфът“ в прилагането на категориите. <strong>Реактивността</strong> (ефект на Хоторн) е промяна на поведението, защото хората знаят, че са наблюдавани. <strong>Съгласието между наблюдатели</strong> се оценява с процент съгласие и κ на Коен: при 16 съвпадения от 20 и очаквано съгласие 0,52, κ = (0,80 − 0,52)/(1 − 0,52) ≈ 0,58. Съгласието не доказва валидност.</p>
+<p>Тайното наблюдение в здравно заведение е допустимо само по изключение, с одобрение на етична комисия; видео- и аудиозаписите са лични данни.</p>
 </section>
-<section id="наблюдението-изисква-въпрос-и-протокол" class="level2">
-<h2 class="anchored" data-anchor-id="наблюдението-изисква-въпрос-и-протокол">Наблюдението изисква въпрос и протокол</h2>
-<p>Систематично записвайте събития, взаимодействия и контекст по ясни правила. Впечатлението „пациентите изглеждат объркани“ е изходен въпрос, а не възпроизводим набор данни.</p>
-<p>Наблюдавайте проверката на разбирането при допустими профилактични консултации на възрастни. Определете среда, участници, граници, позиция на наблюдателя и запис.</p>
-<p>Наблюдателният дизайн и методът на наблюдение са различни класификации. Прякото наблюдение участва в одит, качествено изследване или оценка със смесени методи.</p>
+<section id="документален-метод" class="level2">
+<h2 class="anchored" data-anchor-id="документален-метод">3. Документален метод</h2>
+<p>Документалният метод е <strong>набиране на първична информация от документи, създадени по други поводи</strong>. Документ е всеки веществен носител на информация. Изследователят не контролира как информацията е заложена — документът е даденост.</p>
+<p>Документите се делят <strong>по вид</strong> (писмени — официални и неофициални; неписмени), <strong>по възникване</strong> (спонтанни; по поръчение), <strong>по информацията</strong> (първични; вторични). В денталната медицина това са амбулаторният лист, денталният статус, лечебният план, рентгенографиите, отчетите и жалбите.</p>
+<p>Официални източници в България са <strong>НСИ</strong> (население, ресурси, изследвания като EHIS), <strong>НЦОЗА</strong> (здравна статистика от институционалната отчетност), <strong>НЗОК</strong> (договорни партньори, отчетени и заплатени дейности), <strong>НЗИС</strong> (електронни записи и справки), РЗИ и регистрите. Отчетената дейност не е заболяемост: 1200 процедури на 10 000 жители са 120 процедури на 1000, а не 12% болни; един човек има много процедури.</p>
+<p>Преди използване документът се оценява по четири критерия (Scott, 1990): <strong>автентичност, достоверност, представителност, смисъл</strong>. Незаписаното не означава непременно неизвършено: ако 70 от 100 записа отразяват съвет, а 20 мълчат, документирането е 70%, но действителната честота на съвета е неизвестна.</p>
+<p>Съйкова и Чакалов описват три начина за работа с документи: пренасяне на информация във въпросника, качествен анализ и качествено-количествен анализ (анализ на съдържанието). Учебникът на катедрата разграничава анализ на съдържанието, на средствата за разпространение, на автора, на аудиторията и на ефекта.</p>
 </section>
-<section id="роля-структура-и-откритост-са-отделни-измерения" class="level2">
-<h2 class="anchored" data-anchor-id="роля-структура-и-откритост-са-отделни-измерения">Роля, структура и откритост са отделни измерения</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Измерение</th>
-<th>Възможности</th>
-<th>Решение</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Роля</td>
-<td>Включено / невключено</td>
-<td>Участва ли изследователят?</td>
-</tr>
-<tr class="even">
-<td>Структура</td>
-<td>Структурирано / неструктурирано</td>
-<td>Карта или свободни теренни записки?</td>
-</tr>
-<tr class="odd">
-<td>Откритост</td>
-<td>Открито / скрито</td>
-<td>Знаят ли хората за изследването?</td>
-</tr>
-</tbody>
-</table>
-<p>Невключен наблюдател може открито да използва структурирана карта. Участващ също може да ползва категории. Скритото клинично наблюдение изисква специална етична обосновка; не е обичайното решение срещу реактивност.</p>
+<section id="анализ-на-съдържанието" class="level2">
+<h2 class="anchored" data-anchor-id="анализ-на-съдържанието">4. Анализ на съдържанието</h2>
+<p>Анализът на съдържанието е обективно, систематично и количествено описание на явното съдържание на комуникацията (Berelson, 1952). Определят се <strong>единиците</strong> — на подбор (документът), на регистрация (дума, твърдение, тема), на контекста и на броене (честота, площ, време). <strong>Категориите</strong> произтичат от целта, са изчерпателни, взаимно изключващи се, с единна основа и операционално определени в <strong>кодировъчно ръководство</strong>. Кодирането се пилотира; двама кодиращи кодират независимо 10–20% от единиците и се изчислява съгласието.</p>
+<p>Пример: от 40 публикации за оралното здраве 18 (45%) са за профилактика; 5 (12,5%) съдържат неточен съвет, от които 4 са на непрофесионалисти (4 от 8, 50%) срещу 1 от 32 (3,1%) при професионалистите. Изводът се отнася само за анализираните публикации.</p>
+<p>Качественият анализ на съдържанието може да е конвенционален, насочен или сумативен (Hsieh &amp; Shannon, 2005). Вторичният анализ използва чужди данни — например микроданни от национално здравно интервю — и изисква разбиране на извадката, теглата и дефинициите.</p>
 </section>
-<section id="определете-събитието-преди-картата" class="level2">
-<h2 class="anchored" data-anchor-id="определете-събитието-преди-картата">Определете събитието преди картата</h2>
-<p>Единица: една цяла допустима консултация. Събитие: специалистът изрично моли пациента да обясни със свои думи уговорения домашен план. Записвайте наличие веднъж за срещата, а не броя повторени подкани.</p>
-<p>Определете допустимостта предварително. Разделете „да“, „не“, „ненаблюдаемо“ и „неприложимо“. „Не“ означава цялостно наблюдавана възможност без събитие; отсъствието на наблюдателя не е „не“.</p>
-<p>Учебната карта за комуникация не е клиничен стандарт или валидиран инструмент за качество.</p>
-</section>
-<section id="използвайте-наблюдаеми-показатели" class="level2">
-<h2 class="anchored" data-anchor-id="използвайте-наблюдаеми-показатели">Използвайте наблюдаеми показатели</h2>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>Показател</th>
-<th>Операционално правило</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Обяснен домашен план</td>
-<td>Поне едно изрично действие за пациента</td>
-</tr>
-<tr class="even">
-<td>Покана за въпроси</td>
-<td>Изрична покана, не извод от мълчание</td>
-</tr>
-<tr class="odd">
-<td>Проверено разбиране</td>
-<td>Молба пациентът да обясни със свои думи</td>
-</tr>
-<tr class="even">
-<td>Прекъсване</td>
-<td>Външна намеса прекъсва разговора; контекст</td>
-</tr>
-</tbody>
-</table>
-<p>Записвайте код, наблюдател, сесия, продължителност и видимост. Избягвайте имена и ненужни подробности. Отказът от молба не е обективна мярка за „несътрудничещ пациент“.</p>
-</section>
-<section id="подбирайте-сесии-не-само-срещи" class="level2">
-<h2 class="anchored" data-anchor-id="подбирайте-сесии-не-само-срещи">Подбирайте сесии, не само срещи</h2>
-<p>Обхванете подходящи дни, часове, специалисти и срещи. Уточнете дали наблюдавате всички допустими срещи в сесията или избрани събития. Една спокойна сутрин не представя практиката.</p>
-<p>Отзивчивите клиницисти могат да се различават от отказалите; сложните срещи може да са следобед. Опишете изключвания, откази, видимост и повторни посещения.</p>
-<p>Срещите при един специалист или в една клиника могат да са свързани. Сто срещи при един лекар не представляват сто независими лекари.</p>
-</section>
-<section id="отделете-описанието-от-тълкуването" class="level2">
-<h2 class="anchored" data-anchor-id="отделете-описанието-от-тълкуването">Отделете описанието от тълкуването</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Описателен запис</th>
-<th>Тълкуване за проверка</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Пациентът погледна часовника два пъти след цената</td>
-<td>Пациентът се тревожеше за цената</td>
-</tr>
-<tr class="even">
-<td>Лекарят продължи, когато пациентът започна да говори</td>
-<td>Лекарят пренебрегна пациента</td>
-</tr>
-<tr class="odd">
-<td>Пациентът попита какво означава указанието</td>
-<td>Пациентът има ниска здравна грамотност</td>
-</tr>
-</tbody>
-</table>
-<p>Водете аналитични записки за ролята и допусканията на наблюдателя. Пазете ред, контекст и алтернативни обяснения. Тълкуването изисква проследима връзка с теренния материал.</p>
-</section>
-<section id="съгласието-изисква-общи-правила" class="level2">
-<h2 class="anchored" data-anchor-id="съгласието-изисква-общи-правила">Съгласието изисква общи правила</h2>
-<p>20 срещи: и двамата „да“ 6; А „да“/Б „не“ 2; А „не“/Б „да“ 2; и двамата „не“ 10. Наблюдавано съгласие = 16/20 = 80%. Всеки има 8/20 „да“. Очаквано = 0,4² + 0,6² = 0,52.</p>
-<p>κ = (наблюдавано − очаквано)/(1 − очаквано) = (0,80 − 0,52)/(1 − 0,52) ≈ 0,58. Съгласието не е валидност: и двамата могат да ползват грешно определение. Честотата на категориите влияе на κ.</p>
-<p>Обучете, пилотирайте независимо, прегледайте разминаванията и фиксирайте правилата.</p>
-</section>
-<section id="наблюдението-може-да-променя-поведението" class="level2">
-<h2 class="anchored" data-anchor-id="наблюдението-може-да-променя-поведението">Наблюдението може да променя поведението</h2>
-<p>Осъзнаването на участието може да промени поведението. Посоката и размерът зависят от контекста; няма универсален коригиращ процент. Точният запис на наблюдаваната сесия може да не представя обичайната практика.</p>
-<p>Постоянна ненатрапчива позиция, привикване, повторни сесии, без обратна връзка при измерване; съпоставка с други източници. Това не доказва изчезнала реактивност.</p>
-<p>Не снимайте тайно клинична помощ за премахване на ефекта. Планирайте съгласие, поверителност, достъп и оценка, включително влиянието върху персонала.</p>
-</section>
-<section id="документът-се-създава-с-определена-цел" class="level2">
-<h2 class="anchored" data-anchor-id="документът-се-създава-с-определена-цел">Документът се създава с определена цел</h2>
-<p>Систематичен подбор, оценка, извличане и тълкуване на съществуващи записи: клинични документи, регистри, административни масиви, листовки, политики и официални таблици. Количественото извличане и качественото тълкуване отговарят на различни въпроси.</p>
-<p>Клиничният запис служи за лечение и отчетност; отчетът — за заплащане; листовката — за информиране или убеждаване. Не са непременно създадени за вашето изследване. Установете автор, адресат, момент и правила.</p>
-</section>
-<section id="оценете-преди-извличането-на-числа" class="level2">
-<h2 class="anchored" data-anchor-id="оценете-преди-извличането-на-числа">Оценете преди извличането на числа</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Проверка</th>
-<th>Дентален пример</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Автентичност/произход</td>
-<td>Първичен запис или по-късен препис?</td>
-</tr>
-<tr class="even">
-<td>Достоверност</td>
-<td>Навременно и последователно отразяване?</td>
-</tr>
-<tr class="odd">
-<td>Покритие/подбор</td>
-<td>Липсва ли частна помощ, непосещаващи или закрити клиники?</td>
-</tr>
-<tr class="even">
-<td>Смисъл/съпоставимост</td>
-<td>Какво е означавал този код през годината?</td>
-</tr>
-</tbody>
-</table>
-<p>Запишете версия, достъп, отчетен период и допустимост. Ревизираната официална таблица може основателно да се различава от ранна публикация.</p>
-</section>
-<section id="използвайте-формуляр-и-речник-на-данните" class="level2">
-<h2 class="anchored" data-anchor-id="използвайте-формуляр-и-речник-на-данните">Използвайте формуляр и речник на данните</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Поле</th>
-<th>Правило</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Код/дата</td>
-<td>Изследователски код и необходима точност на датата</td>
-</tr>
-<tr class="even">
-<td>Допустимост</td>
-<td>Еднаква съвкупност и период за включване</td>
-</tr>
-<tr class="odd">
-<td>Документиран съвет</td>
-<td>Изричен запис; без извод от код за плащане</td>
-</tr>
-<tr class="even">
-<td>Липсващо/неприложимо</td>
-<td>Различни кодове и причини, ако има</td>
-</tr>
-<tr class="odd">
-<td>Източник/извличащ</td>
-<td>Проследимо поле/страница; без идентификатори в резултата</td>
-</tr>
-</tbody>
-</table>
-<p>Пилот, независимо двойно извличане на част, разрешаване на разминавания, проверка на дубликати, диапазони и хронология. Защитен първичен извлек и възпроизводима история на поправките.</p>
-</section>
-<section id="липса-на-запис-не-винаги-е-липса-на-събитие" class="level2">
-<h2 class="anchored" data-anchor-id="липса-на-запис-не-винаги-е-липса-на-събитие">Липса на запис не винаги е липса на събитие</h2>
-<p>100 допустими записа: 70 изрично отразяват съвет, 10 изрично липса на съвет, 20 мълчат. Документиране = 70/100 = 70%. Сред 80 изрични записа 70/80 = 87,5% посочват съвет.</p>
-<p>Мълчанието не се кодира като липса на действителен съвет без обосновано правило. Дори изричните записи могат да са неточни. Документирането не е истинската честота на консултирането.</p>
-<p>Липсите зависят от натоварване, сложност и софтуер. Проверете процеса, не само броя.</p>
-</section>
-<section id="регистърът-изисква-съвкупност-и-правило-за-включване" class="level2">
-<h2 class="anchored" data-anchor-id="регистърът-изисква-съвкупност-и-правило-за-включване">Регистърът изисква съвкупност и правило за включване</h2>
-<p>Пациентският регистър проследява лица; масивът от процедури — събития; професионалният — специалисти. Определете обхват, задължителност на отчитане, обновяване и активен запис.</p>
-<p>Един човек има много процедури и клинични записи. Новият запис може да е преместване или административна промяна, а не ново заболяване. Грешното свързване разделя един човек или слива различни.</p>
-<p>Лица, посещения, зъби и процедури са различни знаменатели.</p>
-</section>
-<section id="дейността-на-нзок-не-е-честота-на-заболяванията" class="level2">
-<h2 class="anchored" data-anchor-id="дейността-на-нзок-не-е-честота-на-заболяванията">Дейността на НЗОК не е честота на заболяванията</h2>
-<p>Отчетите на Националната здравноосигурителна каса описват договорни партньори, отчетена/заплатена дейност или разход според масива. Проверете лица спрямо процедури и период на дейността спрямо плащането.</p>
-<p>Заплатената помощ не включва всяка частна услуга и неудовлетворена потребност. Пакет, кодове, отхвърлени отчети и ревизии влияят. Повече обтурации не доказват по-висока заболеваемост от кариес.</p>
-<p>НЗИС публикува електронно отчетени дентални лечения. Обхватът не е взаимозаменяем с плащанията на НЗОК. Посочете действителната система и метаданните.</p>
-</section>
-<section id="прочетете-метаданните-на-нси-и-нцоза" class="level2">
-<h2 class="anchored" data-anchor-id="прочетете-метаданните-на-нси-и-нцоза">Прочетете метаданните на НСИ и НЦОЗА</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Източник</th>
-<th>Употреба</th>
-<th>Проверка</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Национален статистически институт (НСИ)</td>
-<td>Население, ресурси, изследвания</td>
-<td>Местоживеене, дата, възраст, тегла</td>
-</tr>
-<tr class="even">
-<td>Национален център по обществено здраве и анализи (НЦОЗА)</td>
-<td>Здравна отчетност и справочни таблици</td>
-<td>Отчетна единица, покритие, определения</td>
-</tr>
-<tr class="odd">
-<td>Регионална съпоставка</td>
-<td>Ресурси или дейност на човек</td>
-<td>Еднаква територия/време; възрастов състав</td>
-</tr>
-</tbody>
-</table>
-<p>Използвайте годината на данните, не само на издаване. Справочникът „Здравеопазване“ ползва институционална отчетност; официалната таблица не е непременно изследване на заболявания.</p>
-</section>
-<section id="запазете-мерната-единица-при-изчисляване-на-дейност" class="level2">
-<h2 class="anchored" data-anchor-id="запазете-мерната-единица-при-изчисляване-на-дейност">Запазете мерната единица при изчисляване на дейност</h2>
-<p>А: 1 200 заплатени процедури за 10 000 жители. Б: 900 за 5 000. Дейност 120 срещу 180 процедури на 1 000 жители за годината, а не 12% срещу 18% болни.</p>
-<p>Проверете място на изпълнителя спрямо местоживеене, покритие, възраст и кодове. Един човек има няколко процедури. Повече дейност отразява достъп, капацитет, потребност, отчитане или финансиране.</p>
-<p>Процедурите сами не установяват риск от кариес, болестност от нелекувано заболяване или неудовлетворена потребност.</p>
-</section>
-<section id="определете-корпуса-и-единицата-за-кодиране" class="level2">
-<h2 class="anchored" data-anchor-id="определете-корпуса-и-единицата-за-кодиране">Определете корпуса и единицата за кодиране</h2>
-<p>Подберете корпус, например всички допустими листовки през определен месец. Определете единица: листовка, абзац или смислова единица. Решете за повече от един код и за подразбиращ се смисъл.</p>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>Подход</th>
-<th>Изходна основа</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Конвенционален</td>
-<td>Категории от материала</td>
-</tr>
-<tr class="even">
-<td>Насочен</td>
-<td>Категории от теоретична рамка</td>
-</tr>
-<tr class="odd">
-<td>Сумативен</td>
-<td>Броене и контекстуално тълкуване</td>
-</tr>
-</tbody>
-</table>
-<p>Броенето на дума не е тълкуване на смисъл. Липсата на „цена“ не доказва липса на финансово съдържание.</p>
-</section>
-<section id="направете-кодирането-проверимо" class="level2">
-<h2 class="anchored" data-anchor-id="направете-кодирането-проверимо">Направете кодирането проверимо</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Код</th>
-<th>Включване</th>
-<th>Изключване</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Цена</td>
-<td>Такса/невъзможност за плащане влияе на достъпа</td>
-<td>Пътуване без финансово твърдение</td>
-</tr>
-<tr class="even">
-<td>Страх</td>
-<td>Тревожност/очаквана болка влияе на посещение</td>
-<td>Болка без посочено избягване</td>
-</tr>
-<tr class="odd">
-<td>Организация</td>
-<td>Часове, записване, чакане влияе на достъпа</td>
-<td>Само общо недоволство</td>
-</tr>
-</tbody>
-</table>
-<p>„Страхувах се от инжекцията и не можех да платя таксата.“ Кодирайте цена и страх, ако е допустимо. Запазете контекста. Пилотирайте независимо, обсъдете неяснотите и пазете версиите и решенията.</p>
-</section>
-<section id="дял-на-листовки-не-е-дял-на-пациенти" class="level2">
-<h2 class="anchored" data-anchor-id="дял-на-листовки-не-е-дял-на-пациенти">Дял на листовки не е дял на пациенти</h2>
-<p>20 листовки: 8 споменават такси, 5 страх, 3 и двете. Такси: 40%; страх: 25%; поне едно: (8 + 5 − 3)/20 = 50%. Категориите се припокриват.</p>
-<p>Това са дялове листовки, а не пациенти с пречки или тревожност. Версии от една клиника не са непременно независими. Съветът в текста не доказва прочитане, разбиране или изпълнение.</p>
-<p>Обяснете подбор, дубликати/версии, кодове и разминавания с примери.</p>
-</section>
-<section id="триангулацията-изследва-съвпадения-и-разминавания" class="level2">
-<h2 class="anchored" data-anchor-id="триангулацията-изследва-съвпадения-и-разминавания">Триангулацията изследва съвпадения и разминавания</h2>
-<p>Използвайте различни методи, източници или изследователи за един въпрос. Съвпадението подкрепя тълкуване, но обща систематична грешка също създава съгласие. Разминаването се изследва, не се осреднява.</p>
-<p>Документът отразява съвет; наблюдението — кратко указание; пациентът не помни ясен план. Определения, време, правила за запис или неразбиране могат да обяснят това. Съгласувайте лице/среща и време.</p>
-<p>Повече методи не установяват автоматично причинност или една безспорна истина.</p>
-</section>
-<section id="смесените-методи-изискват-интеграция" class="level2">
-<h2 class="anchored" data-anchor-id="смесените-методи-изискват-интеграция">Смесените методи изискват интеграция</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Дизайн</th>
-<th>Дентално приложение</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Проучвателен последователен</td>
-<td>Интервюта откриват пречки → съставяне и проверка на въпросник</td>
-</tr>
-<tr class="even">
-<td>Обяснителен последователен</td>
-<td>Закономерност в анкета → интервюта за обяснение</td>
-</tr>
-<tr class="odd">
-<td>Конвергентен</td>
-<td>Паралелни качествени и количествени данни → съпоставка</td>
-</tr>
-</tbody>
-</table>
-<p>Уточнете как един етап определя подбора или инструмента, или съставете обща таблица на резултатите. Полето за свободен текст само не установява дизайн със смесени методи.</p>
-</section>
-<section id="общата-таблица-подпомага-обяснението" class="level2">
-<h2 class="anchored" data-anchor-id="общата-таблица-подпомага-обяснението">Общата таблица подпомага обяснението</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Условна находка</th>
-<th>Тълкуване</th>
-<th>Следваща проверка</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>70/100 записа отразяват съвет</td>
-<td>Документирането е често</td>
-<td>Същото определение при наблюдение?</td>
-</tr>
-<tr class="even">
-<td>Пациенти описват прибързани обяснения</td>
-<td>Записът може да надхвърля разбирането</td>
-<td>Проверява ли се разбирането?</td>
-</tr>
-<tr class="odd">
-<td>Вечерните пациенти имат по-малък избор</td>
-<td>Графикът влияе на достъпа</td>
-<td>Други сесии; правила за записване</td>
-</tr>
-</tbody>
-</table>
-<p>Редовете свързват различни данни, а не пряко сравними проценти. Запазете ограниченията и изследвайте противоречащите случаи.</p>
-</section>
-<section id="съществуващите-записи-също-изискват-защита" class="level2">
-<h2 class="anchored" data-anchor-id="съществуващите-записи-също-изискват-защита">Съществуващите записи също изискват защита</h2>
-<p>Определете минимални полета, институционално разрешение и приложима етична оценка, законосъобразност, сигурност и достъп до ключа. Съществуващият запис не допуска неограничено вторично изследване.</p>
-<p>Отстранете преки и косвени идентификатори. Оценете редки диагнози, малки клетки и дословни разкази. Публичните агрегати намаляват много рискове, но изискват оценка за разкриване и правилно тълкуване.</p>
-<p>Здравните данни изискват основание по чл. 6, условие по чл. 9 и приложими гаранции по чл. 89. „Ретроспективно“ само не е освобождаване от съгласие или правно основание.</p>
+<section id="триангулация-и-избор-на-метод" class="level2">
+<h2 class="anchored" data-anchor-id="триангулация-и-избор-на-метод">5. Триангулация и избор на метод</h2>
+<p>Триангулацията изучава обекта от няколко ъгъла — на данните, на изследователите, на теориите и на методите (Denzin); Ченгелова говори за поне три ъгъла, но и два източника или метода са триангулация. Смесените дизайни са обяснителен последователен (първо количествено), изследователски последователен (първо качествено), конвергентен и вложен; резултатите се свързват в таблица на съвместното представяне. Ако документите показват 70% съвет, наблюдението 75%, а анкетата 60% спомнили си, възможното обяснение е, че съветът се дава по-често, отколкото се документира и запомня — то се проверява със свързани данни за едни и същи прегледи.</p>
+<p>Методът следва от изследователския въпрос: честота в населението — анкета с вероятностна извадка; мотиви — интервю; действително поведение — наблюдение; минали периоди и дейност — документи.</p>
 </section>
 <section id="източници" class="level2">
 <h2 class="anchored" data-anchor-id="източници">Източници</h2>
 <ul>
+<li>Катедра „Социална медицина и обществено здраве“, МУ – Пловдив. Социална медицина, теми 32–33.</li>
+<li>Салчев П. Социологически метод (лекционна презентация).</li>
+<li>Съйкова И., Чакалов Б. Методология и методика на социологическите изследвания. София: Наука и изкуство; 1977.</li>
+<li>Ченгелова Е. Включеното наблюдение; Фокус групите. В: Атанасов А. и др. Емпиричното социологическо изследване на социалната действителност. София; 2004.</li>
+<li>Abramson JH, Abramson ZH. Research Methods in Community Medicine. 6th ed.&nbsp;Wiley; 2008.</li>
+<li>Scott J. A Matter of Record. Cambridge: Polity Press; 1990.</li>
 <li><a href="https://doi.org/10.1136/bmj.311.6998.182">Mays N, Pope C (1995). Observational methods in health care settings. DOI: 10.1136/bmj.311.6998.182.</a></li>
-<li><a href="https://doi.org/10.1016/j.jclinepi.2013.08.015">McCambridge J et al.&nbsp;(2014). Hawthorne effect review. DOI: 10.1016/j.jclinepi.2013.08.015.</a></li>
+<li><a href="https://doi.org/10.2307/2573808">Gold RL (1958). Roles in sociological field observations. DOI: 10.2307/2573808.</a></li>
+<li><a href="https://doi.org/10.1016/j.jclinepi.2013.08.015">McCambridge J et al.&nbsp;(2014). Hawthorne effect. DOI: 10.1016/j.jclinepi.2013.08.015.</a></li>
+<li><a href="https://doi.org/10.1177/001316446002000104">Cohen J (1960). Coefficient of agreement. DOI: 10.1177/001316446002000104.</a></li>
+<li><a href="https://doi.org/10.1177/1049732305276687">Hsieh HF, Shannon SE (2005). Qualitative content analysis. DOI: 10.1177/1049732305276687.</a></li>
 <li><a href="https://doi.org/10.3316/QRJ0902027">Bowen GA (2009). Document analysis. DOI: 10.3316/QRJ0902027.</a></li>
-<li><a href="https://doi.org/10.1177/1049732305276687">Hsieh HF, Shannon SE (2005). Content analysis. DOI: 10.1177/1049732305276687.</a></li>
-<li><a href="https://doi.org/10.1111/1475-6773.12117">Fetters MD et al.&nbsp;(2013). Mixed-methods integration. DOI: 10.1111/1475-6773.12117.</a></li>
-<li><a href="https://www.nhif.bg/bg/nzok/anual_report">National Health Insurance Fund (НЗОК). Annual reports; no DOI.</a></li>
-<li><a href="https://www.nsi.bg/index.php/statistical-data/241">NSI (НСИ). Healthcare institutional statistics and metadata; no DOI.</a></li>
-<li><a href="https://ncpha.government.bg/index/124-spravochnik-zdraveopazvane.html?lang=bg">NCPHA (НЦОЗА). Healthcare reference book and reporting sources; no DOI.</a></li>
-<li><a href="https://his.bg/bg/statistical-reports/dental/2025">National Health Information System (НЗИС). Dental care 2025; no DOI.</a></li>
-<li><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj">Regulation (EU) 2016/679 (GDPR), Arts 5, 6, 9, 13–14, 32, 89; no DOI.</a></li>
+<li><a href="https://doi.org/10.1111/1475-6773.12117">Fetters MD et al.&nbsp;(2013). Integration in mixed methods designs. DOI: 10.1111/1475-6773.12117.</a></li>
 </ul>
 
 
@@ -514,475 +100,57 @@
 
 
 <p><a href="../2026-2027-classes/dental-14-en.pdf">PDF</a> · <a href="../15-minute-learning/dental-public-health-observation-documentary-bg.html">BG / EN</a> · <a href="../learning-tasks/dental-public-health-observation-documentary-en.html">Tasks</a></p>
-<p>Read before class, following the distinctions and worked examples. All numerical datasets and exercise quotations are hypothetical. This text prepares a 90-minute practical.</p>
-<section id="compare-action-experience-and-documentary-traces" class="level2">
-<h2 class="anchored" data-anchor-id="compare-action-experience-and-documentary-traces">Compare action, experience and documentary traces</h2>
-<p>Define an observation unit and checklist; distinguish observer roles and reactivity; extract and appraise documentary data; code content; integrate methods without confusing activity with disease.</p>
-<p>90-minute practical: systematic observation, dental records and official data, content analysis, triangulation and five group tasks.</p>
+<p>This text summarises the lecture. Terminology follows the department textbook (topics 32–33). All numbers in the examples are for teaching.</p>
+<section id="observation-definition-and-types" class="level2">
+<h2 class="anchored" data-anchor-id="observation-definition-and-types">1. Observation: definition and types</h2>
+<p>Observation is <strong>the recording of primary information through purposeful perception</strong> of phenomena and processes in real time and space, in accordance with the study programme. It answers who, what, how, where, when, why and under what conditions. The observer records facts as they occur, not from the respondent’s account.</p>
+<p>Chengelova names three features: a direct link between researcher and object (“the eyes see what they want to see”), emotional perception, and difficult verification of results. Observation therefore requires a programme, predefined units and categories, training and checking of agreement.</p>
+<p>The department textbook classifies observation by who observes (external, self-observation), conditions (natural, laboratory), anonymity (overt, covert), phenomenon (verbal, non-verbal, simulation), frequency, technical means and degree of involvement. By involvement the roles are <strong>complete participant</strong> (internal covert), <strong>participant as observer</strong> (internal overt), <strong>observer as participant</strong> (external overt) and <strong>complete observer</strong> (external covert) — a classification by R. L. Gold (1958). Saykova and Chakalov add ordinary, participating, included, experimental, self-observation and instantaneous observations.</p>
+<p><strong>Participant (included) observation</strong> is, according to Chengelova, the most respected variety: the researcher becomes part of the group and observes spontaneous behaviour. It generates ideas and tests indicators and questionnaires. The main risk is that the researcher “abandons” the scientific position and merges with the group. The Bulgarian example of K. Manolov (1980) shows the importance of a prior agreement, prompt recording and the researcher’s refusal to become an informer for management.</p>
 </section>
-<section id="choose-evidence-that-answers-the-question" class="level2">
-<h2 class="anchored" data-anchor-id="choose-evidence-that-answers-the-question">Choose evidence that answers the question</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Question</th>
-<th>Source</th>
-<th>Limit</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Was prevention explained?</td>
-<td>Direct observation</td>
-<td>Unobserved encounters; private understanding</td>
-</tr>
-<tr class="even">
-<td>Was it documented?</td>
-<td>Clinical record</td>
-<td>Undocumented communication</td>
-</tr>
-<tr class="odd">
-<td>How was it experienced?</td>
-<td>Patient interview</td>
-<td>Recall and disclosure</td>
-</tr>
-<tr class="even">
-<td>What was reimbursed?</td>
-<td>NHIF administrative activity</td>
-<td>Unclaimed/private care</td>
-</tr>
-</tbody>
-</table>
-<p>Class 13 examined reported experience. This class adds observed actions and traces created for other purposes.</p>
+<section id="procedure-and-the-observation-chart" class="level2">
+<h2 class="anchored" data-anchor-id="procedure-and-the-observation-chart">2. Procedure and the observation chart</h2>
+<p>The stages are: programme → objects → <strong>units of observation</strong> (events, actions, behaviour patterns) → <strong>categories with operational definitions</strong> → organisation (when, where, how many observers) → instrument (chart, diary) → training and pilot → conduct and recording → processing and analytical report.</p>
+<p>Selection may be <strong>by time</strong> (moments or intervals) or <strong>by event</strong> (every occurrence of the event). In instantaneous observation the share of time for an activity is the number of moments with that activity divided by all observations: 46 of 200 random moments = 23%, i.e.&nbsp;about 110 minutes of an 8-hour working day.</p>
+<p>The <strong>observation chart</strong> has a title part (code, observer, date, time, place, role) and a main part with categories, codes and space for brief descriptive notes. Categories must be exhaustive, mutually exclusive and operationally defined — e.g.&nbsp;“demonstrates the technique” means the dentist shows the movements with a brush or model, not only describes them. Description is recorded separately from interpretation.</p>
+<p>Typical <strong>observer errors</strong> are selective perception, the halo effect, logical error, central tendency, fatigue and “drift” in applying categories. <strong>Reactivity</strong> (the Hawthorne effect) is a change in behaviour because people know they are being observed. <strong>Inter-observer agreement</strong> is assessed with percentage agreement and Cohen’s κ: with 16 agreements out of 20 and expected agreement 0.52, κ = (0.80 − 0.52)/(1 − 0.52) ≈ 0.58. Agreement does not prove validity.</p>
+<p>Covert observation in a health facility is acceptable only exceptionally, with ethics committee approval; video and audio recordings are personal data.</p>
 </section>
-<section id="observation-needs-a-question-and-protocol" class="level2">
-<h2 class="anchored" data-anchor-id="observation-needs-a-question-and-protocol">Observation needs a question and protocol</h2>
-<p>Systematically record events, interactions and context using explicit rules. A casual impression that patients seem confused is a starting question, not a reproducible dataset.</p>
-<p>Observe whether understanding is checked during eligible adult preventive consultations. Define setting, participants, encounter boundaries, observer position and recording procedure.</p>
-<p>An observational design and the observation method are different classifications. Direct observation can contribute to an audit, qualitative study or mixed-methods evaluation.</p>
+<section id="the-documentary-method" class="level2">
+<h2 class="anchored" data-anchor-id="the-documentary-method">3. The documentary method</h2>
+<p>The documentary method is <strong>the collection of primary information from documents created for other purposes</strong>. A document is any material carrier of information. The researcher does not control how the information was recorded — the document is a given.</p>
+<p>Documents are classified <strong>by type</strong> (written — official and unofficial; non-written), <strong>by origin</strong> (spontaneous; on request), <strong>by information</strong> (primary; secondary). In dentistry these include the outpatient record, the dental status, the treatment plan, radiographs, reports and complaints.</p>
+<p>Official sources in Bulgaria include the <strong>NSI</strong> (population, resources, surveys such as EHIS), the <strong>NCPHA</strong> (health statistics from institutional reporting), the <strong>NHIF</strong> (contracted providers, reported and reimbursed activity), the <strong>NHIS</strong> (electronic records and reports), the Regional Health Inspectorates and registries. Reported activity is not morbidity: 1,200 procedures for 10,000 residents are 120 procedures per 1,000, not 12% ill; one person has many procedures.</p>
+<p>Before use, a document is assessed by four criteria (Scott, 1990): <strong>authenticity, credibility, representativeness, meaning</strong>. Not recorded does not necessarily mean not done: if 70 of 100 records show advice and 20 are silent, documentation is 70%, but the actual frequency of advice is unknown.</p>
+<p>Saykova and Chakalov describe three ways of working with documents: transferring information into the questionnaire, qualitative analysis, and qualitative–quantitative analysis (content analysis). The department textbook distinguishes analysis of content, of the means of dissemination, of the author, of the audience and of the effect.</p>
 </section>
-<section id="role-structure-and-disclosure-are-separate-axes" class="level2">
-<h2 class="anchored" data-anchor-id="role-structure-and-disclosure-are-separate-axes">Role, structure and disclosure are separate axes</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Axis</th>
-<th>Alternatives</th>
-<th>Decision</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Role</td>
-<td>Participant / non-participant</td>
-<td>Does the researcher take part?</td>
-</tr>
-<tr class="even">
-<td>Structure</td>
-<td>Structured / unstructured</td>
-<td>Checklist or open field notes?</td>
-</tr>
-<tr class="odd">
-<td>Disclosure</td>
-<td>Overt / covert</td>
-<td>Do people know they are studied?</td>
-</tr>
-</tbody>
-</table>
-<p>A non-participant may openly use a structured checklist. A participant can use systematic categories. Covert clinical observation requires specific ethical justification; it is not the routine solution to reactivity.</p>
+<section id="content-analysis" class="level2">
+<h2 class="anchored" data-anchor-id="content-analysis">4. Content analysis</h2>
+<p>Content analysis is the objective, systematic and quantitative description of the manifest content of communication (Berelson, 1952). <strong>Units</strong> are defined — sampling (the document), recording (word, statement, theme), context and enumeration (frequency, space, time). <strong>Categories</strong> derive from the aim, are exhaustive, mutually exclusive, on a single basis and operationally defined in a <strong>coding manual</strong>. Coding is piloted; two coders independently code 10–20% of units and agreement is calculated.</p>
+<p>Example: of 40 posts on oral health, 18 (45%) are about prevention; 5 (12.5%) contain inaccurate advice, 4 of them by lay persons (4 of 8, 50%) versus 1 of 32 (3.1%) by professionals. The conclusion applies only to the posts analysed.</p>
+<p>Qualitative content analysis may be conventional, directed or summative (Hsieh &amp; Shannon, 2005). Secondary analysis uses others’ data — e.g.&nbsp;microdata from a national health interview survey — and requires understanding the sample, weights and definitions.</p>
 </section>
-<section id="define-the-event-before-the-checklist" class="level2">
-<h2 class="anchored" data-anchor-id="define-the-event-before-the-checklist">Define the event before the checklist</h2>
-<p>Unit: one eligible whole consultation. Event: the professional explicitly asks the patient to explain the agreed home-care plan in their own words. Record occurrence once per encounter, not the number of repeated prompts.</p>
-<p>Define eligibility in advance. Distinguish yes, no, not observable and not applicable. No means a complete eligible opportunity was observed without the event; observer absence is not no.</p>
-<p>This teaching communication checklist is not a clinical standard or a validated quality instrument.</p>
-</section>
-<section id="use-observable-indicators" class="level2">
-<h2 class="anchored" data-anchor-id="use-observable-indicators">Use observable indicators</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Item</th>
-<th>Operational rule</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Home-care plan stated</td>
-<td>At least one explicit patient-specific action</td>
-</tr>
-<tr class="even">
-<td>Invitation for questions</td>
-<td>An explicit invitation, not inferred from silence</td>
-</tr>
-<tr class="odd">
-<td>Understanding checked</td>
-<td>Patient asked to explain plan in own words</td>
-</tr>
-<tr class="even">
-<td>Interruption</td>
-<td>External interruption breaks conversation; record context</td>
-</tr>
-</tbody>
-</table>
-<p>Record encounter code, observer, session, duration and visibility. Avoid names and unnecessary clinical details. A declined request is not an objective measure of an “uncooperative patient”.</p>
-</section>
-<section id="sample-sessions-as-well-as-encounters" class="level2">
-<h2 class="anchored" data-anchor-id="sample-sessions-as-well-as-encounters">Sample sessions as well as encounters</h2>
-<p>Cover relevant days, times, providers and encounter types. Specify whether every eligible encounter in a sampled session or selected events are observed. One quiet morning does not represent the whole practice.</p>
-<p>Cooperative clinicians may differ from refusers; complex visits may cluster later in the day. Document exclusions, refusals, visibility and repeated visits.</p>
-<p>Encounters within one clinician or clinic may be correlated. A hundred encounters from one clinician do not represent a hundred independent clinicians.</p>
-</section>
-<section id="separate-description-from-interpretation" class="level2">
-<h2 class="anchored" data-anchor-id="separate-description-from-interpretation">Separate description from interpretation</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Descriptive note</th>
-<th>Interpretation to test</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Patient looked at clock twice after fee was stated</td>
-<td>Patient was anxious about price</td>
-</tr>
-<tr class="even">
-<td>Clinician continued while patient began speaking</td>
-<td>Clinician ignored patient</td>
-</tr>
-<tr class="odd">
-<td>Patient asked what an instruction meant</td>
-<td>Patient has low health literacy</td>
-</tr>
-</tbody>
-</table>
-<p>Keep analytic memos about the observer’s role and assumptions. Preserve sequence, context and alternative explanations. Interpretations need a transparent link to field material.</p>
-</section>
-<section id="agreement-requires-shared-rules" class="level2">
-<h2 class="anchored" data-anchor-id="agreement-requires-shared-rules">Agreement requires shared rules</h2>
-<p>20 encounters: both yes 6; A yes/B no 2; A no/B yes 2; both no 10. Observed agreement = 16/20 = 80%. Each labels 8/20 yes. Expected agreement = 0.4² + 0.6² = 0.52.</p>
-<p>κ = (observed − expected)/(1 − expected) = (0.80 − 0.52)/(1 − 0.52) ≈ 0.58. Agreement is not validity: both observers can use the wrong definition. Category prevalence affects κ.</p>
-<p>Train, pilot independently, inspect disagreements and freeze rules before the main study.</p>
-</section>
-<section id="observation-can-change-behaviour" class="level2">
-<h2 class="anchored" data-anchor-id="observation-can-change-behaviour">Observation can change behaviour</h2>
-<p>Awareness of research participation may change behaviour. Direction and size depend on context; no universal correction percentage exists. Accurate recording of an observed session can still misrepresent routine practice.</p>
-<p>Use a consistent unobtrusive position, familiarisation and repeated sessions; avoid feedback during measurement; compare other sources. These steps do not prove reactivity has disappeared.</p>
-<p>Do not secretly film clinical care to remove the effect. Plan consent, privacy, access and review, including effects on staff.</p>
-</section>
-<section id="a-document-is-produced-for-a-purpose" class="level2">
-<h2 class="anchored" data-anchor-id="a-document-is-produced-for-a-purpose">A document is produced for a purpose</h2>
-<p>Systematic selection, appraisal, extraction and interpretation of existing records: clinical notes, registers, administrative files, patient leaflets, policies and official tables. Quantitative abstraction and qualitative interpretation answer different questions.</p>
-<p>Notes support care and accountability; claims support reimbursement; leaflets inform or persuade. They were not necessarily created for your research. Ask who produced them, for whom, when and under which rules.</p>
-</section>
-<section id="appraise-before-extracting-numbers" class="level2">
-<h2 class="anchored" data-anchor-id="appraise-before-extracting-numbers">Appraise before extracting numbers</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Check</th>
-<th>Dental example</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Authenticity/provenance</td>
-<td>Original record or later transcription?</td>
-</tr>
-<tr class="even">
-<td>Credibility</td>
-<td>Contemporaneous and consistent recording?</td>
-</tr>
-<tr class="odd">
-<td>Coverage/selection</td>
-<td>Private care, non-attenders or closed clinics absent?</td>
-</tr>
-<tr class="even">
-<td>Meaning/comparability</td>
-<td>What did this code mean in that year?</td>
-</tr>
-</tbody>
-</table>
-<p>Record version, access date, reporting period and eligibility. A revised official table can legitimately differ from an earlier release.</p>
-</section>
-<section id="use-an-extraction-form-and-data-dictionary" class="level2">
-<h2 class="anchored" data-anchor-id="use-an-extraction-form-and-data-dictionary">Use an extraction form and data dictionary</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Field</th>
-<th>Rule</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Study ID/date</td>
-<td>Use study code and only necessary date precision</td>
-</tr>
-<tr class="even">
-<td>Eligibility</td>
-<td>Same population and inclusion window</td>
-</tr>
-<tr class="odd">
-<td>Advice documented</td>
-<td>Explicit statement; do not infer from a billing code</td>
-</tr>
-<tr class="even">
-<td>Missing/not applicable</td>
-<td>Separate codes and reasons when available</td>
-</tr>
-<tr class="odd">
-<td>Source/extractor</td>
-<td>Traceable field or page; no identifiers in output</td>
-</tr>
-</tbody>
-</table>
-<p>Pilot, independently double-extract a subset, resolve discrepancies and check duplicates, ranges and chronology. Preserve a protected raw extract and a reproducible correction history.</p>
-</section>
-<section id="no-entry-does-not-always-mean-no-event" class="level2">
-<h2 class="anchored" data-anchor-id="no-entry-does-not-always-mean-no-event">No entry does not always mean no event</h2>
-<p>100 eligible records: 70 explicitly document advice, 10 explicitly state no advice, 20 are silent. Documentation = 70/100 = 70%. Among 80 explicit records, 70/80 = 87.5% state advice.</p>
-<p>Silence cannot be coded as no actual advice without a justified rule. Even explicit entries can misclassify delivery. Documentation is not the true frequency of counselling.</p>
-<p>Missingness may depend on workload, complexity and software. Examine the process, not only the count.</p>
-</section>
-<section id="a-register-needs-a-population-and-inclusion-rule" class="level2">
-<h2 class="anchored" data-anchor-id="a-register-needs-a-population-and-inclusion-rule">A register needs a population and inclusion rule</h2>
-<p>A patient register follows people; a procedure database follows events; a professional register follows practitioners. Determine catchment, reporting obligations, update frequency and definition of an active record.</p>
-<p>One person can have several procedures and clinic records. A new entry may be a move or an administrative update, not new disease. Linkage errors can split one person or merge different people.</p>
-<p>People, visits, teeth and procedures are different denominators.</p>
-</section>
-<section id="nhif-activity-is-not-population-disease-frequency" class="level2">
-<h2 class="anchored" data-anchor-id="nhif-activity-is-not-population-disease-frequency">NHIF activity is not population disease frequency</h2>
-<p>National Health Insurance Fund reports describe contracted providers, reported/paid activity or expenditure, depending on the dataset. Check people versus procedures, and service period versus payment period.</p>
-<p>Reimbursed care excludes some privately paid services and unmet need. Benefits, coding, rejected claims and revisions affect totals. More paid restorations do not prove higher caries incidence.</p>
-<p>The National Health Information System publishes electronic dental-treatment statistics. Its scope is not interchangeable with NHIF reimbursement. Name the actual system and metadata.</p>
-</section>
-<section id="read-nsi-and-ncpha-metadata" class="level2">
-<h2 class="anchored" data-anchor-id="read-nsi-and-ncpha-metadata">Read NSI and NCPHA metadata</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Source</th>
-<th>Use</th>
-<th>Check</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>National Statistical Institute (NSI)</td>
-<td>Population, resources, surveys</td>
-<td>Residence, reference date, age, weights</td>
-</tr>
-<tr class="even">
-<td>National Center of Public Health and Analyses (NCPHA)</td>
-<td>Health reporting and reference tables</td>
-<td>Reporting unit, coverage, definitions</td>
-</tr>
-<tr class="odd">
-<td>Regional comparison</td>
-<td>Resources or activity per population</td>
-<td>Same geography/time; age composition</td>
-</tr>
-</tbody>
-</table>
-<p>Use the data year, not only publication year. The joint Healthcare reference book uses institutional reporting; an official table is not necessarily a disease survey.</p>
-</section>
-<section id="keep-the-unit-when-calculating-activity" class="level2">
-<h2 class="anchored" data-anchor-id="keep-the-unit-when-calculating-activity">Keep the unit when calculating activity</h2>
-<p>A: 1,200 reimbursed procedures for 10,000 residents. B: 900 for 5,000. Activity is 120 versus 180 procedures per 1,000 residents for the year, not 12% versus 18% diseased.</p>
-<p>Check provider location versus residence, coverage, age and code comparability. One person can contribute multiple procedures. Higher activity may reflect access, capacity, need, reporting or financing.</p>
-<p>Procedure counts alone cannot establish caries risk, untreated-disease prevalence or unmet need.</p>
-</section>
-<section id="define-the-corpus-and-coding-unit" class="level2">
-<h2 class="anchored" data-anchor-id="define-the-corpus-and-coding-unit">Define the corpus and coding unit</h2>
-<p>Select a corpus, for example all eligible clinic leaflets available in a specified month. Define a coding unit: leaflet, paragraph or meaning unit. Decide whether multiple codes and implicit meanings are allowed.</p>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>Approach</th>
-<th>Starting point</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Conventional</td>
-<td>Categories developed from material</td>
-</tr>
-<tr class="even">
-<td>Directed</td>
-<td>Categories guided by a framework</td>
-</tr>
-<tr class="odd">
-<td>Summative</td>
-<td>Counts followed by contextual interpretation</td>
-</tr>
-</tbody>
-</table>
-<p>Counting a word is not interpreting meaning. No occurrence of “cost” does not prove absence of financial content.</p>
-</section>
-<section id="make-coding-decisions-inspectable" class="level2">
-<h2 class="anchored" data-anchor-id="make-coding-decisions-inspectable">Make coding decisions inspectable</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Code</th>
-<th>Include</th>
-<th>Exclude</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Cost</td>
-<td>Fee/inability to pay affects access</td>
-<td>Travel time without financial statement</td>
-</tr>
-<tr class="even">
-<td>Fear</td>
-<td>Anxiety/anticipated pain affects attendance</td>
-<td>Pain without stated avoidance</td>
-</tr>
-<tr class="odd">
-<td>Organisation</td>
-<td>Hours, booking or waiting affects access</td>
-<td>General dissatisfaction only</td>
-</tr>
-</tbody>
-</table>
-<p>“I feared the injection and could not pay the fee.” Code cost and fear if multiple coding is allowed. Preserve context. Pilot independently, discuss ambiguity and retain codebook revisions and decision records.</p>
-</section>
-<section id="a-percentage-of-leaflets-is-not-a-percentage-of-patients" class="level2">
-<h2 class="anchored" data-anchor-id="a-percentage-of-leaflets-is-not-a-percentage-of-patients">A percentage of leaflets is not a percentage of patients</h2>
-<p>20 leaflets: 8 mention fees, 5 fear, 3 both. Fees: 40%; fear: 25%; either: (8 + 5 − 3)/20 = 50%. Categories overlap.</p>
-<p>These are leaflet proportions, not patients with cost barriers or anxiety. Versions from one clinic may not be independent. Presence of advice does not show that patients saw, understood or followed it.</p>
-<p>Explain selection, duplicates/versions, code definitions and disagreements with examples.</p>
-</section>
-<section id="triangulation-examines-agreement-and-disagreement" class="level2">
-<h2 class="anchored" data-anchor-id="triangulation-examines-agreement-and-disagreement">Triangulation examines agreement and disagreement</h2>
-<p>Use different methods, sources or investigators for the same question. Agreement can strengthen an interpretation, but shared bias also creates agreement. Disagreement is evidence to investigate, not an error to average away.</p>
-<p>Records document advice; observation shows brief instructions; the patient recalls no clear plan. Definitions, timing, documentation conventions or failed understanding may explain this. Align person/encounter and time before comparing.</p>
-<p>More methods do not automatically establish causation or one unquestionable truth.</p>
-</section>
-<section id="mixed-methods-require-integration" class="level2">
-<h2 class="anchored" data-anchor-id="mixed-methods-require-integration">Mixed methods require integration</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Design</th>
-<th>Dental application</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Exploratory sequential</td>
-<td>Interviews identify barriers → build and test questionnaire</td>
-</tr>
-<tr class="even">
-<td>Explanatory sequential</td>
-<td>Survey pattern → interviews explore explanations</td>
-</tr>
-<tr class="odd">
-<td>Convergent</td>
-<td>Collect qualitative and quantitative material in parallel → compare aligned results</td>
-</tr>
-</tbody>
-</table>
-<p>Specify how one phase informs sampling or instruments, or create a joint display connecting findings. A free-text box alone does not establish a mixed-methods design.</p>
-</section>
-<section id="use-a-joint-display-to-develop-explanations" class="level2">
-<h2 class="anchored" data-anchor-id="use-a-joint-display-to-develop-explanations">Use a joint display to develop explanations</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Hypothetical finding</th>
-<th>Interpretation</th>
-<th>Next check</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>70/100 records document advice</td>
-<td>Documentation is common</td>
-<td>Same definition in observation?</td>
-</tr>
-<tr class="even">
-<td>Patients describe rushed explanations</td>
-<td>Recording may exceed understanding</td>
-<td>Observe checks of understanding</td>
-</tr>
-<tr class="odd">
-<td>Evening attenders report fewer options</td>
-<td>Schedule may shape access</td>
-<td>Sample other sessions; clarify booking</td>
-</tr>
-</tbody>
-</table>
-<p>Rows connect different evidence, not directly comparable percentages. Preserve each source’s limits and investigate contradictory cases.</p>
-</section>
-<section id="existing-records-still-require-data-governance" class="level2">
-<h2 class="anchored" data-anchor-id="existing-records-still-require-data-governance">Existing records still require data governance</h2>
-<p>Define minimum fields, obtain institutional permission and appropriate ethics review, establish lawful processing, security and access to the linkage key. Existing records do not permit unrestricted secondary research.</p>
-<p>Remove direct and indirect identifiers. Assess rare diagnoses, small cells and verbatim narratives. Public aggregates reduce many privacy risks but still need disclosure assessment and valid interpretation.</p>
-<p>Health data need an Article 6 basis, Article 9 condition and relevant Article 89 safeguards. “Retrospective” is not a consent waiver or legal basis by itself.</p>
+<section id="triangulation-and-choice-of-method" class="level2">
+<h2 class="anchored" data-anchor-id="triangulation-and-choice-of-method">5. Triangulation and choice of method</h2>
+<p>Triangulation studies the object from several angles — data, investigator, theory and methods (Denzin); Chengelova speaks of at least three angles, but two sources or methods also constitute triangulation. Mixed designs are explanatory sequential (quantitative first), exploratory sequential (qualitative first), convergent and nested; results are linked in a joint display. If documents show 70% advice, observation 75%, and a survey 60% remembering it, a possible explanation is that advice is given more often than it is documented and remembered — to be tested with linked data on the same check-ups.</p>
+<p>The method follows from the research question: population frequency — survey with a probability sample; motives — interview; actual behaviour — observation; past periods and activity — documents.</p>
 </section>
 <section id="sources" class="level2">
 <h2 class="anchored" data-anchor-id="sources">Sources</h2>
 <ul>
+<li>Department of Social Medicine and Public Health, Medical University of Plovdiv. Social Medicine, topics 32–33.</li>
+<li>Salchev P. Sociological method (lecture slides). In Bulgarian.</li>
+<li>Saykova I., Chakalov B. Methodology and methods of sociological research. Sofia: Nauka i izkustvo; 1977. In Bulgarian.</li>
+<li>Chengelova E. Participant observation; Focus groups. In: Atanasov A. et al.&nbsp;The empirical sociological study of social reality. Sofia; 2004. In Bulgarian.</li>
+<li>Abramson JH, Abramson ZH. Research Methods in Community Medicine. 6th ed.&nbsp;Wiley; 2008.</li>
+<li>Scott J. A Matter of Record. Cambridge: Polity Press; 1990.</li>
 <li><a href="https://doi.org/10.1136/bmj.311.6998.182">Mays N, Pope C (1995). Observational methods in health care settings. DOI: 10.1136/bmj.311.6998.182.</a></li>
-<li><a href="https://doi.org/10.1016/j.jclinepi.2013.08.015">McCambridge J et al.&nbsp;(2014). Hawthorne effect review. DOI: 10.1016/j.jclinepi.2013.08.015.</a></li>
+<li><a href="https://doi.org/10.2307/2573808">Gold RL (1958). Roles in sociological field observations. DOI: 10.2307/2573808.</a></li>
+<li><a href="https://doi.org/10.1016/j.jclinepi.2013.08.015">McCambridge J et al.&nbsp;(2014). Hawthorne effect. DOI: 10.1016/j.jclinepi.2013.08.015.</a></li>
+<li><a href="https://doi.org/10.1177/001316446002000104">Cohen J (1960). Coefficient of agreement. DOI: 10.1177/001316446002000104.</a></li>
+<li><a href="https://doi.org/10.1177/1049732305276687">Hsieh HF, Shannon SE (2005). Qualitative content analysis. DOI: 10.1177/1049732305276687.</a></li>
 <li><a href="https://doi.org/10.3316/QRJ0902027">Bowen GA (2009). Document analysis. DOI: 10.3316/QRJ0902027.</a></li>
-<li><a href="https://doi.org/10.1177/1049732305276687">Hsieh HF, Shannon SE (2005). Content analysis. DOI: 10.1177/1049732305276687.</a></li>
-<li><a href="https://doi.org/10.1111/1475-6773.12117">Fetters MD et al.&nbsp;(2013). Mixed-methods integration. DOI: 10.1111/1475-6773.12117.</a></li>
-<li><a href="https://www.nhif.bg/bg/nzok/anual_report">National Health Insurance Fund (НЗОК). Annual reports; no DOI.</a></li>
-<li><a href="https://www.nsi.bg/index.php/statistical-data/241">NSI (НСИ). Healthcare institutional statistics and metadata; no DOI.</a></li>
-<li><a href="https://ncpha.government.bg/index/124-spravochnik-zdraveopazvane.html?lang=bg">NCPHA (НЦОЗА). Healthcare reference book and reporting sources; no DOI.</a></li>
-<li><a href="https://his.bg/bg/statistical-reports/dental/2025">National Health Information System (НЗИС). Dental care 2025; no DOI.</a></li>
-<li><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj">Regulation (EU) 2016/679 (GDPR), Arts 5, 6, 9, 13–14, 32, 89; no DOI.</a></li>
+<li><a href="https://doi.org/10.1111/1475-6773.12117">Fetters MD et al.&nbsp;(2013). Integration in mixed methods designs. DOI: 10.1111/1475-6773.12117.</a></li>
 </ul>
 
 
@@ -1009,129 +177,35 @@
 
 
 <p><a href="../2026-2027-classes/dental-13-bg.pdf">PDF</a> · <a href="../15-minute-learning/dental-public-health-questionnaire-interview-en.html">BG / EN</a> · <a href="../learning-tasks/dental-public-health-questionnaire-interview-bg.html">Задачи</a></p>
-<p>Прочетете преди занятието, като проследите разграниченията и примерите. Всички числови набори и цитати за задачите са условни. Текстът подготвя 90-минутно упражнение.</p>
-<section id="изследвайте-социалното-преживяване-наред-със-заболяването" class="level2">
-<h2 class="anchored" data-anchor-id="изследвайте-социалното-преживяване-наред-със-заболяването">Изследвайте социалното преживяване наред със заболяването</h2>
-<p>Да превърнем проблем на достъпа в измерими въпроси; да съставим и пилотираме въпросник; да разграничим дентални инструменти и грешки на извадката; да планираме интервю и етично събиране на данни.</p>
-<p>90-минутно упражнение: изследователска логика, въпросник, качество на измерването, интервю, етично проучване и пет групови задачи.</p>
+<p>Текстът обобщава лекцията. Терминологията следва учебника на катедрата (теми 32–33). Сквозният пример е изследване на достъпа до дентална помощ сред хората на 65 и повече години в гр. Пловдив; всички числа са учебни.</p>
+<section id="социологическият-подход-и-източниците-на-информация" class="level2">
+<h2 class="anchored" data-anchor-id="социологическият-подход-и-източниците-на-информация">1. Социологическият подход и източниците на информация</h2>
+<p>Използването на социологичните методи в социалната медицина за набиране на първична информация се нарича <strong>емпирично социологическо изследване (ЕСИ)</strong>. Информацията идва от три източника: от самото лице и неговия антураж (разпитване — писмено чрез анкета или устно чрез интервю), от поведението му (наблюдение) и от документи от и за него (документален метод). Според целта ЕСИ биват описателни, обяснителни, прогностични и предписващи.</p>
 </section>
-<section id="клиничната-находка-не-обяснява-цялото-преживяване" class="level2">
-<h2 class="anchored" data-anchor-id="клиничната-находка-не-обяснява-цялото-преживяване">Клиничната находка не обяснява цялото преживяване</h2>
-<p>Прегледът установява нелекуван кариес. Анкетата проучва разходи, възприемана потребност и дентална тревожност. Интервюто изяснява как предишно преживяване е довело до избягване на посещения.</p>
-<p>Социалните роли, ресурси, норми, доверие и организация влияят върху поведението и ползването на помощ. Съобщеното преживяване е самостоятелен резултат. То не замества клиничната диагноза.</p>
+<section id="етапи-на-еси" class="level2">
+<h2 class="anchored" data-anchor-id="етапи-на-еси">2. Етапи на ЕСИ</h2>
+<p>Учебникът на катедрата и Салчев разграничават три етапа: <strong>подготовка</strong>, <strong>провеждане</strong> (работа на терен) и <strong>обработка и анализ</strong>, който включва интерпретация и публикуване. Съйкова и Чакалов (1977) добавят четвърти етап — обобщаване на резултатите и главните изводи.</p>
+<p>Подготовката е най-обемната. Тя включва:</p>
+<ul>
+<li><strong>проблем</strong> — какво не е известно и защо е важно; проверка на наличната информация;</li>
+<li><strong>тема, обект, предмет</strong> — обектът е съвкупността от еднородни случаи (лицата на 65+ години в града), предметът — страните на обекта, които ще се изучават (ползване, неудовлетворена потребност, бариери);</li>
+<li><strong>цел и задачи</strong> — целта е желаният резултат, задачите я детайлизират в проверими стъпки;</li>
+<li><strong>хипотези</strong> — описателни („поне една трета са отложили лечение“), обяснителни („отлагането е по-често при нисък доход“) и за тенденциите;</li>
+<li><strong>генерална съвкупност, единица на наблюдение, респондент</strong>;</li>
+<li><strong>операционализация</strong> — понятието се разлага на измерения, всяко измерение се проявява чрез наблюдаеми признаци (индикатори), а признаците имат поделения. Във въпросника признакът става въпрос, а поделенията — варианти на отговора;</li>
+<li><strong>програма на изследването</strong> и неговото досие: обосновка, програма, въпросници, методика на регистрацията, проект за обработка, методика на извадката, организационен план, инструкция;</li>
+<li><strong>организационен план</strong> — кой, кога, къде и с какво; план-сметка; подбор и обучение на анкетьорите;</li>
+<li><strong>пилотно (пробно) изследване</strong> — „микроизследване“ при минимална извадка или обикновен вариант с 50–100 лица; проверява въпросника, препращанията, времето и разбирането.</li>
+</ul>
+<p>При <strong>обработката</strong> се прави логически оглед на картите, кодиране по кодировъчна книга и въвеждане. Противоречие между два факта (възраст 25 години и година на раждане 1897) не се поправя произволно: по-добре е отговорът да се счита за непоказан. Противоречие между мнения не се коригира, а се анализира.</p>
 </section>
-<section id="методът-за-събиране-и-дизайнът-са-различни" class="level2">
-<h2 class="anchored" data-anchor-id="методът-за-събиране-и-дизайнът-са-различни">Методът за събиране и дизайнът са различни</h2>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>Равнище</th>
-<th>Пример</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Въпрос</td>
-<td>Кой е отложил необходима дентална помощ поради разходите?</td>
-</tr>
-<tr class="even">
-<td>Дизайн</td>
-<td>Срезово популационно проучване</td>
-</tr>
-<tr class="odd">
-<td>Метод</td>
-<td>Самопопълване на анкета или интервю</td>
-</tr>
-<tr class="even">
-<td>Инструмент</td>
-<td>Въпроси, отговори, припомняне и правила за оценяване</td>
-</tr>
-</tbody>
-</table>
-<p>И кохортното проучване, и проучването случай–контрола могат да използват интервю. Анкетата може да събира числа и свободен текст.</p>
+<section id="извадка" class="level2">
+<h2 class="anchored" data-anchor-id="извадка">3. Извадка</h2>
+<p>Извадката е представителна само при три условия (Харалампиев): <strong>точно определена генерална съвкупност</strong> с изчерпателен списък, <strong>случаен подбор</strong> и <strong>забрана за замяна</strong> на неоткритите лица. Обемът не определя представителността, а точността. За дял при неизвестно p = 0,5, грешка ±5 пункта и 95% гаранционна вероятност са нужни 385 лица; при съвкупност от 2000 души (безповторен подбор) — 323; при очаквани 70% отговорили се канят 462.</p>
+<p>Вероятностните модели са прост случаен, систематичен, стратифициран (райониран) и гнездови подбор; в практиката те се комбинират. Непредставителни са квотната и типологичната извадка, методът на отзовалите се (напр. анкети в чакалнята), снежната топка. Пощенската и онлайн анкета са начини на провеждане; при ниска възвращаемост те носят риск от систематична грешка. Ниската възвращаемост също може да изкриви резултата: ако от 200 избрани отговорят 120 и 36 от тях са отложили лечение, делът сред отговорилите е 30%, но сред всичките 200 може да е между 18% и 58%.</p>
 </section>
-<section id="определете-понятието-преди-въпросите" class="level2">
-<h2 class="anchored" data-anchor-id="определете-понятието-преди-въпросите">Определете понятието преди въпросите</h2>
-<p>Целева съвкупност: пълнолетни жители на определен район. Понятие: неудовлетворена възприемана потребност поради разходите през последните 12 месеца. Питайте за потребност, отлагане или неполучена помощ и после за причините.</p>
-<p>Липсата на посещение не е непременно неудовлетворена потребност. Затрудненото плащане не е доход. Страхът не е болка. Преди знаменателя определете дали единицата е човек, домакинство или посещение.</p>
-</section>
-<section id="изберете-начин-който-достига-до-населението" class="level2">
-<h2 class="anchored" data-anchor-id="изберете-начин-който-достига-до-населението">Изберете начин, който достига до населението</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Начин</th>
-<th>Предимство</th>
-<th>Риск</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Самопопълване на хартия/онлайн</td>
-<td>Уединение; еднакво представяне</td>
-<td>Грамотност и цифрово изключване</td>
-</tr>
-<tr class="even">
-<td>С интервюиращ</td>
-<td>Достъпно задаване и разясняване</td>
-<td>Влияние на интервюиращия</td>
-</tr>
-<tr class="odd">
-<td>Комбиниран</td>
-<td>Възможно по-добро покритие</td>
-<td>Необходима е оценка на ефекта</td>
-</tr>
-</tbody>
-</table>
-<p>Анкетният метод обичайно се свързва със самопопълване; структурираното интервю може да използва същия въпросник. Записвайте начина и езика. Онлайн връзката сама не определя вероятностен подбор.</p>
-</section>
-<section id="съобразете-вида-въпрос-с-целта" class="level2">
-<h2 class="anchored" data-anchor-id="съобразете-вида-въпрос-с-целта">Съобразете вида въпрос с целта</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Вид</th>
-<th>Пример</th>
-<th>Анализ</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Закрит, един отговор</td>
-<td>Време от последното посещение</td>
-<td>Непресичащи се категории</td>
-</tr>
-<tr class="even">
-<td>Повече от един отговор</td>
-<td>Причини: цена, време, страх, друга</td>
-<td>Сборът може да е над 100%</td>
-</tr>
-<tr class="odd">
-<td>Открит</td>
-<td>Опишете основната пречка</td>
-<td>Систематично кодиране на смисъла</td>
-</tr>
-<tr class="even">
-<td>Филтриращ</td>
-<td>Имало ли е потребност? При „не“ пропуснете отлагането</td>
-<td>Неприложимо ≠ липсващо</td>
-</tr>
-</tbody>
-</table>
-<p>Фактологичните въпроси, нагласите и съобщените преживявания измерват различни неща.</p>
-</section>
-<section id="отстранете-грешките-във-формулировката" class="level2">
-<h2 class="anchored" data-anchor-id="отстранете-грешките-във-формулировката">Отстранете грешките във формулировката</h2>
+<section id="класификация-на-въпросите" class="level2">
+<h2 class="anchored" data-anchor-id="класификация-на-въпросите">4. Класификация на въпросите</h2>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 50%">
@@ -1139,338 +213,65 @@
 </colgroup>
 <thead>
 <tr class="header">
-<th>Проблем</th>
-<th>Поправка</th>
+<th>Критерий</th>
+<th>Видове</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>„Миете ли зъбите и ползвате ли конец редовно?“</td>
-<td>Разделете действията; уточнете честотата</td>
+<td>По съдържание</td>
+<td>за факти, поведение, знания, мнения и оценки, нагласи, мотиви, намерения</td>
 </tr>
 <tr class="even">
-<td>„Защо занемарявате зъбите си?“</td>
-<td>Неутрално попитайте за пречки и поведение</td>
+<td>По форма на отговора</td>
+<td>открити, закрити, полузакрити</td>
 </tr>
 <tr class="odd">
-<td>„Достъпна ли е отличната ни клиника?“</td>
-<td>Без похвала; пряко за разходите</td>
+<td>По скалата на отговорите</td>
+<td>дихотомни, с един отговор, с повече от един отговор, ранжиране, Ликертови, ВАС, семантичен диференциал, таблични</td>
 </tr>
 <tr class="even">
-<td>„Колко пъти някога сте имали болка?“</td>
-<td>Ограничен и смислен период на припомняне</td>
+<td>По място и функция</td>
+<td>въвеждащи (контактни), филтриращи, основни, контролни, идентификационни (паспортни)</td>
+</tr>
+<tr class="odd">
+<td>По формулировка</td>
+<td>обикновени преки и непреки, онагледени, казуси, диалози, асоциативни</td>
 </tr>
 </tbody>
 </table>
-<p>Избягвайте пресичащи се възрастови групи, предположение за посещение и двойно отрицание. При основание включете „не знам“ и „предпочитам да не отговоря“, отделно от „не“.</p>
+<p>Закритите въпроси се обработват лесно, но са трудни за съставяне. Откритите дават задълбочени отговори и се използват при нови явления; след пилота могат да се „затворят“. Полузакритият въпрос има смисъл само ако отговорите „друго“ се обработят. Ликертовата скала е 5- или 7-степенна със средина или 4-степенна форсирана; отделно учебникът посочва 2-степенна алтернативна скала (да/не). Визуалната аналогова скала е линия от 100 mm; изборът на число 0–10 е числова скала. Табличните въпроси пестят място, но водят до механично отговаряне.</p>
+<p><strong>Контролните въпроси</strong> проверяват достоверността и се поставят през няколко въпроса от контролирания. „Въпросът-капан“ пита за несъществуващ обект и се използва пестеливо.</p>
 </section>
-<section id="изградете-последователност-и-кодировъчна-книга" class="level2">
-<h2 class="anchored" data-anchor-id="изградете-последователност-и-кодировъчна-книга">Изградете последователност и кодировъчна книга</h2>
-<p>Информация и доброволно съгласие → допустимост → лесни въпроси за преживяното → тематични блокове → чувствителни характеристики → благодарност и контакт. Дайте ясни преходи и постоянен период в блока.</p>
-<p>Определете променливите, формулировките, кодовете и знаменателите. Разделете посочен, непосочен, незададен въпрос и без отговор. Проверете преходите и пазете версията и историята на промените.</p>
+<section id="формулиране-на-въпросите" class="level2">
+<h2 class="anchored" data-anchor-id="формулиране-на-въпросите">5. Формулиране на въпросите</h2>
+<p>Отговорът се формира в три стъпки — декодиране на думите, интерпретиране на смисъла и закодиране в избрания вариант; грешка може да настъпи на всяка от тях. Типичните грешки са двойният въпрос, насочващата формулировка, предположението, отрицанието и двойното отрицание, жаргонът, натоварването на паметта, неясният период, пресичащите се или неизчерпателните категории и социално желателният отговор. Ченгелова обобщава „златните правила“: кратко, ясно, на езика на респондента, без сугестия, един въпрос наведнъж, изчерпателно затворен, винаги тестван преди терена.</p>
 </section>
-<section id="ликертовият-въпрос-е-порядков-скалата-изисква-доказателства" class="level2">
-<h2 class="anchored" data-anchor-id="ликертовият-въпрос-е-порядков-скалата-изисква-доказателства">Ликертовият въпрос е порядков; скалата изисква доказателства</h2>
-<p>„Мога да си запиша час за дентален преглед, когато имам нужда.“ Напълно несъгласен; несъгласен; нито едното; съгласен; напълно съгласен. Това е Ликертов въпрос, а не валидирана скала за достъп.</p>
-<p>Подредбата не гарантира равни разстояния. За отделен въпрос представете категориите. Сборът от сродни въпроси изисква доказателства за понятието, посоката и правилата за оценяване. Не събирайте несвързани въпроси.</p>
-<p>Обратното кодиране следва инструмента. „Неприложимо“ не е неутрална средна категория.</p>
+<section id="съставяне-на-анкетната-карта" class="level2">
+<h2 class="anchored" data-anchor-id="съставяне-на-анкетната-карта">6. Съставяне на анкетната карта</h2>
+<p>Структурата е: заглавна част (институция, вид и тема, номер, дата), обръщение (цел, как лицето е избрано, как ще се използва информацията, анонимност, благодарност), инструкция, уводна част, основна част в тематични блокове, паспортичка и заключителна благодарност. Подредбата върви от лесното към трудното по принципа на фунията; личните въпроси са в края. Ориентирите за обем са 30–40 минути при самопопълване и до 1 час при интервю; Съйкова и Чакалов препоръчват не повече от 30–35 въпроса. Имената и адресите не се записват върху картата.</p>
+<p><strong>Кодировъчната книга</strong> се изготвя преди терена: име на променливата, точна формулировка, кодове, кодове за „неприложимо“ и „без отговор“. Надеждността (тест–ретест, вътрешна съгласуваност, съгласие между оценители) и валидността (съдържателна, критериална, конструктова) се оценяват отделно. Утвърдени инструменти като OHIP-14 и MDAS се използват в утвърдена версия; свободният превод не е валидиран инструмент. Анкетата е доброволна и реално анонимна; здравните данни са специална категория по GDPR, а псевдонимизацията не е анонимизация.</p>
 </section>
-<section id="уточнете-краищата-и-периода-на-вас" class="level2">
-<h2 class="anchored" data-anchor-id="уточнете-краищата-и-периода-на-вас">Уточнете краищата и периода на ВАС</h2>
-<p>Линия от 100 mm има краища „без болка“ и „най-силната въобразима болка“. Отбележете болката сега и измерете от началото. Отметка на 37 mm дава 37 mm по 100-милиметровата скала.</p>
-<p>Изборът на цяло число от 0 до 10 е числова рейтингова скала, а не непрекъсната визуална аналогова скала. Онлайн преоразмеряване, зрение и двигателни затруднения влияят. „Сега“ и „най-силна през последната седмица“ са различни резултати.</p>
-</section>
-<section id="ohip-14-измерва-въздействието-на-оралното-здраве" class="level2">
-<h2 class="anchored" data-anchor-id="ohip-14-измерва-въздействието-на-оралното-здраве">OHIP-14 измерва въздействието на оралното здраве</h2>
-<p>Краткият Oral Health Impact Profile съдържа 14 въпроса от седем концептуални области на качеството на живот, свързано с оралното здраве. Обичайното адитивно оценяване е 0–4 на въпрос, сбор 0–56; повече точки означават по-чести неблагоприятни въздействия.</p>
-<p>Това не е брой кариозни зъби. Клиничното състояние и преживяването се различават. Първоначалната валидация е сред възрастни австралийци; валидността не се пренася автоматично.</p>
-<p>Запазете валидирания език, въпроси, отговори, период и правила за липси. Свободният превод не е валидиран български OHIP-14.</p>
-</section>
-<section id="das-и-mdas-имат-различни-диапазони" class="level2">
-<h2 class="anchored" data-anchor-id="das-и-mdas-имат-различни-диапазони">DAS и MDAS имат различни диапазони</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Инструмент</th>
-<th>Оценяване</th>
-<th>Значение</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>DAS на Corah</td>
-<td>4 въпроса × 1–5; сбор 4–20</td>
-<td>По-ранна скала за дентална тревожност</td>
-</tr>
-<tr class="even">
-<td>MDAS</td>
-<td>5 въпроса × 1–5; сбор 5–25</td>
-<td>Включва тревожност от инжектиране</td>
-</tr>
-<tr class="odd">
-<td>MDAS ≥ 19</td>
-<td>Обичаен сигнал за висока тревожност</td>
-<td>Не е диагноза фобия</td>
-</tr>
-</tbody>
-</table>
-<p>Едно число има различен смисъл при различни скали. Сборът не доказва единна латентна размерност. Проверете доказателствата за съвкупността, целта и езика.</p>
-</section>
-<section id="не-измисляйте-липсващи-отговори" class="level2">
-<h2 class="anchored" data-anchor-id="не-измисляйте-липсващи-отговори">Не измисляйте липсващи отговори</h2>
-<p>MDAS: 3, 4, 4, 3, 5 → 19/25 — обичаен сигнал за висока тревожност. Отделен OHIP-14: 0, 1, 2, 0, 1, 0, 2, 1, 0, 1, 0, 0, 1, 1 → 10/56.</p>
-<p>Пропуснат MDAS отговор не означава „без тревожност“, а пропуснат OHIP отговор — „никога“. Предварително задайте правилото на избраната версия и посочете броя изчислими сборове.</p>
-</section>
-<section id="когнитивната-проверка-и-пилотът-имат-различни-цели" class="level2">
-<h2 class="anchored" data-anchor-id="когнитивната-проверка-и-пилотът-имат-различни-цели">Когнитивната проверка и пилотът имат различни цели</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Етап</th>
-<th>Какво проверява</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Езикова адаптация</td>
-<td>Еквивалентност на понятията; експертна и пациентска оценка</td>
-</tr>
-<tr class="even">
-<td>Когнитивно интервю</td>
-<td>Разбиране, припомняне и избор на отговор</td>
-</tr>
-<tr class="odd">
-<td>Теренен пилот</td>
-<td>Набиране, натоварване, преходи и липси</td>
-</tr>
-<tr class="even">
-<td>Фиксиране на версията</td>
-<td>Документирани поправки преди основното изследване</td>
-</tr>
-</tbody>
-</table>
-<p>Пилотът проверява приложимостта. Малък удобен пилот сам не валидира скала. След промени в текста или прилагането проверете отново.</p>
-</section>
-<section id="рамката-определя-кой-може-да-бъде-достигнат" class="level2">
-<h2 class="anchored" data-anchor-id="рамката-определя-кой-може-да-бъде-достигнат">Рамката определя кой може да бъде достигнат</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Решение</th>
-<th>Пример за достъп</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Целева съвкупност</td>
-<td>Пълнолетни жители, включително непосещаващи</td>
-</tr>
-<tr class="even">
-<td>Рамка</td>
-<td>Подходящ адресен/поименен списък със законосъобразен достъп</td>
-</tr>
-<tr class="odd">
-<td>Вероятностна извадка</td>
-<td>Известни ненулеви вероятности; възможни страти/гнезда</td>
-</tr>
-<tr class="even">
-<td>Извадка по удобство</td>
-<td>Клинични доброволци или отворена онлайн връзка</td>
-</tr>
-</tbody>
-</table>
-<p>Клиничната извадка описва участвалите ползватели. По определение пропуска непосещаващите и сама не оценява потребността в района. Размерът не премахва грешката при подбора.</p>
-</section>
-<section id="посочете-знаменателя-на-дела-на-отговорилите" class="level2">
-<h2 class="anchored" data-anchor-id="посочете-знаменателя-на-дела-на-отговорилите">Посочете знаменателя на дела на отговорилите</h2>
-<p>Всичките 200 избрани са допустими; 120 завършват, без частични и неизвестна допустимост. Дял на пълните отговори = 120/200 = 60%. От отговорилите 36 отлагат: 30% от отговорилите.</p>
-<p>Отчетете завършено, частично, отказ, неустановен контакт, недопустимост и неизвестна допустимост. Показателите на AAPOR третират категориите различно. Кликовете не дават знаменател от допустими лица.</p>
-<p>Делът на отговорилите сам не измерва грешката от неотговаряне. Сравнете налични характеристики и причини за неучастие.</p>
-</section>
-<section id="надеждност-и-валидност-отговарят-на-различни-въпроси" class="level2">
-<h2 class="anchored" data-anchor-id="надеждност-и-валидност-отговарят-на-различни-въпроси">Надеждност и валидност отговарят на различни въпроси</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Свойство</th>
-<th>Доказателства</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Съдържателна валидност</td>
-<td>Обхваща ли съдържанието желаното понятие за тези пациенти?</td>
-</tr>
-<tr class="even">
-<td>Конструктна валидност</td>
-<td>Подкрепят ли структурата и връзките тълкуването?</td>
-</tr>
-<tr class="odd">
-<td>Критериална валидност</td>
-<td>Съответствие с подходящ външен критерий, ако има</td>
-</tr>
-<tr class="even">
-<td>Надеждност</td>
-<td>Постоянство между въпроси, моменти или оценители</td>
-</tr>
-</tbody>
-</table>
-<p>Хората отговарят устойчиво за „достъпна помощ“, но разбират осигурително покритие, пътуване или доход. Надеждността сама не установява желания смисъл.</p>
-</section>
-<section id="α-на-кронбах-описва-вътрешна-съгласуваност" class="level2">
-<h2 class="anchored" data-anchor-id="α-на-кронбах-описва-вътрешна-съгласуваност">α на Кронбах описва вътрешна съгласуваност</h2>
-<p>α = k/(k − 1) × (1 − Σ дисперсии на въпросите / дисперсия на общия сбор). Използват се данни от извадка; α не се изчислява от отговорите на един човек.</p>
-<p>Четири въпроса: сбор дисперсии 4, дисперсия на общия сбор 10. α = (4/3) × (1 − 4/10) = 0,80.</p>
-<p>Алфа зависи от ковариация, брой въпроси и извадка. Не доказва валидност или едномерност. Повторяемостта може да я повиши; няма универсален праг за всяка цел.</p>
-</section>
-<section id="ограничавайте-грешката-на-всеки-етап" class="level2">
-<h2 class="anchored" data-anchor-id="ограничавайте-грешката-на-всеки-етап">Ограничавайте грешката на всеки етап</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Грешка</th>
-<th>Мярка</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Покритие и подбор</td>
-<td>Подходяща рамка; описание на пропуснатите</td>
-</tr>
-<tr class="even">
-<td>Неотговаряне</td>
-<td>Достъпни начини, напомняния, анализ на контактите</td>
-</tr>
-<tr class="odd">
-<td>Припомняне и желателност</td>
-<td>Конкретен период; уединение и неутралност</td>
-</tr>
-<tr class="even">
-<td>Обработка</td>
-<td>Кодировъчна книга, диапазони/преходи, проследими поправки</td>
-</tr>
-</tbody>
-</table>
-<p>Претеглянето адресира измерени различия при допускания. Не възстановява неизмерени преживявания и не поправя автоматично лош въпрос.</p>
-</section>
-<section id="структура-и-дълбочина-са-отделни-решения" class="level2">
-<h2 class="anchored" data-anchor-id="структура-и-дълбочина-са-отделни-решения">Структура и дълбочина са отделни решения</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Подход</th>
-<th>Провеждане</th>
-<th>Цел</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Структурирано</td>
-<td>Еднакви текст, ред и правила</td>
-<td>Съпоставими анкетни отговори</td>
-</tr>
-<tr class="even">
-<td>Полуструктурирано</td>
-<td>Тематичен план и гъвкави уточнения</td>
-<td>Пречки и неочаквани обяснения</td>
-</tr>
-<tr class="odd">
-<td>Дълбочинно</td>
-<td>Подробно изучаване на преживяването</td>
-<td>Смисъл и лична история</td>
-</tr>
-</tbody>
-</table>
-<p>Дълбочинното интервю може да е полуструктурирано. Целенасоченото разнообразие изследва различни преживявания; не оценява популационни проценти. Обяснете набирането, достатъчността на информацията и позицията на изследователя.</p>
-</section>
-<section id="уточнявайте-без-да-внушавате-отговора" class="level2">
-<h2 class="anchored" data-anchor-id="уточнявайте-без-да-внушавате-отговора">Уточнявайте, без да внушавате отговора</h2>
-<p>„Разкажете за последния път, когато обмисляхте посещение при дентален лекар.“ → „Какво стана след това?“ → „Какво улесни или затрудни решението?“ → „Може ли пример?“ → „Пропуснахме ли нещо важно?“</p>
-<p>„Защото лечението беше прекалено скъпо ли?“ предлага обяснение. Тон, професионален статус и одобрение променят отговорите. Използвайте неутрални уточнения, обучение и рефлексивни записки за изследването.</p>
-</section>
-<section id="фокус-групата-използва-взаимодействието-като-данни" class="level2">
-<h2 class="anchored" data-anchor-id="фокус-групата-използва-взаимодействието-като-данни">Фокус групата използва взаимодействието като данни</h2>
-<p>Модераторът изследва съгласие, оспорване и развитие на идеи. Малка целенасочено съставена група обсъжда профилактични послания. Записвайте взаимодействието и несъгласието, а не само крайните позиции.</p>
-<p>Доминиращи участници и лекуващ лекар потискат критиката. Разделете групите при значими властови разлики. Поискайте дискретност, но обяснете, че поверителността извън групата не е гарантирана.</p>
-<p>Честотата на мнение във фокус групата не е разпространение в населението.</p>
-</section>
-<section id="съгласието-за-участие-и-основанието-по-gdpr-са-различни" class="level2">
-<h2 class="anchored" data-anchor-id="съгласието-за-участие-и-основанието-по-gdpr-са-различни">Съгласието за участие и основанието по GDPR са различни</h2>
-<p>Обяснете цел, натоварване, запис, цитати, дискомфорт и оттегляне. Отказът не влияе на лечение или оценка. Осигурете приложимата етична и институционална оценка преди набирането. Тук използвайте измислени случаи.</p>
-<p>Определете основание по чл. 6; здравните данни изискват и условие по чл. 9. Научната цел не е общо изключение. Чл. 89 предвижда минимизиране и, когато е подходящо, псевдонимизация.</p>
-<p>Изричното съгласие може да е подходящо основание в контекста. Съгласието за участие само не решава всички изисквания за защита.</p>
-</section>
-<section id="кодът-не-прави-участника-анонимен" class="level2">
-<h2 class="anchored" data-anchor-id="кодът-не-прави-участника-анонимен">Кодът не прави участника анонимен</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Състояние</th>
-<th>Последица</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Анонимни</td>
-<td>Няма разумно вероятен начин за идентифициране, включително косвен</td>
-</tr>
-<tr class="even">
-<td>Псевдонимизирани</td>
-<td>Ключ или други средства позволяват идентифициране; остават лични данни</td>
-</tr>
-<tr class="odd">
-<td>Аудио/цитати</td>
-<td>Глас, редки събития и места идентифицират без име</td>
-</tr>
-</tbody>
-</table>
-<p>Събирайте необходимото; отделете контакти и ключ; ограничете достъпа, шифровайте и определете срокове. Обяснете границите на оттегляне след действителна анонимизация; не обещавайте индивидуално заличаване от неидентифицируеми данни.</p>
+<section id="видове-анкети-и-интервю" class="level2">
+<h2 class="anchored" data-anchor-id="видове-анкети-и-интервю">7. Видове анкети и интервю</h2>
+<p>Анкетата може да бъде пряка групова, пряка индивидуална, пощенска или онлайн, или косвена (анкетьорът попълва картата по сведения от различни източници). Интервюто е устно разпитване при пряка словесна комуникация. Според степента на стандартизация то е структурирано, полуструктурирано или неструктурирано (дълбочинно); според броя на лицата — индивидуално или групово (фокус група); според начина — лице в лице, по телефон или онлайн.</p>
+<p><strong>Дълбочинното интервю</strong> (Ченгелова) е минимално структурирано; технологията му има осем етапа, а броят на интервютата се определя от точката на насищане. Разговорът се записва с разрешение и се транскрибира. <strong>Фокус групата</strong> събира 8–12 участници за 1,5–2 часа с модератор, който не оценява мненията. Качествените методи дават теми и обяснения, а не дялове в населението.</p>
 </section>
 <section id="източници" class="level2">
 <h2 class="anchored" data-anchor-id="източници">Източници</h2>
 <ul>
-<li><a href="https://doi.org/10.1111/j.1600-0528.1997.tb00941.x">Slade GD (1997). OHIP-14 development and validation. DOI: 10.1111/j.1600-0528.1997.tb00941.x.</a></li>
-<li><a href="https://doi.org/10.1177/00220345690480041801">Corah NL (1969). Development of a dental anxiety scale. DOI: 10.1177/00220345690480041801.</a></li>
-<li><a href="https://doi.org/10.1186/1472-6831-9-20">Humphris GM et al.&nbsp;(2009). MDAS UK norms and psychometrics. DOI: 10.1186/1472-6831-9-20.</a></li>
-<li><a href="https://doi.org/10.1007/BF02310555">Cronbach LJ (1951). Coefficient alpha. DOI: 10.1007/BF02310555.</a></li>
-<li><a href="https://doi.org/10.5116/ijme.4dfb.8dfd">Tavakol M, Dennick R (2011). Making sense of alpha. DOI: 10.5116/ijme.4dfb.8dfd.</a></li>
-<li><a href="https://doi.org/10.1002/acr.20543">Hawker GA et al.&nbsp;(2011). Measures of adult pain. DOI: 10.1002/acr.20543.</a></li>
+<li>Катедра „Социална медицина и обществено здраве“, МУ – Пловдив. Социална медицина, теми 32–33.</li>
+<li>Салчев П. Социологически метод; Социология и медицина (лекционни презентации).</li>
+<li>Съйкова И., Чакалов Б. Методология и методика на социологическите изследвания. София: Наука и изкуство; 1977.</li>
+<li>Ченгелова Е. Интервюто в социалните науки. София; 2016.</li>
+<li>Атанасов А. и др. Емпиричното социологическо изследване на социалната действителност. София: Акад. изд. „Проф. М. Дринов“; 2004.</li>
+<li>Харалампиев К. Модели на представителни и на непредставителни извадки (учебен материал).</li>
+<li>Ангелова П., Славева К. Статистически методи в емпиричните социологически изследвания. Свищов; 2017.</li>
+<li>Abramson JH, Abramson ZH. Research Methods in Community Medicine. 6th ed.&nbsp;Wiley; 2008.</li>
+<li><a href="https://doi.org/10.1111/j.1600-0528.1997.tb00941.x">Slade GD (1997). OHIP-14. DOI: 10.1111/j.1600-0528.1997.tb00941.x.</a></li>
+<li><a href="https://doi.org/10.1186/1472-6831-9-20">Humphris GM et al.&nbsp;(2009). MDAS. DOI: 10.1186/1472-6831-9-20.</a></li>
 <li><a href="https://doi.org/10.1136/bmj.311.6999.251">Britten N (1995). Qualitative interviews. DOI: 10.1136/bmj.311.6999.251.</a></li>
 <li><a href="https://doi.org/10.1136/bmj.311.7000.299">Kitzinger J (1995). Focus groups. DOI: 10.1136/bmj.311.7000.299.</a></li>
-<li><a href="https://aapor.org/standards-and-ethics/best-practices/">AAPOR. Best Practices for Survey Research (official guidance; no DOI).</a></li>
-<li><a href="https://aapor.org/standards-and-ethics/standard-definitions/">AAPOR. Standard Definitions (dispositions and outcome rates; no DOI).</a></li>
-<li><a href="https://dentalanxiety.wp.st-andrews.ac.uk/frequently-asked-questions/">University of St Andrews. MDAS scoring and interpretation (official guidance; no DOI).</a></li>
-<li><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj">Regulation (EU) 2016/679 (GDPR), Arts 5, 6, 9, 13–14, 32, 89; no DOI.</a></li>
 </ul>
 
 
@@ -1497,129 +298,35 @@
 
 
 <p><a href="../2026-2027-classes/dental-13-en.pdf">PDF</a> · <a href="../15-minute-learning/dental-public-health-questionnaire-interview-bg.html">BG / EN</a> · <a href="../learning-tasks/dental-public-health-questionnaire-interview-en.html">Tasks</a></p>
-<p>Read before class, following the distinctions and worked examples. All numerical datasets and exercise quotations are hypothetical. This text prepares a 90-minute practical.</p>
-<section id="study-social-experience-alongside-clinical-disease" class="level2">
-<h2 class="anchored" data-anchor-id="study-social-experience-alongside-clinical-disease">Study social experience alongside clinical disease</h2>
-<p>Turn an access problem into measurable questions; construct and pilot a questionnaire; distinguish dental instruments and sampling errors; plan interviews; justify consent and data protection.</p>
-<p>90-minute practical: research logic, questionnaire design, measurement quality, interviews, ethical fieldwork and five group tasks.</p>
+<p>This text summarises the lecture. Terminology follows the department textbook (topics 32–33). The running example is a study of access to dental care among people aged 65 and over in Plovdiv; all numbers are for teaching.</p>
+<section id="the-sociological-approach-and-sources-of-information" class="level2">
+<h2 class="anchored" data-anchor-id="the-sociological-approach-and-sources-of-information">1. The sociological approach and sources of information</h2>
+<p>The use of sociological methods in social medicine to collect primary information is called an <strong>empirical sociological study (ESS)</strong>. Information comes from three sources: the person and his or her entourage (questioning — in writing through a questionnaire survey, or orally through an interview), the person’s behaviour (observation), and documents by and about the person (documentary method). By aim, an ESS may be descriptive, explanatory, prognostic or prescriptive.</p>
 </section>
-<section id="clinical-findings-do-not-explain-the-whole-experience" class="level2">
-<h2 class="anchored" data-anchor-id="clinical-findings-do-not-explain-the-whole-experience">Clinical findings do not explain the whole experience</h2>
-<p>Examination identifies untreated caries. A questionnaire asks about costs, perceived need and dental anxiety. An interview explores how a previous encounter shaped avoidance.</p>
-<p>Social roles, resources, norms, trust and organisation affect behaviour and use of services. Reported experience is an outcome in its own right. It does not replace a clinical diagnosis.</p>
+<section id="stages-of-an-ess" class="level2">
+<h2 class="anchored" data-anchor-id="stages-of-an-ess">2. Stages of an ESS</h2>
+<p>The department textbook and Salchev distinguish three stages: <strong>preparation</strong>, <strong>conduct</strong> (fieldwork) and <strong>processing and analysis</strong>, which includes interpretation and publication. Saykova and Chakalov (1977) add a fourth stage — summarising the results and main conclusions.</p>
+<p>Preparation is the largest. It includes:</p>
+<ul>
+<li><strong>the problem</strong> — what is not known and why it matters; checking available information;</li>
+<li><strong>topic, object, subject</strong> — the object is the set of homogeneous cases (people aged 65+ in the city), the subject the aspects of the object to be studied (use, unmet need, barriers);</li>
+<li><strong>aim and tasks</strong> — the aim is the desired result; tasks break it down into verifiable steps;</li>
+<li><strong>hypotheses</strong> — descriptive (“at least one third delayed treatment”), explanatory (“delay is more frequent with low income”) and about trends;</li>
+<li><strong>population, unit of observation, respondent</strong>;</li>
+<li><strong>operationalisation</strong> — the concept is broken into dimensions, each dimension shows itself through observable indicators, and indicators have categories. In the questionnaire an indicator becomes a question, and its categories the answer options;</li>
+<li><strong>the study programme</strong> and its dossier: rationale, programme, questionnaires, method of registration, data-processing plan, sampling method, organisational plan, fieldwork instructions;</li>
+<li><strong>the organisational plan</strong> — who, when, where and with what; budget; selection and training of interviewers;</li>
+<li><strong>the pilot (trial) study</strong> — a “micro-study” on a minimal sample or an ordinary variant with 50–100 persons; it tests the questionnaire, skips, timing and comprehension.</li>
+</ul>
+<p>In <strong>processing</strong>, forms are checked logically, coded with a codebook and entered. A contradiction between two facts (age 25 and year of birth 1897) is not corrected arbitrarily: it is better to treat the answer as “not shown”. A contradiction between opinions is not corrected but analysed.</p>
 </section>
-<section id="collection-method-and-study-design-are-different" class="level2">
-<h2 class="anchored" data-anchor-id="collection-method-and-study-design-are-different">Collection method and study design are different</h2>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>Level</th>
-<th>Example</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Question</td>
-<td>Who postponed needed dental care because of cost?</td>
-</tr>
-<tr class="even">
-<td>Design</td>
-<td>A cross-sectional population survey</td>
-</tr>
-<tr class="odd">
-<td>Method</td>
-<td>Self-completed questionnaire or interview</td>
-</tr>
-<tr class="even">
-<td>Instrument</td>
-<td>Items, response options, recall and scoring rules</td>
-</tr>
-</tbody>
-</table>
-<p>A cohort or a case–control study can also use interviews. A survey can collect both numbers and free text.</p>
+<section id="sampling" class="level2">
+<h2 class="anchored" data-anchor-id="sampling">3. Sampling</h2>
+<p>A sample is representative only under three conditions (Haralampiev): <strong>a precisely defined population</strong> with an exhaustive list, <strong>random selection</strong>, and <strong>no substitution</strong> of persons who cannot be found. Size does not determine representativeness but precision. For a proportion with unknown p = 0.5, a ±5-point error and 95% confidence, 385 persons are needed; for a population of 2,000 (without replacement), 323; with 70% expected response, 462 are invited.</p>
+<p>Probability models are simple random, systematic, stratified and cluster sampling; in practice they are combined. Quota and typological samples, self-selected respondents (e.g.&nbsp;questionnaires in a waiting room) and snowball samples are non-representative. Postal and online surveys are modes of administration; with low response they carry a risk of bias. Low response may also distort results: if 120 of 200 selected persons respond and 36 of them delayed treatment, the proportion among respondents is 30%, but among all 200 it may lie between 18% and 58%.</p>
 </section>
-<section id="define-the-construct-before-writing-items" class="level2">
-<h2 class="anchored" data-anchor-id="define-the-construct-before-writing-items">Define the construct before writing items</h2>
-<p>Target: adult residents of a defined district. Construct: unmet perceived need due to cost in the past 12 months. Ask whether care was needed; whether it was delayed or forgone; then ask the reasons.</p>
-<p>Non-attendance is not necessarily unmet need. Difficulty paying is not income. Fear is not pain. Define person, household or visit as the unit before choosing a denominator.</p>
-</section>
-<section id="choose-a-mode-that-reaches-the-population" class="level2">
-<h2 class="anchored" data-anchor-id="choose-a-mode-that-reaches-the-population">Choose a mode that reaches the population</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Mode</th>
-<th>Strength</th>
-<th>Risk</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Self-completed paper/web</td>
-<td>Privacy; consistent presentation</td>
-<td>Literacy and digital exclusion</td>
-</tr>
-<tr class="even">
-<td>Interviewer-administered</td>
-<td>Accessible delivery and clarification</td>
-<td>Interviewer influence; less privacy</td>
-</tr>
-<tr class="odd">
-<td>Mixed mode</td>
-<td>May improve coverage</td>
-<td>Mode effects require assessment</td>
-</tr>
-</tbody>
-</table>
-<p>The questionnaire method commonly emphasises self-completion; a structured interview may administer the same instrument. Record mode and language. A web link alone does not define probability sampling.</p>
-</section>
-<section id="match-question-type-to-purpose" class="level2">
-<h2 class="anchored" data-anchor-id="match-question-type-to-purpose">Match question type to purpose</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Type</th>
-<th>Example</th>
-<th>Analysis</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Closed, one answer</td>
-<td>Time since last dental visit</td>
-<td>Non-overlapping categories</td>
-</tr>
-<tr class="even">
-<td>Multiple answers</td>
-<td>Reasons: cost, time, fear, other</td>
-<td>Totals may exceed 100%</td>
-</tr>
-<tr class="odd">
-<td>Open</td>
-<td>Describe the main obstacle</td>
-<td>Systematic coding of meaning</td>
-</tr>
-<tr class="even">
-<td>Filter</td>
-<td>Was care needed? If no, skip delay items</td>
-<td>Not applicable differs from missing</td>
-</tr>
-</tbody>
-</table>
-<p>Factual items, attitudes and reported experiences measure different things.</p>
-</section>
-<section id="remove-wording-errors-before-fieldwork" class="level2">
-<h2 class="anchored" data-anchor-id="remove-wording-errors-before-fieldwork">Remove wording errors before fieldwork</h2>
+<section id="classification-of-questions" class="level2">
+<h2 class="anchored" data-anchor-id="classification-of-questions">4. Classification of questions</h2>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 50%">
@@ -1627,338 +334,65 @@
 </colgroup>
 <thead>
 <tr class="header">
-<th>Problem</th>
-<th>Repair</th>
+<th>Criterion</th>
+<th>Types</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>“Do you brush and floss regularly?”</td>
-<td>Separate actions; specify frequency</td>
+<td>By content</td>
+<td>facts, behaviour, knowledge, opinions and assessments, attitudes, motives, intentions</td>
 </tr>
 <tr class="even">
-<td>“Why do you neglect your teeth?”</td>
-<td>Ask neutrally about barriers and behaviour</td>
+<td>By form of answer</td>
+<td>open, closed, semi-closed</td>
 </tr>
 <tr class="odd">
-<td>“Is our excellent clinic affordable?”</td>
-<td>Remove praise; ask about costs directly</td>
+<td>By answer scale</td>
+<td>dichotomous, single answer, more than one answer, ranking, Likert, VAS, semantic differential, table (matrix)</td>
 </tr>
 <tr class="even">
-<td>“How often have you ever had pain?”</td>
-<td>Use a bounded, meaningful recall period</td>
+<td>By place and function</td>
+<td>introductory (contact), filter, main, control, identification (background)</td>
+</tr>
+<tr class="odd">
+<td>By wording</td>
+<td>ordinary direct and indirect, illustrated, case, dialogue, associative</td>
 </tr>
 </tbody>
 </table>
-<p>Avoid overlapping age bands, assumed visits and double negatives. Include “do not know” or “prefer not to answer” where justified, separately from “no”.</p>
+<p>Closed questions are easy to process but hard to construct. Open questions give in-depth answers and are used for new phenomena; after the pilot they may be “closed”. A semi-closed question makes sense only if “other” answers are processed. A Likert scale has 5 or 7 points with a midpoint or 4 points forced; separately, the textbook lists a 2-point alternative (yes/no) scale. A visual analogue scale is a 100 mm line; choosing a number 0–10 is a numerical rating scale. Table questions save space but lead to mechanical answering.</p>
+<p><strong>Control questions</strong> check reliability and are placed several questions away from the one they control. A “trap question” asks about a non-existent object and is used sparingly.</p>
 </section>
-<section id="build-a-route-and-a-codebook" class="level2">
-<h2 class="anchored" data-anchor-id="build-a-route-and-a-codebook">Build a route and a codebook</h2>
-<p>Information and voluntary agreement → eligibility → simple experience questions → topic blocks → sensitive background → thanks and contact. Use explicit skip instructions and consistent recall within each block.</p>
-<p>Define each variable, wording, codes and denominator. Distinguish selected, not selected, not asked and no answer. Test routing and preserve the version and history of changes.</p>
+<section id="wording-the-questions" class="level2">
+<h2 class="anchored" data-anchor-id="wording-the-questions">5. Wording the questions</h2>
+<p>An answer is formed in three steps — decoding the words, interpreting the meaning and encoding into the chosen option; errors can occur at each step. Typical errors are double-barrelled questions, leading wording, presumption, negation and double negation, jargon, memory burden, vague periods, overlapping or non-exhaustive categories and socially desirable answers. Chengelova summarises the “golden rules”: short, clear, in the respondent’s language, no suggestion, one question at a time, exhaustively closed, always tested before fieldwork.</p>
 </section>
-<section id="a-likert-item-is-ordinal-a-scale-needs-evidence" class="level2">
-<h2 class="anchored" data-anchor-id="a-likert-item-is-ordinal-a-scale-needs-evidence">A Likert item is ordinal; a scale needs evidence</h2>
-<p>“I can arrange a dental appointment when I need one.” Strongly disagree; disagree; neither; agree; strongly agree. This is a Likert-type item, not a validated access scale.</p>
-<p>Ordered categories do not guarantee equal distances. Report single-item category distributions. Summing related items needs evidence for the intended construct, item direction and a scoring protocol. Do not sum unrelated questions.</p>
-<p>Reverse scoring follows the instrument. “Not applicable” is not a neutral midpoint.</p>
+<section id="constructing-the-questionnaire" class="level2">
+<h2 class="anchored" data-anchor-id="constructing-the-questionnaire">6. Constructing the questionnaire</h2>
+<p>The structure is: title part (institution, type and topic, number, date), address to the respondent (aim, how the person was chosen, how information will be used, anonymity, thanks), instructions, introductory part, main part in thematic blocks, background section and closing thanks. Questions run from easy to difficult on the funnel principle; personal questions come at the end. Guides for length are 30–40 minutes for self-completion and up to 1 hour for an interview; Saykova and Chakalov recommend no more than 30–35 questions. Names and addresses are not written on the form.</p>
+<p>The <strong>codebook</strong> is prepared before fieldwork: variable name, exact wording, codes, codes for “not applicable” and “no answer”. Reliability (test–retest, internal consistency, inter-rater agreement) and validity (content, criterion, construct) are assessed separately. Established instruments such as OHIP-14 and MDAS are used in an approved version; a free translation is not a validated instrument. Participation is voluntary and really anonymous; health data are a special category under GDPR, and pseudonymisation is not anonymisation.</p>
 </section>
-<section id="define-the-anchors-and-period-of-a-vas" class="level2">
-<h2 class="anchored" data-anchor-id="define-the-anchors-and-period-of-a-vas">Define the anchors and period of a VAS</h2>
-<p>A 100 mm line runs from “no pain” to “worst imaginable pain”. Mark pain now and measure the distance from the no-pain end. A mark at 37 mm gives a score of 37 mm on the 100 mm scale.</p>
-<p>A choice among integers 0–10 is a numerical rating scale, not a continuous-line visual analogue scale. Digital resizing, vision and motor limitations can affect administration. “Now” and “worst in the past week” are different outcomes.</p>
-</section>
-<section id="ohip-14-measures-oral-health-related-impact" class="level2">
-<h2 class="anchored" data-anchor-id="ohip-14-measures-oral-health-related-impact">OHIP-14 measures oral health-related impact</h2>
-<p>The Oral Health Impact Profile short form has 14 items spanning seven conceptual domains of oral health-related quality of life. Conventional additive scoring uses 0–4 per item, total 0–56; higher scores indicate more frequent negative impacts.</p>
-<p>This is not a count of decayed teeth. Clinical disease and perceived impact can differ. The original validation involved older Australian adults; validity is not automatically transferable.</p>
-<p>Preserve validated language, items, anchors, recall period and missing-item rules. An informal translation is not a validated Bulgarian OHIP-14.</p>
-</section>
-<section id="das-and-mdas-have-different-ranges" class="level2">
-<h2 class="anchored" data-anchor-id="das-and-mdas-have-different-ranges">DAS and MDAS have different ranges</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Instrument</th>
-<th>Scoring</th>
-<th>Meaning</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Corah DAS</td>
-<td>4 items × 1–5; total 4–20</td>
-<td>Earlier dental anxiety instrument</td>
-</tr>
-<tr class="even">
-<td>MDAS</td>
-<td>5 items × 1–5; total 5–25</td>
-<td>Includes injection anxiety</td>
-</tr>
-<tr class="odd">
-<td>MDAS ≥ 19</td>
-<td>Common high-anxiety flag</td>
-<td>Not a diagnosis of phobia</td>
-</tr>
-</tbody>
-</table>
-<p>The same number has different meaning on different scales. A total does not prove a single latent dimension. Examine evidence for the population, purpose and language.</p>
-</section>
-<section id="do-not-invent-missing-item-responses" class="level2">
-<h2 class="anchored" data-anchor-id="do-not-invent-missing-item-responses">Do not invent missing item responses</h2>
-<p>MDAS: 3, 4, 4, 3, 5 → 19/25, a common high-anxiety flag. Separate OHIP-14 vector: 0, 1, 2, 0, 1, 0, 2, 1, 0, 1, 0, 0, 1, 1 → 10/56.</p>
-<p>A skipped MDAS response is not “not anxious”; an omitted OHIP response is not “never”. Prespecify the selected version’s missing-data procedure and report how many totals were scorable.</p>
-</section>
-<section id="cognitive-testing-and-a-field-pilot-answer-different-questions" class="level2">
-<h2 class="anchored" data-anchor-id="cognitive-testing-and-a-field-pilot-answer-different-questions">Cognitive testing and a field pilot answer different questions</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Stage</th>
-<th>What it tests</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Language adaptation</td>
-<td>Conceptual equivalence; expert and patient review</td>
-</tr>
-<tr class="even">
-<td>Cognitive interview</td>
-<td>Comprehension, recall and choice of answer</td>
-</tr>
-<tr class="odd">
-<td>Field pilot</td>
-<td>Recruitment, burden, routing and missingness</td>
-</tr>
-<tr class="even">
-<td>Version freeze</td>
-<td>Document revisions before the main study</td>
-</tr>
-</tbody>
-</table>
-<p>A pilot tests feasibility. A small convenient pilot alone does not validate a scale. Recheck after changing wording or administration.</p>
-</section>
-<section id="the-frame-determines-who-can-be-reached" class="level2">
-<h2 class="anchored" data-anchor-id="the-frame-determines-who-can-be-reached">The frame determines who can be reached</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Decision</th>
-<th>Access-survey example</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Target population</td>
-<td>Adult residents, including non-attenders</td>
-</tr>
-<tr class="even">
-<td>Frame</td>
-<td>Appropriate address/person list with lawful access</td>
-</tr>
-<tr class="odd">
-<td>Probability sample</td>
-<td>Known non-zero selection probabilities; strata/clusters possible</td>
-</tr>
-<tr class="even">
-<td>Convenience sample</td>
-<td>Clinic volunteers or open social-media link</td>
-</tr>
-</tbody>
-</table>
-<p>A clinic sample describes participating users. It excludes non-attenders by construction and cannot alone estimate district-wide unmet need. Sample size does not remove selection bias.</p>
-</section>
-<section id="state-the-response-rate-denominator" class="level2">
-<h2 class="anchored" data-anchor-id="state-the-response-rate-denominator">State the response-rate denominator</h2>
-<p>All 200 selected people are confirmed eligible; 120 complete, with no partial interviews or unknown eligibility. Complete response rate = 120/200 = 60%. Of respondents, 36 report delay: 30% of respondents.</p>
-<p>Report completed, partial, refusal, non-contact, ineligible and unknown eligibility. Formal AAPOR rates differ in their treatment of these categories. Link clicks are not an eligible-person denominator.</p>
-<p>Response rate alone does not measure nonresponse bias. Compare available characteristics and reasons for nonparticipation.</p>
-</section>
-<section id="reliability-and-validity-answer-different-questions" class="level2">
-<h2 class="anchored" data-anchor-id="reliability-and-validity-answer-different-questions">Reliability and validity answer different questions</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Property</th>
-<th>Evidence</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Content validity</td>
-<td>Does content cover the intended construct for these patients?</td>
-</tr>
-<tr class="even">
-<td>Construct validity</td>
-<td>Do structure and relationships support the interpretation?</td>
-</tr>
-<tr class="odd">
-<td>Criterion validity</td>
-<td>Agreement with a suitable reference, where one exists</td>
-</tr>
-<tr class="even">
-<td>Reliability</td>
-<td>Consistency across items, occasions or raters</td>
-</tr>
-</tbody>
-</table>
-<p>People may answer “affordable care” consistently but interpret it as insurance cover, travel cost or income. Reliability alone does not establish the intended meaning.</p>
-</section>
-<section id="cronbachs-α-describes-internal-consistency" class="level2">
-<h2 class="anchored" data-anchor-id="cronbachs-α-describes-internal-consistency">Cronbach’s α describes internal consistency</h2>
-<p>α = k/(k − 1) × (1 − Σ item variances / variance of the summed score). Use item data from a sample; α cannot be calculated from one person’s answers.</p>
-<p>Four items: sum of item variances 4, variance of total 10. α = (4/3) × (1 − 4/10) = 0.80.</p>
-<p>Alpha depends on covariance, item count and sample. It does not prove validity or unidimensionality. Redundancy can inflate it; there is no universal pass threshold for every use.</p>
-</section>
-<section id="reduce-error-at-each-stage" class="level2">
-<h2 class="anchored" data-anchor-id="reduce-error-at-each-stage">Reduce error at each stage</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Error</th>
-<th>Response</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Coverage and selection</td>
-<td>Appropriate frame; document omissions</td>
-</tr>
-<tr class="even">
-<td>Nonresponse</td>
-<td>Accessible modes, reminders, disposition analysis</td>
-</tr>
-<tr class="odd">
-<td>Recall and desirability</td>
-<td>Specific periods; private neutral administration</td>
-</tr>
-<tr class="even">
-<td>Processing</td>
-<td>Codebook, range/skip checks, versioned corrections</td>
-</tr>
-</tbody>
-</table>
-<p>Weighting addresses measured differences under assumptions. It cannot recreate unmeasured experience or automatically repair a poor question.</p>
-</section>
-<section id="interview-structure-and-depth-are-separate-choices" class="level2">
-<h2 class="anchored" data-anchor-id="interview-structure-and-depth-are-separate-choices">Interview structure and depth are separate choices</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Approach</th>
-<th>Procedure</th>
-<th>Purpose</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Structured</td>
-<td>Same wording, order and response rules</td>
-<td>Comparable survey answers</td>
-</tr>
-<tr class="even">
-<td>Semi-structured</td>
-<td>Topic guide with flexible probes</td>
-<td>Barriers and unexpected explanations</td>
-</tr>
-<tr class="odd">
-<td>In-depth</td>
-<td>Detailed exploration of experience</td>
-<td>Meaning and personal trajectories</td>
-</tr>
-</tbody>
-</table>
-<p>In-depth interviews may be semi-structured. Purposive variation explores contrasting experience; it does not estimate population percentages. Explain recruitment, information adequacy and the researcher’s position.</p>
-</section>
-<section id="probe-without-supplying-the-answer" class="level2">
-<h2 class="anchored" data-anchor-id="probe-without-supplying-the-answer">Probe without supplying the answer</h2>
-<p>“Tell me about the last time you considered visiting a dentist.” → “What happened next?” → “What made it easier or harder?” → “Could you give an example?” → “Have we missed anything important?”</p>
-<p>“Was it because treatment was too expensive?” supplies an explanation. Tone, professional status and approval can alter answers. Use neutral probes, training and reflexive records of the research process.</p>
-</section>
-<section id="a-focus-group-uses-interaction-as-data" class="level2">
-<h2 class="anchored" data-anchor-id="a-focus-group-uses-interaction-as-data">A focus group uses interaction as data</h2>
-<p>A moderator explores how participants agree, challenge and develop ideas. A small purposively composed group might discuss prevention messages. Record interaction and dissent, not only final statements.</p>
-<p>Dominant voices and a treating dentist can silence criticism. Separate groups where power matters. Ask participants to respect privacy, but explain that confidentiality outside the group cannot be guaranteed.</p>
-<p>Frequency of a view in a focus group is not population prevalence.</p>
-</section>
-<section id="participation-consent-and-gdpr-basis-are-distinct" class="level2">
-<h2 class="anchored" data-anchor-id="participation-consent-and-gdpr-basis-are-distinct">Participation consent and GDPR basis are distinct</h2>
-<p>Explain purpose, burden, recording, quotations, discomfort and withdrawal. Refusal must not affect care or grades. Obtain appropriate ethics and institutional review before recruitment. Use fictional cases in this practical.</p>
-<p>Establish an Article 6 lawful basis; health data also require an Article 9 condition. Research is not a blanket exemption. Article 89 safeguards include minimisation and, where suitable, pseudonymisation.</p>
-<p>Explicit consent may be a suitable basis in context. Participation consent alone does not settle every data-protection requirement.</p>
-</section>
-<section id="a-code-does-not-make-someone-anonymous" class="level2">
-<h2 class="anchored" data-anchor-id="a-code-does-not-make-someone-anonymous">A code does not make someone anonymous</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>State</th>
-<th>Implication</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Anonymous</td>
-<td>No reasonably likely means of identification, including indirect clues</td>
-</tr>
-<tr class="even">
-<td>Pseudonymous</td>
-<td>A key or other means can re-identify; still personal data</td>
-</tr>
-<tr class="odd">
-<td>Audio/quotations</td>
-<td>Voice, rare events and places may identify without names</td>
-</tr>
-</tbody>
-</table>
-<p>Collect only necessary data; separate contacts and keys; restrict access, encrypt and set retention/deletion rules. Explain withdrawal limits after genuine anonymisation; do not promise individual removal from unidentifiable data.</p>
+<section id="types-of-survey-and-the-interview" class="level2">
+<h2 class="anchored" data-anchor-id="types-of-survey-and-the-interview">7. Types of survey and the interview</h2>
+<p>A survey may be direct group, direct individual, postal or online, or indirect (the interviewer completes the form from various sources). An interview is oral questioning in direct verbal communication. By degree of standardisation it is structured, semi-structured or unstructured (in-depth); by number of persons individual or group (focus group); by mode face to face, by telephone or online.</p>
+<p>The <strong>in-depth interview</strong> (Chengelova) is minimally structured; its technology has eight stages, and the number of interviews is set by the saturation point. The conversation is recorded with permission and transcribed. A <strong>focus group</strong> brings together 8–12 participants for 1.5–2 hours with a moderator who does not judge opinions. Qualitative methods give themes and explanations, not population proportions.</p>
 </section>
 <section id="sources" class="level2">
 <h2 class="anchored" data-anchor-id="sources">Sources</h2>
 <ul>
-<li><a href="https://doi.org/10.1111/j.1600-0528.1997.tb00941.x">Slade GD (1997). OHIP-14 development and validation. DOI: 10.1111/j.1600-0528.1997.tb00941.x.</a></li>
-<li><a href="https://doi.org/10.1177/00220345690480041801">Corah NL (1969). Development of a dental anxiety scale. DOI: 10.1177/00220345690480041801.</a></li>
-<li><a href="https://doi.org/10.1186/1472-6831-9-20">Humphris GM et al.&nbsp;(2009). MDAS UK norms and psychometrics. DOI: 10.1186/1472-6831-9-20.</a></li>
-<li><a href="https://doi.org/10.1007/BF02310555">Cronbach LJ (1951). Coefficient alpha. DOI: 10.1007/BF02310555.</a></li>
-<li><a href="https://doi.org/10.5116/ijme.4dfb.8dfd">Tavakol M, Dennick R (2011). Making sense of alpha. DOI: 10.5116/ijme.4dfb.8dfd.</a></li>
-<li><a href="https://doi.org/10.1002/acr.20543">Hawker GA et al.&nbsp;(2011). Measures of adult pain. DOI: 10.1002/acr.20543.</a></li>
+<li>Department of Social Medicine and Public Health, Medical University of Plovdiv. Social Medicine, topics 32–33.</li>
+<li>Salchev P. Sociological method; Sociology and medicine (lecture slides). In Bulgarian.</li>
+<li>Saykova I., Chakalov B. Methodology and methods of sociological research. Sofia: Nauka i izkustvo; 1977. In Bulgarian.</li>
+<li>Chengelova E. The interview in the social sciences. Sofia; 2016. In Bulgarian.</li>
+<li>Atanasov A. et al.&nbsp;The empirical sociological study of social reality. Sofia: Prof.&nbsp;M. Drinov Academic Publishing; 2004. In Bulgarian.</li>
+<li>Haralampiev K. Models of representative and non-representative samples (teaching material). In Bulgarian.</li>
+<li>Angelova P., Slaveva K. Statistical methods in empirical sociological research. Svishtov; 2017. In Bulgarian.</li>
+<li>Abramson JH, Abramson ZH. Research Methods in Community Medicine. 6th ed.&nbsp;Wiley; 2008.</li>
+<li><a href="https://doi.org/10.1111/j.1600-0528.1997.tb00941.x">Slade GD (1997). OHIP-14. DOI: 10.1111/j.1600-0528.1997.tb00941.x.</a></li>
+<li><a href="https://doi.org/10.1186/1472-6831-9-20">Humphris GM et al.&nbsp;(2009). MDAS. DOI: 10.1186/1472-6831-9-20.</a></li>
 <li><a href="https://doi.org/10.1136/bmj.311.6999.251">Britten N (1995). Qualitative interviews. DOI: 10.1136/bmj.311.6999.251.</a></li>
 <li><a href="https://doi.org/10.1136/bmj.311.7000.299">Kitzinger J (1995). Focus groups. DOI: 10.1136/bmj.311.7000.299.</a></li>
-<li><a href="https://aapor.org/standards-and-ethics/best-practices/">AAPOR. Best Practices for Survey Research (official guidance; no DOI).</a></li>
-<li><a href="https://aapor.org/standards-and-ethics/standard-definitions/">AAPOR. Standard Definitions (dispositions and outcome rates; no DOI).</a></li>
-<li><a href="https://dentalanxiety.wp.st-andrews.ac.uk/frequently-asked-questions/">University of St Andrews. MDAS scoring and interpretation (official guidance; no DOI).</a></li>
-<li><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj">Regulation (EU) 2016/679 (GDPR), Arts 5, 6, 9, 13–14, 32, 89; no DOI.</a></li>
 </ul>
 
 

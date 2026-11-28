@@ -1,75 +1,100 @@
 ---
-title: "14. Observation and documentary methods — Group tasks"
+title: "14. Observation and documentary methods — Tasks"
 author: "Kostadin Kostadinov"
 date: 2026-11-28
 lang: en
-description: "Observation and documentary methods"
+description: "Observation chart, inter-observer agreement, assessing documents, content analysis, triangulation"
 categories: [English, Dental Public Health, "Dental Medicine", "2026/2027", Sociological methods]
 ---
 
 [PDF](../2026-2027-classes/dental-14-en.pdf) · [BG / EN](dental-public-health-observation-documentary-bg.qmd) · [Reading](../15-minute-learning/dental-public-health-observation-documentary-en.qmd)
 
-Work in groups of three or four. These five tasks form a 20-minute workshop within the practical, followed by 5 minutes of shared feedback. Compare reasoning before opening each answer. All cases, quotations and numbers are hypothetical.
+These tasks are for self-study and for discussion in class. Try to answer before opening the model answer. All cases and numbers are for teaching.
 
-## Task 1. Design an observation protocol
+## Task 1. Type and role in observation
 
-Plan overt non-participant observation of checks of understanding. Define unit, eligibility, event rule, four codes, sampling and a measure to examine reactivity.
+Identify the type of observation (according to the department textbook) and the observer's role in the three situations, and name one ethical problem: (a) a dental student keeps a diary of fellow students' behaviour in the group without telling them; (b) a researcher in a white coat, introduced to patients, marks their questions on a chart during the check-up; (c) a researcher in the waiting room records waiting times without talking to anyone.
 
 ::: {.callout-note collapse="true" title="Model answer"}
 
-Use one whole eligible consultation. Count an explicit request to explain the agreed home-care plan in the patient’s own words once per encounter. Codes: yes; no after full observation; not observable; not applicable. Sample varied sessions/providers, record refusals, repeat after familiarisation and examine time patterns without claiming reactivity is eliminated. Obtain appropriate consent and permission.
+(a) Internal covert observation — **complete participant**; natural conditions, unstructured, with a diary. Ethical problem: no consent and a risk of misusing information about colleagues; acceptable only with ethics committee approval and subsequent debriefing.
+
+(b) External overt observation — **observer as participant**; structured, with a chart. Problem: reactivity (patients and dentist behave differently) and the need for informed consent from patients and the dentist.
+
+(c) External covert (or unobtrusive) observation — **complete observer**; structured, event or time sampling. Problem: minimal if no identifying data are recorded; permission from management is needed.
 
 :::
 
-## Task 2. Check observer agreement
+## Task 2. Observation chart
 
-In 20 encounters: both observers yes 6, both no 10, disagreement 4 (2 each way). Calculate observed and expected agreement and kappa. Does agreement prove validity?
+Construct a chart for observing "explaining the treatment plan" at a first dental examination. Give the title part, 5–6 categories with operational definitions and the method of recording.
 
 ::: {.callout-note collapse="true" title="Model answer"}
 
-Observed agreement 16/20 = 0.80. Both margins are yes 8/20, no 12/20. Expected agreement = 0.4² + 0.6² = 0.52. Kappa = 0.28/0.48 = 0.5833 ≈ 0.58. Shared misinterpretation creates agreement without validity. Inspect rules and disagreements; category prevalence affects kappa.
+**Title part:** chart no., observer code, date, start and end time, type of practice (no names), role (overt, non-participant).
+
+**Categories (yes / no):**
+
+1. *Names the diagnosis in plain language* — uses at least one word without medical jargon or explains the jargon.
+2. *Presents at least two treatment options* — names two possibilities (e.g. filling and extraction).
+3. *States or discusses the cost* — cost is mentioned before treatment starts.
+4. *Shows a model, photograph or radiograph* — a visual aid, not only oral explanation.
+5. *Checks understanding (teach-back)* — asks the patient to explain in their own words or to demonstrate the instruction; "Did you understand?" does not count.
+6. *The patient asks at least one question.*
+7. *Duration of the explanation* — in minutes (a metric indicator).
+
+**Recording:** ticks during the examination; brief description (no interpretation) in a "note" column; interpretations separately after the visit. Pilot with two observers on 10 examinations before the main observation.
 
 :::
 
-## Task 3. Audit records and activity
+## Task 3. Inter-observer agreement
 
-100 records: advice documented 70, explicitly absent 10, silent 20. Report documentation. Separately A and B have 1,200/10,000 and 900/5,000 procedures/residents. Compare activity. Why is neither a disease prevalence estimate?
+Two observers independently mark the category "checks understanding" in 40 examinations: both "yes" — 10; A "yes", B "no" — 4; A "no", B "yes" — 6; both "no" — 20. Calculate percentage agreement and Cohen's κ. What would you do about the discrepancies?
 
 ::: {.callout-note collapse="true" title="Model answer"}
 
-Documentation 70%; 87.5% of 80 explicit records state advice, a restricted denominator. Silence does not prove no advice; entries may also be wrong. Activity 120 versus 180 procedures per 1,000 residents; B/A = 1.5. Procedures are not unique people or new cases. Coverage, residence, age and financing can differ. Neither source is a population disease examination.
+Observed agreement: (10 + 20)/40 = 0.75. A marks "yes" in 14/40 = 0.35; B in 16/40 = 0.40. Expected: 0.35 × 0.40 + 0.65 × 0.60 = 0.14 + 0.39 = 0.53. κ = (0.75 − 0.53)/(1 − 0.53) = 0.22/0.47 ≈ 0.47 — moderate agreement.
+
+Discrepancies are discussed case by case; the definition is refined (e.g. whether the question "Did you understand?" counts — better not, because a "yes" does not check understanding); observers are retrained and agreement is checked on new examinations. Agreement does not prove validity.
 
 :::
 
-## Task 4. Code a document corpus
+## Task 4. Assessing documents and the denominator
 
-20 leaflets: fees 8, fear 5, both 3. Define codes; calculate proportions and either category. How would you code “I feared the injection and could not pay”? What is the inference unit?
+You want to study how often dentists give advice on fluoride toothpaste to children. You have: (a) the outpatient records of 3 practices for 2026; (b) the NHIF annual report for the region; (c) 25 complaints from parents. Assess each source for authenticity, credibility, representativeness and meaning. In 200 outpatient records advice is recorded in 90, explicitly recorded as not given in 20, and 90 are silent. What can you conclude?
 
 ::: {.callout-note collapse="true" title="Model answer"}
 
-Define explicit cost and fear content, allow multiple codes, report per leaflet. Fees 40%; fear 25%; both 15%; either 50%. The invented quotation receives both codes if it meets definitions; preserve context. These are leaflet proportions, not patient barriers. Track versions, duplicates, disagreements and codebook revisions.
+(a) **Outpatient records:** authentic; credible for reported procedures, but advice is often not recorded; representative only of the three practices; meaning depends on whether there is a field for advice. (b) **NHIF report:** authentic and official, but reflects reimbursed activity, not advice; it lacks the needed indicator — unsuitable. (c) **Complaints:** spontaneous documents by dissatisfied parents; not representative and give no frequency; useful for themes.
+
+Documentation: 90/200 = 45%. Among 110 explicit records, advice appears in 90/110 ≈ 81.8%. The actual frequency is unknown: 90 records are silent and advice may have been given without being recorded. The conclusion concerns documentation, not practice; observation or a parent survey is needed (triangulation).
 
 :::
 
-## Task 5. Integrate rather than average
+## Task 5. Content analysis
 
-Records often document advice, patients report rushed communication, and observation seldom shows checks of understanding. Build a joint display, two explanations and a next step. Identify conditions before record linkage.
+You plan to analyse 60 social media videos on tooth whitening. Define the units of analysis, 4 variables with codes and how reliability will be checked. If 9 of 24 videos by lay persons and 3 of 36 videos by dentists contain inaccurate advice, what do the data show and what do they not show?
 
 ::: {.callout-note collapse="true" title="Model answer"}
 
-Display source, unit/time, finding, explanation and next check. Giving instructions and checking understanding differ; documentation and recall may also differ. Align encounters and definitions, investigate contradictory cases and interview contrasting experiences. Do not average percentages and themes. Before linkage obtain institutional/ethics permissions, Article 6 basis and applicable Article 9 condition, minimal fields, protected key and retention rules.
+**Units:** sampling — one video; recording — a statement (advice) in the video; context — the whole video; enumeration — presence/absence and duration in seconds.
+
+**Variables:** V1 author (dentist; clinic; brand; lay person); V2 type of whitening (professional; at-home product; "natural" methods); V3 accuracy (consistent with recommendations; partly; contradicts; no advice); V4 warning about risks (yes; no). A coding manual with examples and borderline cases.
+
+**Aggregation rule:** V3 = "contradicts" if the video contains at least one contradictory statement; otherwise the least accurate level among its statements is coded.
+
+**Reliability:** two coders independently code 12 videos (20%); percentage agreement and κ for V3; discussion and refinement.
+
+**Result:** inaccurate advice in 9/24 = 37.5% of lay persons' videos versus 3/36 ≈ 8.3% of dentists'. The data describe the videos analysed, not all videos or what viewers do; the sample is not random; accuracy depends on the recommendations chosen for the manual.
 
 :::
 
 ## Sources
 
-- [Mays N, Pope C (1995). Observational methods in health care settings. DOI: 10.1136/bmj.311.6998.182.](https://doi.org/10.1136/bmj.311.6998.182)
-- [McCambridge J et al. (2014). Hawthorne effect review. DOI: 10.1016/j.jclinepi.2013.08.015.](https://doi.org/10.1016/j.jclinepi.2013.08.015)
-- [Bowen GA (2009). Document analysis. DOI: 10.3316/QRJ0902027.](https://doi.org/10.3316/QRJ0902027)
-- [Hsieh HF, Shannon SE (2005). Content analysis. DOI: 10.1177/1049732305276687.](https://doi.org/10.1177/1049732305276687)
-- [Fetters MD et al. (2013). Mixed-methods integration. DOI: 10.1111/1475-6773.12117.](https://doi.org/10.1111/1475-6773.12117)
-- [National Health Insurance Fund (НЗОК). Annual reports; no DOI.](https://www.nhif.bg/bg/nzok/anual_report)
-- [NSI (НСИ). Healthcare institutional statistics and metadata; no DOI.](https://www.nsi.bg/index.php/statistical-data/241)
-- [NCPHA (НЦОЗА). Healthcare reference book and reporting sources; no DOI.](https://ncpha.government.bg/index/124-spravochnik-zdraveopazvane.html?lang=bg)
-- [National Health Information System (НЗИС). Dental care 2025; no DOI.](https://his.bg/bg/statistical-reports/dental/2025)
-- [Regulation (EU) 2016/679 (GDPR), Arts 5, 6, 9, 13–14, 32, 89; no DOI.](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
+- Department of Social Medicine and Public Health, Medical University of Plovdiv. Social Medicine, topics 32–33.
+- Saykova I., Chakalov B. Methodology and methods of sociological research. Sofia; 1977. In Bulgarian.
+- Chengelova E. Participant observation. In: Atanasov A. et al. The empirical sociological study of social reality. Sofia; 2004. In Bulgarian.
+- Scott J. A Matter of Record. Cambridge: Polity Press; 1990.
+- [Cohen J (1960). Coefficient of agreement. DOI: 10.1177/001316446002000104.](https://doi.org/10.1177/001316446002000104)
+- [Hsieh HF, Shannon SE (2005). Qualitative content analysis. DOI: 10.1177/1049732305276687.](https://doi.org/10.1177/1049732305276687)
+- [Gold RL (1958). Roles in sociological field observations. DOI: 10.2307/2573808.](https://doi.org/10.2307/2573808)
