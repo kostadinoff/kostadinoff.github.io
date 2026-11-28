@@ -1762,15 +1762,15 @@ window.TEACHING_DATA = {
                 },
                 {
                   "title": "Class 12 · Communication skills in dental practice",
-                  "description": "The Calgary–Cambridge consultation; ideas, concerns and expectations; chunk and check, teach-back and shared decision making; NURSE and motivational interviewing; dental anxiety, children and parents; consent and refusal under the Health Act and the dental code; SPIKES, language barriers, aggressive patients, complaints, withheld information and SBAR in the dental team.",
+                  "description": "A lecture: the communication process and its barriers; verbal, paraverbal and non-verbal channels; models of the dentist–patient relationship (Szasz–Hollender, Emanuel and Emanuel, partnership); the Calgary–Cambridge consultation, ICE, chunk and check, teach-back, safety-netting and BATHE; empathy, NURSE, stages of change and motivational interviewing; shared decisions and risk in numbers; consent, refusal and the right not to know under the Health Act and the dental code; health literacy; dental anxiety, children, adolescents, older people, disability, interpreters and culture; anger, complaints, bad news, errors and apology; team communication, SBARR and records.",
                   "tags": [
                     "communication",
                     "informed consent",
                     "dental anxiety",
                     "empathy"
                   ],
-                  "date": "2026-11-28",
-                  "version": "1.0",
+                  "date": "2026-11-29",
+                  "version": "2.0",
                   "files": [
                     {
                       "label": "Slides (PDF)",
@@ -1790,16 +1790,16 @@ window.TEACHING_DATA = {
                   ]
                 },
                 {
-                  "title": "Class 13 · Role plays in dental communication",
-                  "description": "Ground rules for safe simulation; dentist, patient and observer roles in rotating trios; a Calgary–Cambridge observer checklist; feedback with advocacy and inquiry; eight dental scenarios built from the department's cases (anxiety and consent, shame and motivation, post-extraction instructions, an undisclosed anticoagulant, a child and parent, a language barrier, an angry patient, a suspicious lesion and refusal); an SBAR exercise and a structured debrief.",
+                  "title": "Class 13 · Communication in challenging clinical situations",
+                  "description": "A lecture on eight dental scenarios built from the department's cases and the official task — anxiety and consent, shame and motivation, after-care and blame, an undisclosed anticoagulant, a child and parent, a language barrier, an angry patient, a suspicious lesion and refusal — each with its mechanism, evidence and law, a recommended structure, helpful and harmful phrases and an annotated model dialogue; a team and system analysis of an unrecorded allergy; how simulation, observation and feedback are used to learn these skills.",
                   "tags": [
-                    "role play",
                     "communication",
+                    "difficult conversations",
                     "simulation",
-                    "feedback"
+                    "case analysis"
                   ],
-                  "date": "2026-11-28",
-                  "version": "1.0",
+                  "date": "2026-11-29",
+                  "version": "2.0",
                   "files": [
                     {
                       "label": "Slides (PDF)",
@@ -1819,15 +1819,15 @@ window.TEACHING_DATA = {
                   ]
                 },
                 {
-                  "title": "Class 14 · Individual written assignment: challenging dentist–patient communication",
-                  "description": "The department's communication-skills assignment: two options (analysis of a clinical communication situation, or an educational dentist–patient dialogue), up to two pages, three criteria of one point each; the case list, worked examples and a self-check. Written individually in class.",
+                  "title": "Class 14 · Analysing dentist–patient communication: the individual written assignment",
+                  "description": "A lecture on how to analyse a communication case — description, analysis and evaluation; six analytical lenses; the mechanism from behaviour to consequence; reflective writing with Gibbs and Driscoll — with full model answers for both options of the department's assignment (analysis of a situation, or an educational dialogue), its three criteria of one point each, common mistakes and the case list. The assignment is written individually after the class.",
                   "tags": [
                     "assignment",
                     "communication",
                     "case analysis"
                   ],
-                  "date": "2026-11-28",
-                  "version": "1.0",
+                  "date": "2026-11-29",
+                  "version": "2.0",
                   "files": [
                     {
                       "label": "Slides (PDF)",
@@ -1847,15 +1847,15 @@ window.TEACHING_DATA = {
                   ]
                 },
                 {
-                  "title": "Class 15 · Seminar: review and exam preparation",
-                  "description": "Structure and scoring of the SMME examination and how the assignments count; how to write a full-mark short answer; review of classes 8–14 (research methods, literature review, ethical principles, stress and burnout, communication); practice open questions with model answers and multiple-choice questions.",
+                  "title": "Class 15 · Seminar: synthesis and exam preparation",
+                  "description": "Structure and scoring of the SMME examination and how the assignments count; how to write a full-mark short answer; key concepts of classes 8–14 (research methods, literature review, ethical principles, stress and burnout, communication, analysis and reflection); connections and commonly confused pairs; three integrative dental cases with model answers; practice open and multiple-choice questions.",
                   "tags": [
                     "seminar",
                     "revision",
                     "exam preparation"
                   ],
-                  "date": "2026-11-28",
-                  "version": "1.0",
+                  "date": "2026-11-29",
+                  "version": "2.0",
                   "files": [
                     {
                       "label": "Slides (PDF)",
@@ -1886,14 +1886,14 @@ window.TEACHING_DATA = {
                 },
                 {
                   "title": "Class 14 · Assignment handout: communicative skills of the dental practitioner",
-                  "description": "The official task text, the two options and the three criteria (3 points); the department's five cases and four additional situations with analysis questions; worked examples for both options; practical arrangements, a self-check and the observer checklist.",
+                  "description": "The official task text, the two options and the three criteria (3 points); how to analyse and reflect; the department's five cases and four additional situations with analysis questions; worked examples for both options; practical arrangements (written after class 14), a self-check and an observation checklist.",
                   "tags": [
                     "assignment",
                     "communication",
                     "handout"
                   ],
-                  "date": "2026-11-28",
-                  "version": "1.0",
+                  "date": "2026-11-29",
+                  "version": "2.0",
                   "files": [
                     {
                       "label": "Handout (PDF)",

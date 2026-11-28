@@ -1,13 +1,13 @@
 ---
 title: "Seminar: review of dental social medicine classes 8–14 and exam preparation"
 author: "Kostadin Kostadinov"
-date: "2026-11-28"
+date: "2026-11-29"
 lang: "en"
 description: "Preparation for the final dental social medicine seminar: examination structure and scoring, how to write a full-mark short answer, and a compact review of research methods, evidence, ethics, burnout and communication."
 categories: ["English", "Social Medicine", "Medical Ethics", "Dental Medicine", "2026/2027"]
 title-meta: "Seminar: review of dental social medicine classes 8–14 and exam preparation"
 author-meta: "Kostadin Kostadinov"
-date-meta: "2026-11-28"
+date-meta: "2026-11-29"
 ---
 
 [Slides (PDF)](../2026-2027-classes/dental-socmed-15-en.pdf) · [Practice tasks](../learning-tasks/dental-social-medicine-seminar-en.qmd)
@@ -42,8 +42,16 @@ A stressor, a stress response and a long-term outcome are different. In the **jo
 
 ## Classes 12–14: communication
 
-The **Calgary–Cambridge** guide structures the consultation. Ask about ideas, concerns and expectations; explain in chunks; check with **teach-back**; decide together. Respond to emotion with **NURSE**; deliver bad news with **SPIKES**; motivate with **motivational interviewing** rather than judgement. Dental anxiety is common (15.3% of adults, 23.9% of children in pooled estimates). Children need tell–show–do and a parent with a helpful role; consent for a child under 14 is given by a parent. Respect and record refusal (Health Act, Art. 90); use professional interpreters; de-escalate aggression safely; resolve complaints on the spot where possible (dental code, Art. 15(4)); hand over with **SBAR**. The role plays and the written assignment practised these skills.
+**Theory.** Communication succeeds when the intended understanding arrives; noise and barriers (physical, physiological, psychological, semantic, organisational, cultural) distort it. It is verbal, paraverbal and non-verbal; the dentist works in the intimate zone. **Relationship models**: Szasz–Hollender (activity–passivity, guidance–cooperation, mutual participation) and Emanuel and Emanuel (paternalistic, informative, interpretive, deliberative); partnership is the default for chronic, behaviour-dependent dental disease.
 
-## One idea that connects everything
+**The consultation.** The **Calgary–Cambridge** guide (five tasks, two threads). Let the patient finish (interruptions after 23 s in 1999 and 11 s in 2019); explore ideas, concerns and expectations; chunk and check; **teach-back**; safety-net. Respond to emotion with **NURSE**; brief psychosocial check with **BATHE**; motivate with **motivational interviewing**, stages of change and SMART goals. Share decisions through choice, option and decision talk; present risks as natural frequencies and absolute numbers.
 
-A clinic where anxious patients do not return is a research question (class 8), a literature search (9), an ethical and legal matter of consent and honesty (10), an occupational problem of overrunning sessions (11) and a communication problem (12–14). In the dental chair, evidence, ethics and communication are part of the same decision.
+**Consent and health literacy.** Health Act Arts 87–92: content of information, written form for surgical and higher-risk methods, refusal and its documentation, the right not to know; dental code Art. 15. In HLS-EU, 62.1% of Bulgarian respondents had limited health literacy — use plain language and teach-back with everyone.
+
+**Special groups and difficult situations.** Dental anxiety (15.3% of adults, 23.9% of children; MDAS ≥ 19 high), children and parents (tell–show–do), adolescents (time alone, confidentiality and its limits), older people and disability, professional interpreters, culture. Anger (safety, acknowledge, limits), complaints (code Art. 15(4)), bad news (**SPIKES**), errors (disclosure and apology), withheld information (normalise, explain why), team (PACE, **SBARR**, time-out), records.
+
+**Analysis and reflection (class 14).** Description → analysis (mechanism) → evaluation → alternative; six lenses; reflection with Gibbs' cycle or Driscoll's *What? So what? Now what?* The communication assignment: option 1 or 2, up to two pages, 1 + 1 + 1 = 3 points.
+
+## Integrative cases
+
+The seminar applies everything to three cases. **A clinic that loses anxious patients** becomes a research question (a cohort of new patients with MDAS at baseline and return within six months), a literature search, an ethical matter (consent for the study, an honest reply to a complaint, no pressure to sell treatment), a work-design problem (overrunning sessions as a demand) and a communication plan. **A smoker offered an implant** who read that “smoking doubles the risk” needs the relative risk translated into absolute natural frequencies, an explanation of observational evidence, to be addressed directly rather than through his son, written consent and motivational support for quitting. **A tired associate's near miss** — a wrong tooth almost extracted — calls for honest disclosure and apology, a time-out and PACE, a burnout lens on workload, and reflection. In the dental chair, evidence, ethics and communication are part of the same decision.

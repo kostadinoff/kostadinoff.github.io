@@ -1,13 +1,13 @@
 ---
 title: "Dental social medicine, class 15: seminar — practice tasks"
 author: "Kostadin Kostadinov"
-date: "2026-11-28"
+date: "2026-11-29"
 lang: "en"
 description: "Five revision tasks with model answers in the 5–6 sentence examination format, covering research methods, literature review, ethics, burnout and communication in dental practice."
 categories: ["English", "Social Medicine", "Medical Ethics", "Dental Medicine", "2026/2027"]
 title-meta: "Dental social medicine, class 15: seminar — practice tasks"
 author-meta: "Kostadin Kostadinov"
-date-meta: "2026-11-28"
+date-meta: "2026-11-29"
 ---
 
 [Slides (PDF)](../2026-2027-classes/dental-socmed-15-en.pdf) · [15-minute reading](../15-minute-learning/dental-social-medicine-seminar-en.qmd)
@@ -46,13 +46,19 @@ Motivational interviewing is a collaborative, person-centred way of guiding that
 
 :::
 
-## Task 4. The aggressive patient — 15 minutes
+## Task 4. An integrative case — 15 minutes
 
-Describe how a dentist should respond to an aggressive patient.
+An associate dentist working 11-hour days almost extracts the wrong tooth; the assistant noticed but hesitated to speak. The patient overheard and asks: “What happened?” Answer briefly: (a) what to tell the patient; (b) which team tools would prevent a recurrence; (c) how class 11 explains the event; (d) one way to study such events.
 
-::: {.callout-note collapse="true" title="Model answer"}
+::: {.callout-note collapse="true" title="Model answer: honesty, systems, workload, evidence"}
 
-The first priority is the safety of staff and other patients: keep a clear exit, remove instruments and do not remain alone with a threatening person. The dentist then de-escalates with a calm voice, an open posture and space for the patient to speak, avoiding argument or “Calm down!”. Acknowledging the cause of anger — for example a long wait in pain — is not an admission of fault and often lowers the tension. Clear limits are stated without threats (“I want to help you, and I can do that if we speak without shouting”), followed by a concrete way forward, such as pain relief and a time. The dental code allows a dentist to decline treatment where the necessary trust is absent (Art. 11(3)), but the duty to help a patient in an emergency remains (Art. 13). Afterwards the incident is recorded and reviewed with the team, including its causes, such as waiting-time communication.
+(a) The truth in plain words: a mix-up was noticed before any harm was done; an apology; what is being done now and what will change. Patients want to know what happened, why, how consequences will be handled and how recurrence will be prevented, and they want an apology ([Gallagher et al., DOI: 10.1001/jama.289.8.1001](https://doi.org/10.1001/jama.289.8.1001)); patient safety stands above loyalty (dental code, Art. 12).
+
+(b) A time-out before every extraction (patient identity, tooth number checked against radiograph and referral, consent, allergies), readback, and PACE so the assistant can probe, alert, challenge or stop.
+
+(c) In the job demands–resources model, long hours without recovery are a demand that exhausts attention; blaming the individual alone will not prevent recurrence, so workload and systems must change.
+
+(d) An audit of incident reports or a cross-sectional survey of clinics, or a qualitative study of why assistants do not speak up — with ethics approval and confidentiality of reports.
 
 :::
 

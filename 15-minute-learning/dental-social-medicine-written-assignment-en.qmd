@@ -1,18 +1,18 @@
 ---
 title: "The written assignment: analysing challenging dentist–patient communication"
 author: "Kostadin Kostadinov"
-date: "2026-11-28"
+date: "2026-11-29"
 lang: "en"
-description: "Preparation for dental social medicine class 14: the official communication-skills assignment, its two options and three criteria, the case list, how to write a strong analysis or dialogue, and a worked example."
+description: "Preparation for dental social medicine class 14: the official communication-skills assignment, its two options and three criteria, how to analyse a communication case with six lenses, reflective writing with Gibbs and Driscoll, the case list, and worked examples."
 categories: ["English", "Social Medicine", "Communication", "Dental Medicine", "2026/2027"]
 title-meta: "The written assignment: analysing challenging dentist–patient communication"
 author-meta: "Kostadin Kostadinov"
-date-meta: "2026-11-28"
+date-meta: "2026-11-29"
 ---
 
 [Slides (PDF)](../2026-2027-classes/dental-socmed-14-en.pdf) · [Assignment handout (PDF)](../2026-2027-classes/dental-socmed-14-en-assignment.pdf) · [Student tasks](../learning-tasks/dental-social-medicine-written-assignment-en.qmd)
 
-Set aside **15 minutes** before class 14 to read this page and the [handout](../2026-2027-classes/dental-socmed-14-en-assignment.pdf). In the class you will write the assignment individually.
+Set aside **15 minutes** before class 14 to read this page and the [handout](../2026-2027-classes/dental-socmed-14-en-assignment.pdf). Class 14 is a lecture on how to analyse dentist–patient communication, with full model answers for both options; you write the assignment individually afterwards.
 
 ## The task
 
@@ -28,9 +28,19 @@ Three criteria, **one point each, three points in total**: clear structure and l
 
 In this class the criteria are read as follows. *Structure and logic*: a clear sequence of headings (option 1) or a complete consultation (option 2), with each argument following from the previous one. *Originality*: your own analysis and wording, with concrete sentences a dentist could actually say. *Depth*: you explain why the behaviour failed, apply named principles correctly, link the situation to patient rights or the dental code where relevant, and reflect on what you would find difficult.
 
-## Arrangements in class 14
+## Arrangements
 
-The assignment is written **individually in class**: a 25-minute briefing, about 60 minutes of writing and 5 minutes to check and hand in. At the top of the page write your name, faculty number, group, date, option and case number or procedure. You may use the handout and your class 12–13 notes; the text must be your own, and there is no discussion during writing.
+The assignment is written **individually after class 14** and handed to your teacher by the date announced in your group. At the top of the first page write your name, faculty number, group, date, option and case number or procedure. Up to two pages, typed or legibly handwritten. You may use the lecture materials, the handout and the textbooks — name what you use — but the analysis, dialogue and reflection must be your own, and the model answers must not be reused.
+
+## How to analyse a case
+
+Move through four levels: **description** (what happened), **analysis** (why — the mechanism from the dentist's behaviour to the patient's perception, reaction and consequence), **evaluation** (against principles, evidence and law) and a concrete **alternative**. Most weak answers stop at description.
+
+Six lenses help; choose the two or three that explain your case best: (1) the **consultation process** — which Calgary–Cambridge tasks were done or omitted; (2) the **relationship** — paternalistic, informative, interpretive or deliberative, and did it fit?; (3) the **patient's perspective and emotion** — ideas, concerns, expectations, feelings, and whether emotion was addressed before information; (4) **information and health literacy** — plain language, numbers, teach-back, written material; (5) **law and ethics** — Health Act Arts 86–92 and the dental code; (6) **team and system** — records, protocols, time pressure, hierarchy. Quote a law only when it explains something about the dentist's behaviour.
+
+## Reflection
+
+Reflection is the deliberate examination of experience in order to change future practice; reflective capacity is widely regarded as part of professional competence, although the evidence for teaching it is largely theoretical ([Mann et al., DOI: 10.1007/s10459-007-9090-2](https://doi.org/10.1007/s10459-007-9090-2)). **Gibbs' cycle** (1988) moves through description, feelings, evaluation, analysis, conclusion and an action plan; **Driscoll's** three questions — *What? So what? Now what?* — suit a short closing paragraph. Good reflection is specific and personal (“I tend to explain before I ask…”) and ends in an action; “Communication is very important” is not reflection.
 
 ## The case list for option 1
 
@@ -40,17 +50,17 @@ The department's five cases are: (1) an anxious implant patient whose questions 
 
 A recommended structure follows the department's case sheets: **Context** (two or three lines, not a retelling), **Problem found**, **Consequences**, **Answers to the analysis questions**, **Analysis and alternative approach**, and a short **Reflection**.
 
-The difference between a weak and a strong answer is usually the *alternative*. “The dentist should be more empathetic” earns little. “The dentist should first respond to the fear — ‘It sounds as if you're worried this will hurt; that's understandable after what your friend told you’ — then explain in two chunks what she will feel and what is normal afterwards, and check with teach-back” shows the principle in action. Name the technique (ICE, NURSE, chunk and check, teach-back, shared decision making, SPIKES, SBAR, elicit–provide–elicit) and apply it to this patient.
+The difference between a weak and a strong answer is usually the *alternative*. “The dentist should be more empathetic” earns little. “The dentist should first respond to the fear — ‘It sounds as if you're worried this will hurt; that's understandable after what your friend told you’ — then explain in two chunks what she will feel and what is normal afterwards, and check with teach-back” shows the principle in action. Name the technique (ICE, NURSE, chunk and check, teach-back, shared decision-making, SPIKES, SBARR, elicit–provide–elicit) and apply it to this patient.
 
 Look at the system as well as the individual: records, team handovers, written instructions and time pressure. Link legal duties where they matter: information and consent (Health Act, Arts 88–89; dental code, Art. 15), refusal (Health Act, Art. 90), records (code, Art. 25), complaints (code, Art. 15(4)).
 
 ## Writing option 2 well
 
-Start with one line describing the patient and the setting. Give the patient something real: a fear, a question, an objection about cost or time. Show how the dentist asks first, responds to the emotion, explains in plain language, presents the options with costs, reaches a decision together and closes with teach-back and after-care. You may label techniques in brackets so the assessor can see your reasoning. “Convince” means *inform and motivate*; pressure or fear-mongering contradicts the patient's right to choose. Any procedure may be chosen, including the handout's root canal example, but the dialogue must be your own.
+Start with one line describing the patient and the setting. Give the patient something real: a fear, a question, an objection about cost or time. Show how the dentist introduces themselves, asks first, responds to the emotion, explains in plain language, presents the options with costs, handles the objection, obtains consent (written where the law requires it) and closes with teach-back, after-care and a safety-net. You may label techniques in brackets so the assessor can see your reasoning. “Convince” means *inform and motivate*; pressure or fear-mongering contradicts the patient's right to choose. Any procedure may be chosen, including the handout's root canal example, but the dialogue must be your own.
 
 ## A worked example in brief
 
-A 40-year-old with acute pulpitis demands antibiotics “like last time” and refuses to have the tooth opened; the dentist prescribes amoxicillin without explanation. A strong analysis identifies the unexplored expectation as the core problem, notes that a Cochrane review found no evidence that antibiotics relieve the pain of irreversible pulpitis ([Agnihotry et al., 2019, DOI: 10.1002/14651858.CD004969.pub5](https://doi.org/10.1002/14651858.CD004969.pub5)), and writes the alternative as words: ask what the antibiotics did last time and what worries him about treatment (ICE), respond to the fear and give control (NURSE, stop signal), explain in two chunks that painkillers can ease the pain, antibiotics are not indicated and treating the tooth addresses the cause, present options with costs, check with teach-back and record the decision. It ends with a reflection on how hard it is not to give in to a patient in pain when behind schedule. The full example is in the handout; do not reuse it.
+A 40-year-old with acute pulpitis demands antibiotics “like last time” and refuses to have the tooth opened; the dentist prescribes amoxicillin without explanation. A strong analysis identifies the unexplored expectation as the core problem, notes that a Cochrane review found no evidence that antibiotics relieve the pain of irreversible pulpitis ([Agnihotry et al., 2019, DOI: 10.1002/14651858.CD004969.pub5](https://doi.org/10.1002/14651858.CD004969.pub5)), and writes the alternative as words: ask what the antibiotics did last time and what worries him about treatment (ICE), respond to the fear and give control (NURSE, stop signal), explain in two chunks that painkillers can ease the pain, antibiotics are not indicated and treating the tooth addresses the cause, present options with costs, check with teach-back and record the decision. It ends with a reflection on how hard it is not to give in to a patient in pain when behind schedule. The lecture contains this full example and a complete option 2 dialogue on root canal treatment; the handout contains the full option 1 example and an excerpt of the dialogue. Do not reuse them.
 
 ## Before you hand in
 

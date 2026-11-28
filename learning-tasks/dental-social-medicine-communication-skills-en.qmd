@@ -1,34 +1,30 @@
 ---
 title: "Dental social medicine, class 12: communication skills — student tasks"
 author: "Kostadin Kostadinov"
-date: "2026-11-28"
+date: "2026-11-29"
 lang: "en"
-description: "Five tasks with model answers: consultation structure, teach-back, empathy and motivation, consent and refusal, and difficult conversations in dental practice."
+description: "Five tasks with model answers: relationship models and the opening of a consultation, teach-back, empathy and motivation, consent and refusal, and health literacy and risk in numbers."
 categories: ["English", "Social Medicine", "Communication", "Dental Medicine", "2026/2027"]
 title-meta: "Dental social medicine, class 12: communication skills — student tasks"
 author-meta: "Kostadin Kostadinov"
-date-meta: "2026-11-28"
+date-meta: "2026-11-29"
 ---
 
 [Slides (PDF)](../2026-2027-classes/dental-socmed-12-en.pdf) · [15-minute reading](../15-minute-learning/dental-social-medicine-communication-skills-en.qmd)
 
 ## How to work
 
-Read the [15-minute preparation](../15-minute-learning/dental-social-medicine-communication-skills-en.qmd), then use **75 minutes** for the five tasks: **10 + 15 + 15 + 15 + 20 minutes**. Work in pairs or trios and open each model answer only after agreeing your own. These are learning exercises; the graded communication assignment is written in class 14.
+Read the [15-minute preparation](../15-minute-learning/dental-social-medicine-communication-skills-en.qmd), then use **75 minutes** for the five tasks: **10 + 15 + 15 + 15 + 20 minutes**. Work in pairs or trios and open each model answer only after agreeing your own. These are learning exercises; the communication assignment is explained in class 14.
 
-## Task 1. Structure a first visit — 10 minutes
+## Task 1. Relationship model and the first minute — 10 minutes
 
-A new patient says: “I have had some pain on the left for a while.” Write the first five things you would say or ask, in order, following the Calgary–Cambridge guide. Include at least one open question, one question about ideas, concerns or expectations, and one summary.
+A 52-year-old capable adult has lost a lower molar and must choose between an implant, a bridge, a removable partial denture and leaving the gap. (a) Which relationship model (Szasz–Hollender; Emanuel and Emanuel) fits this situation, and which would be inappropriate? (b) Write the first four things you would say, following the Calgary–Cambridge guide.
 
-::: {.callout-note collapse="true" title="Model answer: open, explore, summarise"}
+::: {.callout-note collapse="true" title="Model answer: mutual participation, deliberative style, a good opening"}
 
-1. Greeting and introduction: “Good morning, I am Dr Petrova, one of the dentists here. What brings you in today?”
-2. Screening for further concerns: “Is there anything else you would like us to look at today?”
-3. Open question about the problem: “Tell me about the pain — when did it start and what is it like?” Then focused questions about triggers, duration, night pain and swelling, and the medical history and medicines.
-4. ICE: “What do you think might be causing it? Is there anything that particularly worries you? What were you hoping we could do today?”
-5. Summary: “Let me check I have this right: for about two weeks you have had pain on the lower left with cold drinks, it is getting worse, and you are worried you might lose the tooth. Is that right?”
+(a) The decision is elective, values-dependent and costly, so *mutual participation* (Szasz–Hollender) and an *interpretive or deliberative* model (Emanuel and Emanuel) fit: the dentist explains options and may recommend one with reasons, while the patient decides. A *paternalistic* approach (“You need an implant”) ignores his values and costs; a purely *informative* price list leaves him without guidance ([Emanuel & Emanuel, DOI: 10.1001/jama.1992.03480160079038](https://doi.org/10.1001/jama.1992.03480160079038)). *Activity–passivity* fits only an unconscious or sedated patient.
 
-The structure follows the guide's initiating and information-gathering tasks ([Kurtz et al., DOI: 10.1097/00001888-200308000-00011](https://doi.org/10.1097/00001888-200308000-00011)). Starting with closed questions risks missing the patient's real concern.
+(b) 1. “Good morning, I'm Dr Petrova, one of the dentists here” (name and role are also a legal duty, Health Act Art. 92(1), item 5). 2. “What brings you in today — and is there anything else you'd like us to look at?” Then let him finish without interrupting. 3. ICE: “What have you heard about the options? What matters most to you — appearance, chewing, cost, time?” 4. A summary: “So you'd like to chew on that side again, and the cost of an implant worries you. Have I got that right?”
 
 :::
 
@@ -72,19 +68,17 @@ Course case 1 again: an anxious 45-year-old before implant surgery. (a) List the
 
 :::
 
-## Task 5. Three difficult conversations — 20 minutes
+## Task 5. Health literacy and risk in numbers — 20 minutes
 
-Choose two of the following and write the first three sentences you would say, then explain the principles behind them: (a) a patient with limited English needs an extraction and her 11-year-old son offers to interpret; (b) a patient shouts in the waiting area after waiting 90 minutes in pain; (c) you have found a persistent white-red patch on the tongue of a 58-year-old smoker; (d) your assistant is about to prescribe the “standard” antibiotic to a patient whose penicillin allergy you were told about but did not record.
+A 64-year-old patient with limited schooling is offered a third-molar extraction. He fills in his history form slowly, asks his wife to read the leaflet, and asks: “Is it true that one in five people get a numb lip forever?” (a) Which signs suggest limited health literacy, and how common is it in Bulgaria? (b) How should you present the risk? (c) Rewrite this sentence for him: “Post-operative alveolar osteitis occurs in a minority of cases; avoid tobacco and vigorous rinsing.”
 
-::: {.callout-note collapse="true" title="Model answer: principles first, words second"}
+::: {.callout-note collapse="true" title="Model answer: assume limited literacy, use natural frequencies, check understanding"}
 
-(a) “Thank you for offering to help. For something as important as your mother's treatment, we will use a professional interpreter by telephone.” Speak to the patient directly, in short sentences, with pictures; check understanding through the interpreter and give translated written instructions. Patients have a right to clear information in accessible language (Health Act, Art. 86(1)); professional interpreters reduce errors ([Karliner et al., DOI: 10.1111/j.1475-6773.2006.00629.x](https://doi.org/10.1111/j.1475-6773.2006.00629.x)).
+(a) Difficulty with forms, relying on someone to read, and confusion about numbers are typical signs; three short screening questions (help reading, problems understanding written information, confidence with forms) can confirm it (Burt & Eklund, p. 251). In HLS-EU, 62.1% of Bulgarian respondents had limited health literacy ([Sørensen et al., DOI: 10.1093/eurpub/ckv043](https://doi.org/10.1093/eurpub/ckv043)), so plain language and teach-back should be used with everyone.
 
-(b) Keep safe (exit, colleagues nearby). “You have been waiting in pain for a long time, and I can see why you are angry. I want to help you, and I can do that if we talk without shouting. I can see you in ten minutes and we will deal with the pain first.” Acknowledge, set limits, offer a concrete step; afterwards record and review the waiting-time problem.
+(b) Correct the misunderstanding with the real figures for his situation, taken from the evidence and his radiograph, not invented ones. Use natural frequencies and absolute numbers (“out of 100 people having this operation, about … have a numb lip for some weeks, and fewer have it permanently”), say whether his tooth's position raises or lowers the risk, use a simple picture of 100 faces if available, and acknowledge uncertainty. People understand natural frequencies better than percentages ([Akl et al., DOI: 10.1002/14651858.CD006776.pub2](https://doi.org/10.1002/14651858.CD006776.pub2)). Then teach-back: “Tell me in your own words what the risk is for you.”
 
-(c) SPIKES: patient upright, mask off. “What have you noticed about this area?” … “I'd like to explain what I see. There is an area on your tongue that I cannot identify from the examination alone. It needs prompt assessment by a specialist and possibly a small tissue test.” Pause, respond to emotion, arrange the referral with a time frame ([Baile et al., DOI: 10.1634/theoncologist.5-4-302](https://doi.org/10.1634/theoncologist.5-4-302)).
-
-(d) SBAR to the assistant: “Mr P. is in today with a dental infection (S). He told me last time that he is allergic to penicillin, and I didn't record it — I'm adding it now (B). The penicillin-based antibiotic in our standard protocol must not be given to him (A). Please check with me before any prescription; I will decide whether an antibiotic is indicated at all and, if so, which (R).” Then record the allergy visibly (code, Art. 25(1)) and review why the protocol could override a contraindication ([Haig et al., DOI: 10.1016/S1553-7250(06)32022-3](https://doi.org/10.1016/S1553-7250(06)32022-3)).
+(c) “Sometimes the hole where the tooth was becomes very painful a few days later — we call it a dry socket. To lower the chance: do not smoke, and do not rinse hard, for the first days. If the pain gets worse after two or three days, call us.” Two or three ideas at a time, everyday words, and the same points in writing.
 
 :::
 

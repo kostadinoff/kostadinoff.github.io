@@ -1,75 +1,50 @@
 ---
-title: "Role plays in dental communication: how to practise, observe and give feedback"
+title: "Communication in challenging clinical situations: eight dental scenarios analysed"
 author: "Kostadin Kostadinov"
-date: "2026-11-28"
+date: "2026-11-29"
 lang: "en"
-description: "Preparation for dental social medicine class 13: why role play works, the three roles, ground rules, the observer checklist, feedback and debriefing, and the eight dental scenarios."
+description: "Preparation for dental social medicine class 13: what makes a consultation difficult, one core structure for difficult conversations, eight dental scenarios with their mechanism, evidence, law and model phrases, and how simulation and feedback are used to learn these skills."
 categories: ["English", "Social Medicine", "Communication", "Dental Medicine", "2026/2027"]
-title-meta: "Role plays in dental communication: how to practise, observe and give feedback"
+title-meta: "Communication in challenging clinical situations: eight dental scenarios analysed"
 author-meta: "Kostadin Kostadinov"
-date-meta: "2026-11-28"
+date-meta: "2026-11-29"
 ---
 
 [Slides (PDF)](../2026-2027-classes/dental-socmed-13-en.pdf) · [Student tasks](../learning-tasks/dental-social-medicine-role-plays-en.qmd)
 
-Set aside **15 minutes** to read before the class. Today's role plays are practice: they are not graded.
+Set aside **15 minutes** to read. The lecture takes eight situations — four from the department's case collection and four of the types named in the official communication task — and analyses each: the mechanism of the difficulty, what the evidence and the law say, a recommended structure, phrases that help and harm, and an annotated model dialogue.
 
-## Why role play?
+## Why some consultations are difficult
 
-Class 12 introduced the tools: the Calgary–Cambridge structure, ideas–concerns–expectations, chunk and check, teach-back, shared decision making, NURSE, SPIKES, motivational interviewing and SBAR. Knowing a model does not mean being able to use it with an anxious or angry person in front of you and a schedule running late. Under pressure people fall back on habits; rehearsal in a safe setting builds new ones.
+Difficulty comes from four layers: the **patient** (fear, shame, pain, anger, limited health literacy, a foreign language), the **clinician** (time pressure, fatigue, defensiveness, the urge to argue), the **relationship** (unequal power, cost, a third party) and the **context** (waiting, noise, interruptions, hierarchy). Silverman's advice is not to invent new skills for each situation but to use the core consultation skills “with greater intention, intensity and awareness” (Cooper & Frain, p. 8). An anxious patient can even transfer anxiety to the dentist (Yolov & Yaneva, p. 88).
 
-Simulated patients and peer role-play improve communication skills when combined with feedback and repeated practice: [Lane & Rollnick, 2007, DOI: 10.1016/j.pec.2007.02.011](https://doi.org/10.1016/j.pec.2007.02.011). A Cochrane review of communication training for medical students concluded that training may improve overall communication skills and empathy, mainly in expert-rated assessments, with low-quality evidence and varying effect sizes: [Gilligan et al., 2021, DOI: 10.1002/14651858.CD012418.pub2](https://doi.org/10.1002/14651858.CD012418.pub2). The learning happens in the debrief, when what was done is linked to the effect it had.
+## One core structure
 
-## Ground rules
+**Prepare** (facts, setting, time, interpreter, your own state) → **open** (name, role, purpose) → **explore** (ideas, concerns, expectations; emotion first) → **explain** (chunks, plain words, honest uncertainty, options) → **agree** (a shared plan, a respected refusal, limits if needed) → **close** (summary, teach-back, safety-net) → **document and reflect**.
 
-1. **Everything is fiction.** Do not bring real patients, colleagues or your own health into a role.
-2. **What happens in the role stays in the room.** Feedback concerns behaviour, not the person.
-3. **Stay in role** until the timekeeper ends the scene.
-4. **Time-out.** Anyone may pause or stop the scene, without explanation.
-5. **Play realistically, not to win.** Patients react to what the dentist actually does; do not make the task impossible.
-6. **Step out of role** explicitly at the end.
+## The eight scenarios in brief
 
-Simulation educators start from the assumption that everyone is intelligent, capable and trying to do their best; this makes honest feedback possible ([Rudolph et al., 2006, DOI: 10.1097/01266021-200600110-00006](https://doi.org/10.1097/01266021-200600110-00006)).
+1. **The anxious implant patient (course case 1).** Dismissive reassurance leaves the unknown untouched; without preparation an expected course (swelling for several days) is read as an error. Structure: welcome the question, name the fear, describe sensations during and after, options and risks with written consent (Health Act, Arts 88–89; dental code, Art. 15), stop signal, safety-net, teach-back.
+2. **Long-standing caries and shame (course case 2).** A joke about the toothbrush confirms the shame that kept him away; lecturing provokes resistance. Affirm the decision to come, ask permission, describe findings neutrally, elicit his own goal (a job interview), agree one SMART step ([Kay et al., DOI: 10.1038/sj.bdj.2016.952](https://doi.org/10.1038/sj.bdj.2016.952)).
+3. **After-care instructions and blame (course case 4).** Instructions given once, orally, after a stressful extraction are forgotten. Part A: two or three chunks, a leaflet, teach-back. Part B: treat the pain first (dry socket, inflammation or infection?), explore what happened without blame, accept a share of responsibility for the missing written instructions, make every reasonable effort to resolve the complaint on the spot (code, Art. 15(4)).
+4. **The undisclosed anticoagulant (course case 5).** Patients withhold information out of fear of postponement, shame or not knowing their medicines. Explain why you ask, normalise (“Many people take blood thinners…”), ask specifically, thank for disclosure, plan safely — the patient must never stop an anticoagulant on her own — and set a visible alert (code, Art. 25).
+5. **A child and an anxious parent.** The consultation is triadic. Agree the parent's role first; speak to the child at eye level; tell–show–do; honest, age-appropriate answers; specific praise. A parent gives consent under 14 (Health Act, Art. 87(4)), but the child's assent is still sought.
+6. **A language barrier.** A child interpreter lacks medical vocabulary, may filter information and is placed in the wrong role. Use a trained interpreter (telephone or video), brief them, speak to the patient in short segments, use pictures and models, teach-back through the interpreter, translated instructions, and record how information was given ([Karliner et al., DOI: 10.1111/j.1475-6773.2006.00629.x](https://doi.org/10.1111/j.1475-6773.2006.00629.x)).
+7. **An angry patient in the waiting area.** Anger usually covers pain and feeling ignored. Safety, a private space, listen, acknowledge (“I'd be angry too”), explain briefly, set a limit if needed, offer a concrete time and pain relief; then fix the cause — nobody told him about the delay.
+8. **A suspicious lesion and a refusal.** Use SPIKES; respond to fear with NURSE; separate “I don't want the details” (Health Act, Art. 92(2)) from “I won't go” (Art. 90); make the next step small and concrete, offer support, document, follow up.
 
-## Three roles and three rounds
+Course case 3 — the unrecorded penicillin allergy — is analysed as a team and system problem: a visible allergy alert, SBARR with readback, PACE so that the assistant can speak up, protocols that never override a recorded contraindication, disclosure and apology after the event.
 
-You will work in **trios**. The *dentist* reads only the dentist card and plans the aim, two techniques and the first sentence. The *patient* reads only the patient card and builds the character's feelings and worries. The *observer* reads all cards, keeps time and completes the checklist with exact phrases. Each round lasts 18 minutes — 3 minutes preparation, 8 minutes role play and 7 minutes feedback — and roles rotate so that everyone plays the dentist once. If numbers do not divide by three, a group of four has a second observer, who plays the dentist in the whole-group SBAR exercise.
+## The common thread
 
-## What the observer looks for
+In almost every scenario the decisive move is the same: **notice the emotion or the barrier, address it first, and only then explain.** The law adds a second constant: consent, refusal, information preferences and what was explained belong in the record.
 
-The checklist follows the Calgary–Cambridge guide ([Kurtz et al., 2003, DOI: 10.1097/00001888-200308000-00011](https://doi.org/10.1097/00001888-200308000-00011)):
+## How simulation is used
 
-- greeting, introduction and the reason for the visit;
-- open questions, letting the patient finish;
-- ideas, concerns and expectations;
-- a response to emotion before information;
-- explanation in chunks, in plain language;
-- options, risks and costs, and involvement in the decision;
-- teach-back;
-- non-verbal behaviour: eye level, posture, tone, pace, mask off for key points;
-- closing: summary, next steps, warning signs and documentation.
+Simulated patients have been used since the 1960s and, when well trained, are as effective as real patients for learning; they allow mistakes and reflection in safety (Cooper & Frain, p. 65). Peer role play works best with feedback and repeated practice ([Lane & Rollnick, DOI: 10.1016/j.pec.2007.02.011](https://doi.org/10.1016/j.pec.2007.02.011)); communication training *may* improve students' skills and empathy, with mostly low-quality evidence ([Gilligan et al., DOI: 10.1002/14651858.CD012418.pub2](https://doi.org/10.1002/14651858.CD012418.pub2)).
 
-The checklist structures observation; it is not a score. Write down **exact phrases** — “It sounds as if you're worried about the needle” is more useful feedback than “good empathy”.
+A role play uses three roles — dentist, patient and an observer who records exact phrases on a Calgary–Cambridge observation guide — and ground rules: everything is fiction, anyone may call “time out”, play realistically, step out of role at the end. Feedback is **agenda-led and outcome-based** (start from what the learner wanted help with) and uses **advocacy with inquiry**: “I noticed that you explained the risks before asking what worried her; I wondered whether she was still listening. What were you thinking at that point?” ([Rudolph et al., DOI: 10.1097/01266021-200600110-00006](https://doi.org/10.1097/01266021-200600110-00006)). The value lies in the debrief: reactions, analysis, summary.
 
-## Giving and receiving feedback
+## Sources
 
-The sequence in the trio is: the dentist reflects first (what went well, what to change); the patient says how it felt and which sentence helped or closed the conversation; the observer gives two strengths and one suggestion, each with an exact phrase; the dentist names one thing to try next time.
-
-Combine **advocacy and inquiry**: state what you saw and your view, then ask about the reasoning. “I noticed that you listed the risks before asking what worried her. I wondered whether she was still listening. What were you thinking at that moment?” This keeps feedback specific and respectful, and it often reveals a reasonable intention behind an ineffective action.
-
-## The eight scenarios
-
-1. **The anxious implant patient** (course case 1): anxiety and the written consent conversation.
-2. **Long-standing caries and shame** (course case 2): motivation without judgement.
-3. **Post-extraction instructions and blame** (course case 4): teach-back, then a complaint two days later.
-4. **The undisclosed anticoagulant** (course case 5): a medication history that makes disclosure safe.
-5. **A child, a parent and a first filling:** tell–show–do and the parent's role.
-6. **Toothache and a language barrier:** a child offers to interpret; a professional service is available.
-7. **An angry patient in the waiting area:** safety, de-escalation and limits.
-8. **A suspicious lesion and a refusal:** SPIKES and a patient who does not want to know.
-
-Course case 3, the unrecorded penicillin allergy, is used as a whole-group SBAR exercise. Each trio plays three scenarios; across the room, all eight should be covered.
-
-## Debrief and transfer
-
-The plenary debrief has three phases: **reactions** (how did it feel?), **analysis** (which sentence changed the conversation, which technique was forgotten under pressure, where did a legal duty shape what had to be said?) and **summary** (one phrase to keep, one habit to change, what a clinic would need to make this possible every day). Keep your observer notes: they are useful for the written assignment in class 14.
+Cooper N, Frain J (eds). *ABC of Clinical Communication*. Wiley, 2018, ch. 2, 5–7, 9–10. · Yolov Ts, Yaneva K (eds). *Social medicine, medical ethics and dental public health* (in Bulgarian), 2011, ch. V. · Department case collection for the communication-skills task, 2026/2027. · Health Act, Arts 86–92; Code of Professional Ethics of Dentists.

@@ -1,22 +1,22 @@
 ---
-title: "Dental social medicine, class 13: role plays — student tasks"
+title: "Dental social medicine, class 13: communication in challenging clinical situations — student tasks"
 author: "Kostadin Kostadinov"
-date: "2026-11-28"
+date: "2026-11-29"
 lang: "en"
-description: "Five tasks with model answers: observer checklist, feedback, rewriting ineffective phrases, a paediatric scenario and an SBAR handover for dental communication role plays."
+description: "Five tasks with model answers: analysing a transcript, a bad-news conversation with a refusal, rewriting harmful phrases, a child and a parent, and SBAR and disclosure after an error."
 categories: ["English", "Social Medicine", "Communication", "Dental Medicine", "2026/2027"]
-title-meta: "Dental social medicine, class 13: role plays — student tasks"
+title-meta: "Dental social medicine, class 13: communication in challenging clinical situations — student tasks"
 author-meta: "Kostadin Kostadinov"
-date-meta: "2026-11-28"
+date-meta: "2026-11-29"
 ---
 
 [Slides (PDF)](../2026-2027-classes/dental-socmed-13-en.pdf) · [15-minute reading](../15-minute-learning/dental-social-medicine-role-plays-en.qmd)
 
 ## How to work
 
-Read the [15-minute preparation](../15-minute-learning/dental-social-medicine-role-plays-en.qmd), then use **75 minutes** for the five tasks: **10 + 15 + 15 + 15 + 20 minutes**. The tasks can be done as an alternative to, or after, the role plays in class. They are not graded.
+Read the [15-minute preparation](../15-minute-learning/dental-social-medicine-role-plays-en.qmd), then use **75 minutes** for the five tasks: **10 + 15 + 15 + 15 + 20 minutes**. The tasks apply the lecture's approach — mechanism, recommended structure, helpful and harmful phrases, model dialogue — and can also be practised as role plays in pairs or trios. They are not graded.
 
-## Observer checklist
+## Observation guide (Calgary–Cambridge based)
 
 | Behaviour | Not done | Partly | Done | Exact phrase |
 |---|:-:|:-:|:-:|---|
@@ -52,19 +52,17 @@ Suggestion with an exact phrase: “When she said ‘I've heard it's awful’, y
 
 :::
 
-## Task 2. Turn impressions into feedback — 15 minutes
+## Task 2. A suspicious lesion and a refusal — 15 minutes
 
-Rewrite each comment as specific, behaviour-based feedback using advocacy and inquiry: (a) “You were too cold.” (b) “Good empathy!” (c) “You talked too much.”
+During a check-up you find a persistent white-red patch on the tongue of a 58-year-old smoker whose brother died of cancer. When you start to explain, he says: “I don't want to know. I won't go to any hospital.” (a) Explain the mechanism of his reaction. (b) What does Bulgarian law say about not wanting information and about refusing referral? (c) Write four sentences that follow SPIKES and NURSE.
 
-::: {.callout-note collapse="true" title="Model answer: what you saw, its effect, and a question"}
+::: {.callout-note collapse="true" title="Model answer: separate 'not wanting details' from 'not going'"}
 
-(a) “When the patient said she was frightened, you looked at the screen and went straight to the treatment plan. I noticed she became quieter after that. What were you focusing on at that moment?”
+(a) Fear, shaped by his brother's death, produces avoidance. Not wanting to know is a way of keeping the threat at a distance; it is not yet an informed refusal. The dentist must neither give a diagnosis that does not exist nor hide the need for urgent investigation.
 
-(b) “When you said ‘It took courage to come in today’, the patient relaxed and started to ask questions. That was a clear ‘respecting’ statement — keep it.”
+(b) A patient may refuse to be informed about the disease and prognosis and about planned activities and their risks, unless his condition endangers others; this is recorded in writing, and he may authorise another person to be informed (Health Act, Art. 92(2)–(4)). A capable patient may also refuse referral or treatment; the refusal is certified with his signature or, if he will not sign, by the dentist and a witness, and can be withdrawn at any time (Art. 90).
 
-(c) “You explained five risks in one block without a pause. I wasn't sure the patient took them in. What would happen if you gave two, then asked what worried her most?”
-
-Specific, observable and future-oriented feedback is easier to act on than a verdict ([Rudolph et al., DOI: 10.1097/01266021-200600110-00006](https://doi.org/10.1097/01266021-200600110-00006)).
+(c) “After losing your brother, of course this is frightening.” (pause) “You don't have to hear details you don't want today.” “What I do need you to know is that I can't tell what this is by looking, and it needs a specialist check soon.” “What would make that possible for you — could someone come with you?” Then a concrete referral, a follow-up call and documentation ([Baile et al., DOI: 10.1634/theoncologist.5-4-302](https://doi.org/10.1634/theoncologist.5-4-302); [Back et al., DOI: 10.3322/canjclin.55.3.164](https://doi.org/10.3322/canjclin.55.3.164)).
 
 :::
 
@@ -86,7 +84,7 @@ Rewrite and name the technique: (a) “Stop being a baby, it's just a small pric
 
 :::
 
-## Task 4. Plan scenario 5: a child and a parent — 15 minutes
+## Task 4. A child and an anxious parent (scenario 5) — 15 minutes
 
 A 6-year-old needs a small filling; the nervous parent keeps saying “It won't hurt, don't cry like last time.” Write (a) what you say to the parent before starting, (b) a tell–show–do sequence for the child, and (c) who gives consent under Bulgarian law.
 
@@ -94,7 +92,7 @@ A 6-year-old needs a small filling; the nervous parent keeps saying “It won't 
 
 (a) “Thank you for bringing her. Children pick up a lot from what we say, so I'll use words like ‘sleepy juice’ and ‘tooth tickler’. It helps most if you hold her hand and tell her how well she is doing. Could we leave out ‘hurt’ and ‘cry’?”
 
-(b) *Tell:* “I'm going to put some sleepy juice next to your tooth so it goes to sleep.” *Show:* demonstrate the air–water syringe on her finger, let her hold the mirror. *Do:* proceed, with continuous, specific praise: “You're keeping your mouth wide open — brilliant!” Speak directly to the child throughout ([Roberts et al., DOI: 10.1007/BF03262738](https://doi.org/10.1007/BF03262738)).
+(b) *Tell:* “I'm going to put some sleepy juice next to your tooth so it goes to sleep.” *Show:* show the same step — touch the cotton bud with the numbing gel to her finger and let her hold the mirror (the air–water syringe can be demonstrated separately before it is used). *Do:* proceed, with continuous, specific praise: “You're keeping your mouth wide open — brilliant!” Speak directly to the child throughout ([Roberts et al., DOI: 10.1007/BF03262738](https://doi.org/10.1007/BF03262738)).
 
 (c) For a child under 14, informed consent is given by a parent or guardian (Health Act, Art. 87(4)). The child is still informed in age-appropriate words and asked to cooperate.
 
@@ -116,4 +114,4 @@ A patient told the dentist about a penicillin allergy; it was not recorded, and 
 
 ## Feedback criteria
 
-A complete response uses the checklist behaviours, writes exact phrases, gives feedback as observation plus inquiry, applies named techniques correctly, and links scenarios to consent, records and complaint duties.
+A complete response names the mechanism of the difficulty, follows a recommended structure, writes exact phrases a dentist could say, addresses emotion before information, applies named techniques correctly, and links each scenario to consent, refusal, records or complaint duties.

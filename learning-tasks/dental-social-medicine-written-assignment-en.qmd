@@ -1,20 +1,20 @@
 ---
 title: "Dental social medicine, class 14: written assignment — preparation tasks"
 author: "Kostadin Kostadinov"
-date: "2026-11-28"
+date: "2026-11-29"
 lang: "en"
 description: "Five preparation tasks with model answers for the communication-skills assignment: criteria, problem statements, alternative approaches, dialogue writing and self-assessment."
 categories: ["English", "Social Medicine", "Communication", "Dental Medicine", "2026/2027"]
 title-meta: "Dental social medicine, class 14: written assignment — preparation tasks"
 author-meta: "Kostadin Kostadinov"
-date-meta: "2026-11-28"
+date-meta: "2026-11-29"
 ---
 
 [Slides (PDF)](../2026-2027-classes/dental-socmed-14-en.pdf) · [Assignment handout (PDF)](../2026-2027-classes/dental-socmed-14-en-assignment.pdf) · [15-minute reading](../15-minute-learning/dental-social-medicine-written-assignment-en.qmd)
 
 ## How to work
 
-These are **preparation tasks** for the assignment, not the assignment itself; use **75 minutes**: **10 + 15 + 15 + 15 + 20 minutes**. They use situations that are *not* on the assignment case list, so that your graded text remains your own.
+These are **preparation tasks** for the assignment, not the assignment itself; use **75 minutes**: **10 + 15 + 15 + 15 + 20 minutes**. Some tasks use cases from the assignment list; your submitted analysis must be your own.
 
 ## Task 1. Read the criteria — 10 minutes
 
@@ -84,7 +84,7 @@ Score this paragraph against the three criteria and rewrite it to earn all three
 
 ::: {.callout-note collapse="true" title="Model answer: from slogans to analysis"}
 
-*Assessment.* Structure: weak — no headings, no link between problem and solution. Originality: weak — general statements that fit any case. Depth: absent — no mechanism, no named technique applied, no reflection. Probably 0 points.
+*Assessment.* Structure: weak — no logical link between problem and solution (headings are recommended, not compulsory). Originality: weak — general statements that fit any case. Depth: absent — no mechanism, no named technique applied, no reflection. Probably 0 points.
 
 *Rewrite (for a case of dismissed questions before implant surgery).* “The central problem was that the dentist closed down the patient's question about pain instead of exploring it, so her anxiety remained and she was not prepared for normal post-operative swelling. An alternative would be to respond first to her fear — ‘It sounds as if you're worried this will hurt; that's understandable’ — and then explain in two chunks what she will feel during and after the surgery, which signs are normal and which require a call. Because implant placement is a surgical intervention, this information and her consent must also be in writing (Health Act, Art. 89(1)). A teach-back question — ‘What would you expect to see on the second day?’ — would show whether she had understood. Reflecting on this case, I realise that reassurance can feel kind to the dentist while leaving the patient alone with her uncertainty.”
 
