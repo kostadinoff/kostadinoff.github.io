@@ -598,11 +598,11 @@ window.TEACHING_DATA = {
                   ]
                 },
                 {
-                  title: "Class 6 · Ethical problems in transplantation and in research involving humans",
-                  description: "transplantation concepts and brain death, consent models, the living donor, fair allocation and organ trafficking; the history and principles of research ethics, informed consent, vulnerability, ethics committees and Good Clinical Practice; Bulgarian and EU law (Transplantation Act, Health Act, Medicinal Products Act, Regulation 536/2014).",
+                  title: "Class 6 · Transplantation and research involving humans and animals",
+                  description: "transplantation history and types; brain death and its determination under Ordinance No. 14; consent systems and the Bulgarian objection route; the living donor, children and paired donation; fair allocation by the IAMN algorithm; organ trafficking (Istanbul, WHO, Council of Europe) and xenotransplantation, with notes for dentistry; the history and principles of research ethics, informed consent, vulnerability, placebo (Helsinki 2024), ethics committees under the Health Act and the Medicinal Products Act, Regulation 536/2014 and Good Clinical Practice, research integrity and the three Rs for research with animals. Ten cases with key points.",
                   tags: ["ethics", "transplantation", "organ donation", "research ethics", "clinical trials"],
-                  date: "2026-10-09",
-                  version: "1.0",
+                  date: "2026-11-29",
+                  version: "2.0",
                   files: [{ label: "Slides (PDF)", href: "2026-2027-classes/ethics-06-en.pdf", kind: "pdf" }],
                   links: [
                     { label: "15-minute reading", href: "15-minute-learning/medical-ethics-transplantation-research-en.html" },
@@ -809,11 +809,11 @@ window.TEACHING_DATA = {
                   ]
                 },
                 {
-                  title: "Упражнение 6 · Етични проблеми при трансплантацията и научните изследвания",
-                  description: "понятия в трансплантацията и мозъчна смърт, модели на съгласие, живият донор, справедливо разпределение и търговия с органи; история и принципи на изследователската етика, информирано съгласие, уязвимост, комисии по етика и Добра клинична практика; българската и европейската уредба (ЗТОТК, Закон за здравето, ЗЛПХМ, Регламент 536/2014).",
+                  title: "Упражнение 6 · Трансплантация и изследвания с хора и животни",
+                  description: "история и видове трансплантация; мозъчна смърт и установяването ѝ по Наредба № 14; модели на съгласие и редът за изразяване на несъгласие в България; живият донор, децата и кръстосаното донорство; справедливо разпределение по алгоритъма на ИАМН; трафик на органи (Истанбул, СЗО, Съвет на Европа) и ксенотрансплантация, с бележки за денталната медицина; история и принципи на етиката на изследванията, информирано съгласие, уязвимост, плацебо (Хелзинки 2024), комисии по етика по Закона за здравето и ЗЛПХМ, Регламент 536/2014 и Добра клинична практика, научна почтеност и трите R при изследванията с животни. Десет казуса с ключови моменти.",
                   tags: ["етика", "трансплантация", "донорство", "етика на изследванията", "клинични изпитвания"],
-                  date: "2026-10-09",
-                  version: "1.0",
+                  date: "2026-11-29",
+                  version: "2.0",
                   files: [{ label: "Слайдове (PDF)", href: "2026-2027-classes/ethics-06-bg.pdf", kind: "pdf" }],
                   links: [
                     { label: "15-минутна подготовка", href: "15-minute-learning/medical-ethics-transplantation-research-bg.html" },
@@ -1278,11 +1278,11 @@ window.TEACHING_DATA = {
                   ]
                 },
                 {
-                  title: "Class 6 · Ethical problems in transplantation and in research involving humans",
-                  description: "Shared with medical ethics: transplantation concepts and brain death, consent models, the living donor, fair allocation and organ trafficking; the history and principles of research ethics, informed consent, vulnerability, ethics committees and Good Clinical Practice; Bulgarian and EU law (Transplantation Act, Health Act, Medicinal Products Act, Regulation 536/2014).",
+                  title: "Class 6 · Transplantation and research involving humans and animals",
+                  description: "Shared with medical ethics: transplantation history and types; brain death and its determination under Ordinance No. 14; consent systems and the Bulgarian objection route; the living donor, children and paired donation; fair allocation by the IAMN algorithm; organ trafficking (Istanbul, WHO, Council of Europe) and xenotransplantation, with notes for dentistry; the history and principles of research ethics, informed consent, vulnerability, placebo (Helsinki 2024), ethics committees under the Health Act and the Medicinal Products Act, Regulation 536/2014 and Good Clinical Practice, research integrity and the three Rs for research with animals. Ten cases with key points.",
                   tags: ["ethics", "transplantation", "organ donation", "research ethics", "clinical trials"],
-                  date: "2026-10-09",
-                  version: "1.0",
+                  date: "2026-11-29",
+                  version: "2.0",
                   files: [{ label: "Slides (PDF)", href: "2026-2027-classes/ethics-06-en.pdf", kind: "pdf" }],
                   links: [
                     { label: "15-minute reading", href: "15-minute-learning/medical-ethics-transplantation-research-en.html" },
@@ -1526,11 +1526,11 @@ window.TEACHING_DATA = {
                   ]
                 },
                 {
-                  title: "Упражнение 6 · Етични проблеми при трансплантацията и научните изследвания",
-                  description: "Общо с медицинската етика: понятия в трансплантацията и мозъчна смърт, модели на съгласие, живият донор, справедливо разпределение и търговия с органи; история и принципи на изследователската етика, информирано съгласие, уязвимост, комисии по етика и Добра клинична практика; българската и европейската уредба (ЗТОТК, Закон за здравето, ЗЛПХМ, Регламент 536/2014).",
+                  title: "Упражнение 6 · Трансплантация и изследвания с хора и животни",
+                  description: "Общо с медицинската етика: история и видове трансплантация; мозъчна смърт и установяването ѝ по Наредба № 14; модели на съгласие и редът за изразяване на несъгласие в България; живият донор, децата и кръстосаното донорство; справедливо разпределение по алгоритъма на ИАМН; трафик на органи (Истанбул, СЗО, Съвет на Европа) и ксенотрансплантация, с бележки за денталната медицина; история и принципи на етиката на изследванията, информирано съгласие, уязвимост, плацебо (Хелзинки 2024), комисии по етика по Закона за здравето и ЗЛПХМ, Регламент 536/2014 и Добра клинична практика, научна почтеност и трите R при изследванията с животни. Десет казуса с ключови моменти.",
                   tags: ["етика", "трансплантация", "донорство", "етика на изследванията", "клинични изпитвания"],
-                  date: "2026-10-09",
-                  version: "1.0",
+                  date: "2026-11-29",
+                  version: "2.0",
                   files: [{ label: "Слайдове (PDF)", href: "2026-2027-classes/ethics-06-bg.pdf", kind: "pdf" }],
                   links: [
                     { label: "15-минутна подготовка", href: "15-minute-learning/medical-ethics-transplantation-research-bg.html" },
