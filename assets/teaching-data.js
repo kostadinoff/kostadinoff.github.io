@@ -611,10 +611,10 @@ window.TEACHING_DATA = {
                 },
                 {
                   title: "Class 7 · Ethical and legal aspects of human reproduction",
-                  description: "reproductive autonomy; contraception, minors and reproductive coercion; abortion — moral positions, the Bulgarian regime (12 and 20 weeks), conscientious objection; sterilisation and its legal status; assisted reproduction (Ordinance N-2/2023), donation of gametes and embryos, number and fate of embryos, posthumous reproduction, parentage under the Family Code, single women and female couples, surrogacy.",
+                  description: "Reproductive autonomy; contraception and minors; abortion and conscientious objection; sterilisation; assisted reproduction, donors and embryos; prenatal screening and diagnosis, PGT, CRISPR and mitochondrial donation — 73 pages, 10 cases with key points; Bulgarian and comparative law; 90 minutes.",
                   tags: ["ethics", "reproduction", "abortion", "sterilisation", "assisted reproduction", "surrogacy"],
-                  date: "2026-10-24",
-                  version: "1.0",
+                  date: "2026-11-29",
+                  version: "2.0",
                   files: [{ label: "Slides (PDF)", href: "2026-2027-classes/ethics-07-en.pdf", kind: "pdf" }],
                   links: [
                     { label: "15-minute reading", href: "15-minute-learning/medical-ethics-reproduction-en.html" },
@@ -774,10 +774,10 @@ window.TEACHING_DATA = {
                 },
                 {
                   title: "Упражнение 3 · Медицинска тайна",
-                  description: "Понятие и етични основания, здравна информация и допустимо предоставяне по Закона за здравето, специалните правила за ХИВ (Наредба № 47/2009), степени на нарушение, дигитална поверителност и уведомяване при пробив, и четирите вида отговорност на лекаря: дисциплинарна, административна (включително съсловна), наказателна и гражданска.",
+                  description: "Медицинска тайна: етични основания, българско право, ХИВ, генетична информация, ЕСПЧ, дигитална поверителност и четирите вида отговорност — 52 страници, 10 казуса с ключови моменти; 90 минути.",
                   tags: ["етика", "медицинска тайна", "здравно законодателство", "правна отговорност"],
-                  date: "2026-11-12",
-                  version: "1.1",
+                  date: "2026-11-29",
+                  version: "2.0",
                   files: [{ label: "Слайдове (PDF)", href: "2026-2027-classes/ethics-03-bg.pdf", kind: "pdf" }],
                   links: [
                     { label: "15-минутна подготовка", href: "15-minute-learning/medical-ethics-confidentiality-bg.html" },
@@ -822,10 +822,10 @@ window.TEACHING_DATA = {
                 },
                 {
                   title: "Упражнение 7 · Етични и правни аспекти на човешката репродукция",
-                  description: "репродуктивна автономност; контрацепция, непълнолетни и репродуктивна принуда; аборт — морални позиции, българският режим (12 и 20 седмици), възражение по съвест; стерилизация и правният ѝ статус; асистирана репродукция (Наредба № Н-2/2023), даряване на гамети и ембриони, брой и съдба на ембрионите, посмъртна репродукция, произход по Семейния кодекс, самотни жени и двойки жени, заместващо майчинство.",
+                  description: "Репродуктивна автономност; контрацепция и непълнолетни; аборт и възражение по съвест; стерилизация; асистирана репродукция, донорство и ембриони; пренатален скрининг и диагноза, ПГТ, CRISPR и митохондриално даряване — 73 страници, 10 казуса с ключови моменти; българско и сравнително право; 90 минути.",
                   tags: ["етика", "репродукция", "аборт", "стерилизация", "асистирана репродукция", "заместващо майчинство"],
-                  date: "2026-10-24",
-                  version: "1.0",
+                  date: "2026-11-29",
+                  version: "2.0",
                   files: [{ label: "Слайдове (PDF)", href: "2026-2027-classes/ethics-07-bg.pdf", kind: "pdf" }],
                   links: [
                     { label: "15-минутна подготовка", href: "15-minute-learning/medical-ethics-reproduction-bg.html" },
@@ -1291,10 +1291,10 @@ window.TEACHING_DATA = {
                 },
                 {
                   title: "Class 7 · Ethical and legal aspects of human reproduction",
-                  description: "reproductive autonomy; contraception, minors and reproductive coercion; abortion — moral positions, the Bulgarian regime (12 and 20 weeks), conscientious objection; sterilisation and its legal status; assisted reproduction (Ordinance N-2/2023), donation of gametes and embryos, number and fate of embryos, posthumous reproduction, parentage under the Family Code, single women and female couples, surrogacy.",
+                  description: "Reproductive autonomy; contraception and minors; abortion and conscientious objection; sterilisation; assisted reproduction, donors and embryos; prenatal screening and diagnosis, PGT, CRISPR and mitochondrial donation — 73 pages, 10 cases with key points; Bulgarian and comparative law; 90 minutes.",
                   tags: ["ethics", "reproduction", "abortion", "sterilisation", "assisted reproduction", "surrogacy"],
-                  date: "2026-10-24",
-                  version: "1.0",
+                  date: "2026-11-29",
+                  version: "2.0",
                   files: [{ label: "Slides (PDF)", href: "2026-2027-classes/ethics-07-en.pdf", kind: "pdf" }],
                   links: [
                     { label: "15-minute reading", href: "15-minute-learning/medical-ethics-reproduction-en.html" },
@@ -1491,10 +1491,10 @@ window.TEACHING_DATA = {
                 },
                 {
                   title: "Упражнение 3 · Медицинска тайна",
-                  description: "Общо с медицинската етика: здравна информация и допустимо предоставяне по Закона за здравето, специалните правила за ХИВ (Наредба № 47/2009), степени на нарушение, дигитална поверителност и уведомяване при пробив, и четирите вида отговорност: дисциплинарна, административна (включително съсловна), наказателна и гражданска.",
+                  description: "Медицинска тайна: етични основания, българско право, ХИВ, генетична информация, ЕСПЧ, дигитална поверителност и четирите вида отговорност — 52 страници, 10 казуса с ключови моменти; 90 минути.",
                   tags: ["етика", "медицинска тайна", "здравно законодателство", "правна отговорност"],
-                  date: "2026-11-12",
-                  version: "1.1",
+                  date: "2026-11-29",
+                  version: "2.0",
                   files: [{ label: "Слайдове (PDF)", href: "2026-2027-classes/ethics-03-bg.pdf", kind: "pdf" }],
                   links: [
                     { label: "15-минутна подготовка", href: "15-minute-learning/medical-ethics-confidentiality-bg.html" },
@@ -1539,10 +1539,10 @@ window.TEACHING_DATA = {
                 },
                 {
                   title: "Упражнение 7 · Етични и правни аспекти на човешката репродукция",
-                  description: "репродуктивна автономност; контрацепция, непълнолетни и репродуктивна принуда; аборт — морални позиции, българският режим (12 и 20 седмици), възражение по съвест; стерилизация и правният ѝ статус; асистирана репродукция (Наредба № Н-2/2023), даряване на гамети и ембриони, брой и съдба на ембрионите, посмъртна репродукция, произход по Семейния кодекс, самотни жени и двойки жени, заместващо майчинство.",
+                  description: "Репродуктивна автономност; контрацепция и непълнолетни; аборт и възражение по съвест; стерилизация; асистирана репродукция, донорство и ембриони; пренатален скрининг и диагноза, ПГТ, CRISPR и митохондриално даряване — 73 страници, 10 казуса с ключови моменти; българско и сравнително право; 90 минути.",
                   tags: ["етика", "репродукция", "аборт", "стерилизация", "асистирана репродукция", "заместващо майчинство"],
-                  date: "2026-10-24",
-                  version: "1.0",
+                  date: "2026-11-29",
+                  version: "2.0",
                   files: [{ label: "Слайдове (PDF)", href: "2026-2027-classes/ethics-07-bg.pdf", kind: "pdf" }],
                   links: [
                     { label: "15-минутна подготовка", href: "15-minute-learning/medical-ethics-reproduction-bg.html" },

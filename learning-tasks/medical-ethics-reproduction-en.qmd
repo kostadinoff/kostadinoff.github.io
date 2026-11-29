@@ -2,123 +2,195 @@
 title: "Medical ethics, class 7: contraception, abortion, sterilisation and assisted reproduction"
 author: "Kostadin Kostadinov"
 date: 2026-10-24
+date-modified: 2026-11-29
 lang: en
-description: "75 minutes of group work after the 15-minute reading: sterilisation after a difficult delivery, conscientious objection and an expiring time limit, embryos after separation and after a husband's death, a female couple and surrogacy abroad. With self-check answers."
+description: "Ten cases in five 15-minute tasks, with collapsible model answers; updated Bulgarian law and clinical distinctions."
 categories: [English, Medical Ethics, Assignment, "Medicine | 2nd year", "Dental Medicine", "2026/2027"]
 title-meta: "Medical ethics, class 7: contraception, abortion, sterilisation and assisted reproduction"
 author-meta: "Kostadin Kostadinov"
 date-meta: 2026-10-24
 ---
 
-[15-minute reading](../15-minute-learning/medical-ethics-reproduction-en.qmd) · [Slides (PDF)](../2026-2027-classes/ethics-07-en.pdf) · [Български](medical-ethics-reproduction-bg.qmd)
+[15-minute reading](../15-minute-learning/medical-ethics-reproduction-en.qmd) · [Slides (PDF)](../2026-2027-classes/ethics-07-en.pdf)
 
-## How to work
+Preparation: **15 minutes**; this workshop: **75 minutes**. The PDF deck provides a separate 90-minute seminar route. Work in groups of three or four, write your answer before opening the key, and identify what further facts could change it. All cases are fictional teaching constructions.
 
-Read the preparation material first, then work in groups of three or four. The reading takes **15 minutes** and the tasks **75 minutes** — one 90-minute class. Choose a discussion lead, a note-taker and a spokesperson, and rotate the roles between tasks. Open each self-check answer only after you have written down your own reasoning.
+Each task takes 15 minutes: 8 minutes for two cases, 5 minutes to compare the model answers, 2 minutes to agree what you would say and document. In Task 5, use the last two minutes for an individual answer naming one rule and one unresolved question.
 
-**All persons, events and circumstances are fictional** and do not describe a real patient. The cases are adapted from the course case bank. Work with the information given and say what else you would like to know. The cases train ethical and legal judgement; in a real case they do not replace advice from the head of the facility, an ethics committee or a lawyer.
+## Task 1 — 15 minutes
 
-**Submit one group answer** with the corrected statements and the analysis of the four cases. Each student completes the individual task at the end. You are assessed on the accurate use of concepts, the correct Bulgarian legal basis, and an answer in which the decision stays with the patient and no one is abandoned.
+### Case 5: Advice at sixteen
 
-## Task 1. True or false — 10 minutes
+A 16-year-old asks privately for contraceptive counselling and a prescription. She fears her father’s reaction and says her older partner sometimes prevents condom use. There is no immediate medical emergency.
 
-Rewrite each statement in one or two sentences. Explain what is wrong and name the applicable rule.
+1. Which part can proceed independently?
+1. Is prescribing the same legal activity as counselling?
+1. How will you assess safety and explain confidentiality?
 
-1. "The morning-after pill is an early abortion."
-2. "A 16-year-old cannot get contraceptive counselling without a parent."
-3. "A physician opposed to abortion need not tell the patient where she can have one."
-4. "A woman who had an abortion outside a hospital is criminally liable."
-5. "If an adult patient consents, the physician may perform a sterilisation."
-6. "A sperm donor may ask to be registered as the father."
+::: {.callout-note collapse="true" title="Model answer"}
 
-::: {.callout-note collapse="true" title="Answer: six corrections"}
+**Law and assessment.** Ordinance No. 8/2018 specifies the activities allowed without parental consent under Art. 87(3). Do not extend this automatically to treatment or a prescription. Assess the facts for child-protection duties under Art. 7.
 
-Emergency contraception acts before an established pregnancy — it prevents or delays ovulation — and does not end a pregnancy. From the age of 16, health consultations, preventive examinations and tests do not require parental consent (Health Act, Art. 87(3)); treatment also needs a parent's consent (Art. 87(2)).
-
-The Code of Professional Ethics (Art. 32) allows refusal to take part personally in terminating a normal pregnancy, but not obstruction: the patient must receive timely, accurate information and referral. The pregnant woman bears no criminal liability (Criminal Code, Art. 126(4)) — the person who performed the abortion is punished.
-
-The Health Act delegates sterilisation to an ordinance (Art. 128(3)); in Bulgaria it is performed only on medical grounds, and causing loss of reproductive capacity is grievous bodily harm (Criminal Code, Art. 128(2)). A donor does not become a parent: donation is anonymous (Health Act, Art. 132(2)), the mother is the birth mother (Family Code, Art. 60) and the father is the husband by presumption (Art. 61), who cannot contest paternity after giving consent (Art. 62(6)).
+**Communication and action.** Speak alone, assess coercion and immediate risk, explain confidentiality limits before eliciting further information. Offer the counselling within the lawful scope and organise any further care without abandoning her or promising secrecy that cannot be kept.
 
 :::
 
-## Task 2. A decision after a difficult delivery — 15 minutes
+### Case 6: A high-risk result is not a diagnosis
 
-### Case A: "It will be best this way"
+At 13 weeks, a patient receives a high-risk NIPT result. The clinic receptionist tells her that the fetus “definitely has trisomy” and that she must decide about abortion that day. She has not met a genetic counsellor.
 
-A 36-year-old woman delivers her third child by emergency caesarean section after severe pre-eclampsia. Twelve hours later she is exhausted, on analgesics and worried about her newborn in neonatal care. Her husband insists on permanent sterilisation before discharge; she quietly agrees that "it will be best this way". In private she admits that they never discussed irreversibility and that she fears he will leave her if she refuses. She has no condition that would make a future pregnancy contraindicated.
+1. What does the result establish?
+1. What should be offered before any irreversible decision?
+1. Does a genetic finding automatically satisfy abortion criteria?
 
-**Questions.** Is her consent valid? What weight do the family intention and the husband's view carry? What does Bulgarian law allow? What will you offer her today?
+::: {.callout-note collapse="true" title="Model answer"}
 
-::: {.callout-note collapse="true" title="Answer: freedom, time and the legal framework"}
+**Law and assessment.** NIPT is screening. Offer specialist interpretation and diagnostic testing; do not base an irreversible decision on NIPT alone. Ordinance No. 2/1990 medical grounds require individual assessment and the prescribed commission; a positive screening result is not an automatic authorisation.
 
-Consent is neither free nor informed: exhaustion, medication, fear of the partner and no discussion of irreversibility. The earlier family intention matters for the conversation but does not replace her will; the husband has no veto and cannot decide for her.
-
-Legally, sterilisation in Bulgaria is performed only on medical grounds (Health Act, Art. 128(3)); there are none here — pre-eclampsia in this pregnancy does not by itself make a future pregnancy contraindicated, and that assessment needs a calm consultation. Causing loss of reproductive capacity without a legal basis is grievous bodily harm (Criminal Code, Art. 128(2)).
-
-A good response: a private conversation, a safety assessment and, if there are signs of pressure, support; an effective reversible method on discharge (an intrauterine device or implant); a consultation after recovery. Postponement here protects autonomy rather than removing it.
+**Communication and action.** Correct the false certainty promptly; explain the positive predictive value, confirmation options, timing, and the right to decline. Discuss support and lawful options without directing the reproductive decision. Clinical urgency must not become invented pressure.
 
 :::
 
-## Task 3. Conscience and an expiring time limit — 15 minutes
+## Task 2 — 15 minutes
 
-### Case B: "You have time to think"
+### Case 1: A decision after a difficult delivery
 
-A patient at the end of her 11th gestational week asks for abortion on request. The physician says that for religious reasons he does not perform abortions, does not tell her where she can have one, and books a follow-up in two weeks so that she has "time to think". Another specialist in the area accepts only with a referral. When the woman finds information on her own, the time limit has almost expired.
+A 36-year-old woman delivers her third child by emergency caesarean section after severe pre-eclampsia. Twelve hours later, exhausted and on analgesics, she "quietly confirms" her husband's insistence on permanent sterilisation before discharge. In private she admits that they never discussed irreversibility and that she fears he will leave her if she refuses. Her condition allows the decision to be postponed and a reversible method to be used.
 
-**Questions.** What does Art. 32 of the Code allow and what not? What is the difference between refusal and obstruction? Who is responsible for organising the service?
+1. Is consent given in exhaustion, under medication and in fear of the partner valid?
+1. What weight does an earlier "family intention" carry? Does the husband have a say in the decision?
+1. Why does irreversibility require discussion of reversible alternatives?
+1. Is postponement a protection of autonomy or paternalism? What follows from the Bulgarian rules?
 
-::: {.callout-note collapse="true" title="Answer: a right to refuse — yes; a right to block — no"}
+::: {.callout-note collapse="true" title="Model answer"}
 
-Art. 32 of the Code of Professional Ethics gives the physician a right to refuse personal participation in terminating a normal pregnancy. It gives no right to withhold information or to delay the patient until the 12-week limit in Ordinance No. 2/1990 (Art. 7) expires. "Waiting" here is not a medical recommendation but a covert attempt to change her decision.
+**Law and assessment.** A signature during pain, sedation and fear does not establish informed, voluntary consent. Assess her actual understanding and pressure. Bulgarian teaching practice is sterilisation on medical grounds; Art. 128(3) itself delegates the conditions to an ordinance.
 
-The physician should have declared the refusal in good time, given accurate information and referred the patient. The facility is responsible for organising the service — it cannot depend on the convictions of its only specialist. The European Court requires real access to what is lawful (*Tysiąc v. Poland*, *R.R. v. Poland*). On medical grounds or in an emergency, conscientious refusal is not allowed.
-
-:::
-
-## Task 4. Embryos after separation and after death — 20 minutes
-
-### Case C: two embryos, two stories
-
-**Version 1.** A married couple created embryos before the woman's cancer treatment; two remain frozen. The couple separate. The woman has no other chance of a genetic child and asks for a transfer; the man withdraws his consent. The form does not say what happens on divorce.
-
-**Version 2.** Another couple has three frozen embryos. The husband dies in a car crash. In the informed consent he wrote that after his death the embryos may be transferred to his wife. Eight months later she asks for a transfer; his parents want the "grandchild" born by a surrogate if she changes her mind.
-
-**Questions.** What does the clinic do in each version? What are the time limits and conditions under Ordinance N-2? Who will be the child's father in version 2, and will the child inherit?
-
-::: {.callout-note collapse="true" title="Answer: consent of both; strict conditions after death"}
-
-**Version 1.** The embryos were created with joint consent; after required consent is withdrawn no transfer takes place until the dispute is resolved, and the clinic should not destroy the material merely because the period is about to expire while the dispute continues. In *Evans v. the United Kingdom* (2007) the European Court found no violation in a similar situation. The lesson is staged consent that anticipates separation, death and expiry of the storage period.
-
-**Version 2.** Transfer is allowed only if all of the following hold: a written statement by the deceased made during life; the recipient is the same wife named in that document; **no less than 12 and no more than 36 months** have passed; she has had psychological counselling and been informed in writing of the consequences (Ordinance N-2, Annex 1, item 5.9). At eight months she must wait. His parents cannot dispose of the embryos (item 5.10), and surrogacy is prohibited (item 5.7.9).
-
-The child will be born more than 300 days after the death — the presumption in Family Code Art. 61 does not apply, so the child has no legal parentage from the deceased; nor is the child his heir, having not been conceived when the succession opened (Inheritance Act, Art. 2). That is why the standard requires the woman to be informed in writing.
+**Communication and action.** Speak privately; assess medical indications after recovery, discuss suitable reversible options and safety support. The partner has no veto. Deferral protects this patient’s unpressured decision; do not imply that all planned postpartum sterilisation is intrinsically unethical.
 
 :::
 
-## Task 5. Family forms and surrogacy abroad — 15 minutes
+### Case 2: Conscience and an expiring time limit
 
-### Case D: the form and the journey
+A patient at the end of her 11th gestational week requests abortion on request. The physician says that for religious reasons he does not perform abortions, does not tell her where she can have it, and books a follow-up in two weeks so that she has "time to think". Another specialist in the area accepts only with a referral. When the woman finds information on her own, the legal time limit has almost expired. The physician claims he broke no rule because he is not obliged to take part personally.
 
-Two women have lived together for eight years. One asks for treatment with donor sperm; the specialist refuses because the child "needs a father", and the form has fields only for "husband" and "wife". The brother of the other woman and his wife plan a surrogate pregnancy in a country where it is commercial and ask their Bulgarian gynaecologist whether they will be registered as parents when they return.
+1. What is the difference between refusing personal participation and obstructing access?
+1. What duties of information and continuity of care does Art. 32 of the Code leave in place?
+1. Can "waiting" be a medical recommendation when it aims to change the decision?
+1. How should the service be organised so that conscience is respected and the patient protected?
 
-**Questions.** Which criteria are medically relevant? What will the parentage of the two women's child be? What must the gynaecologist honestly explain to the second couple?
+::: {.callout-note collapse="true" title="Model answer"}
 
-::: {.callout-note collapse="true" title="Answer: medical criteria, honest legal information"}
+**Law and assessment.** Code Art. 32 permits refusal of personal participation in terminating a normal pregnancy. It does not itself set out a detailed referral pathway. Duties of truthful information, continuity and urgent care remain; a two-week delay can defeat lawful access.
 
-The law requires a medical basis and the consent of the persons wishing to have offspring (Health Act, Arts 129–130); a single woman can be treated with donor sperm. A refusal based only on sexual orientation or on a vague "interest of the child" is discriminatory; criteria must be specific, medical and applied consistently. Only the birth mother will be a legal parent (Family Code, Art. 60); the second woman has no parental link because Bulgarian law does not recognise same-sex unions (see *Koilova and Babulkova v. Bulgaria*, 2023, and the CJEU "Pancharevo" case, 2021).
-
-For the second couple: surrogacy is prohibited in Bulgaria (Ordinance N-2, item 5.7.9) and the mother is the woman who gave birth (Family Code, Art. 60(2)); a foreign contract does not change this automatically. Recognition of parentage requires legal advice; the child's right to identity is protected (*Mennesson v. France*, 2014). The gynaecologist informs honestly, without judging and without acting as an intermediary; the ethical risks — exploitation of the woman who carries the pregnancy and the child as the object of a contract — deserve an open conversation.
+**Communication and action.** State the objection early, provide accurate information and arrange a timely alternative through the facility. Escalate a threatened deadline. Do not import the UK Abortion Act as Bulgarian law. Tysiąc and R.R. concern effective access and safeguards.
 
 :::
 
-## Individual final task — 5 minutes
+## Task 3 — 15 minutes
 
-Answer briefly without opening the answers:
+### Case 3: The embryos after the separation
 
-1. Name the three time limits in the Bulgarian abortion regime and who decides at each.
-2. Say who is the mother and who is the father of a child born after egg donation in a marriage where the husband gave written consent.
-3. Write what you would say to a patient who asks for sterilisation "simply because I do not want children".
+A married couple created four embryos before the woman's cancer treatment. One was transferred without success, three were frozen. Two years later the couple separate. The woman no longer has a realistic chance of using her own eggs and asks for a transfer. The man withdraws his consent. The form contains a general consent to storage but does not say what happens on divorce, and the storage period is about to expire.
 
-### Feedback criteria
+1. Which weighs more: the last chance of genetic motherhood or the refusal of genetic parenthood?
+1. Can the original consent be read as an irrevocable promise?
+1. What should the clinic do while the dispute is unresolved?
+1. How could staged consent reduce such conflicts?
 
-A complete answer distinguishes contraception, sterilisation and abortion; cites the correct provisions — Health Act, Arts 87, 126–136; Ordinance No. 2/1990, Arts 7, 12, 15; Code of Professional Ethics, Art. 32; Criminal Code, Arts 126 and 128; Ordinance N-2/2023 (items 5.5, 5.7.9, 5.9, 5.10); Family Code, Arts 60–62. In case A it puts free consent and the legal framework before convenience; in case B it separates refusal from obstruction; in case C it applies the cumulative conditions and their consequences for parentage; in case D it separates medical criteria from personal morality. Listing principles without applying them to the facts does not complete the task.
+::: {.callout-note collapse="true" title="Model answer"}
+
+**Law and assessment.** The right not to become a genetic parent must be considered alongside the last chance of genetic motherhood. Original consent is not an irrevocable promise. Evans is comparative and does not itself decide Bulgarian procedure.
+
+**Communication and action.** Do not transfer after necessary consent is withdrawn. Check the consent, storage agreement and Art. 71 before expiry; obtain legal advice promptly. A dispute does not automatically suspend the statutory storage rules or authorise indefinite storage.
+
+:::
+
+### Case 4: The family that does not fit the form
+
+A 30-year-old woman asks for treatment with donor sperm. She has lived with another woman for eight years and the two will raise the child together. The specialist says the child "needs a father" and the clinic does not want a "social experiment". The form has fields only for "husband" and "wife", but the clinic's rules exclude no one expressly. The patient asks which medical or legal grounds require the refusal and how the donor's identity will be protected.
+
+1. Which criteria are medically relevant and which express a personal family ideal?
+1. Can a vague appeal to "the interest of the child" justify different treatment?
+1. What are the legal consequences for the child's parentage, and how can they be explained without moral judgement?
+1. How should donor anonymity and future disclosure to the child be discussed?
+
+::: {.callout-note collapse="true" title="Model answer"}
+
+**Law and assessment.** Apply medically relevant eligibility criteria under Arts 129–130, not a personal family ideal. A clinic form is not law. Explain that domestic parentage follows the Family Code; cross-border recognition is a separate question.
+
+**Communication and action.** Offer a reasoned assessment and genetic counselling without prejudice. Explain donor anonymity accurately: record retention does not create a right to identifying information at 30 years. The partner should not be promised automatic legal parenthood.
+
+:::
+
+## Task 4 — 15 minutes
+
+### Case 7: A sister offers eggs
+
+A 39-year-old offers eggs to her sister. Their parents insist that “family must help”; the clinic proposes omitting PGT-A to avoid delay and promises permanent anonymity.
+
+1. Which consent and donor rules matter?
+1. Is this anonymous donation?
+1. Can the test simply be omitted?
+
+::: {.callout-note collapse="true" title="Model answer"}
+
+**Law and assessment.** Related donation is allowed under Art. 12, but voluntariness remains essential. At 38 or above PGT-A is required by Art. 13(1)(1). Independent assessment, notarised consent and withdrawal until fertilisation apply. Related donation does not promise anonymity between the sisters.
+
+**Communication and action.** See the donor independently; explore pressure and risks. Explain what information can be shared under Art. 14(4), costs versus payment, and what the test cannot guarantee. Family solidarity is not a substitute for consent.
+
+:::
+
+### Case 8: Choose a healthy child — and a boy
+
+A couple carrying a known monogenic disorder accept IVF with PGT-M. The clinic offers routine PGT-A as a guarantee of success and sex selection for “family balance”.
+
+1. Which tests answer which questions?
+1. What is prohibited?
+1. How should uncertainty be explained?
+
+::: {.callout-note collapse="true" title="Model answer"}
+
+**Law and assessment.** PGT-M targets the familial disorder; PGT-A screens chromosome number and does not guarantee live birth. Health Act Art. 135(1) prohibits sex selection except to prevent sex-linked hereditary disease. A wish for family balance is not that exception.
+
+**Communication and action.** Discuss false or uncertain results, embryo options, realistic live-birth outcomes and prenatal follow-up. Avoid equating disability with lack of worth. Offer appropriate genetics advice and refuse misleading promises or an unlawful indication.
+
+:::
+
+## Task 5 — 15 minutes
+
+### Case 9: An embryo-editing offer
+
+A private overseas clinic offers to edit embryos with CRISPR to prevent an inherited disorder. It reports laboratory success but no reliable long-term follow-up. The couple ask their Bulgarian physician to describe it as established treatment.
+
+1. How does this differ from PGT or somatic treatment?
+1. What limits apply in Bulgaria?
+1. What alternatives deserve discussion?
+
+::: {.callout-note collapse="true" title="Model answer"}
+
+**Law and assessment.** Editing for reproduction seeks heritable change. Oviedo Art. 13 and Health Act Art. 135(4) do not allow intended modification of descendants. An overseas advertisement or consent does not make it lawful clinical care in Bulgaria.
+
+**Communication and action.** Explain off-target changes, mosaicism and uncertainty for future generations without promising safety. Discuss PGT where appropriate, donor material and other acceptable options. Continue ordinary care and offer independent genetics counselling.
+
+:::
+
+### Case 10: A mitochondrial disease in the maternal line
+
+A woman with pathogenic mitochondrial DNA variants asks for the British donation technique. Her partner calls it a guaranteed cure and says the donor will become a third legal parent.
+
+1. What changes biologically?
+1. What does the evidence show?
+1. What should be said about access and parentage?
+
+::: {.callout-note collapse="true" title="Model answer"}
+
+**Law and assessment.** Mitochondrial donation aims to reduce transmission of mtDNA disease; it does not replace all maternal genetic material. The UK has a specific licensing regime; it is not a Bulgarian authorisation. Legal parenthood cannot be inferred from genetic contribution.
+
+**Communication and action.** Explain residual mutant mtDNA, follow-up limits and realistic alternatives including suitable PGT or donor eggs. Seek specialist and jurisdiction-specific legal advice. Avoid “guaranteed cure” and “three parents” as clinical descriptions.
+
+:::
+
+## Feedback criteria
+
+A reasoned answer identifies the decision, the relevant Bulgarian provision and the interests in conflict; compares lawful alternatives; states an action, a communication plan and what to record. Ethical disagreement is acceptable when its reasons are explicit. Distinguish a clinical recommendation, a legal requirement and a rule from another jurisdiction.
