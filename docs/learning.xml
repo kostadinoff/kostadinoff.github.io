@@ -280,6 +280,118 @@
   <pubDate>Sat, 28 Nov 2026 22:00:00 GMT</pubDate>
 </item>
 <item>
+  <title>Корелация и проста линейна регресия</title>
+  <dc:creator>Костадин Костадинов</dc:creator>
+  <link>https://kostadinoff.github.io/15-minute-learning/medical-statistics-correlation-regression-bg.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+
+<p><a href="../2026-2027-classes/stat-06-bg.pdf">Слайдове (PDF)</a> · <a href="../learning-tasks/medical-statistics-correlation-regression-bg.html">Пет задачи</a> · <a href="../2026-2027-classes/stat-06-bg-homework.pdf">Домашна работа (PDF)</a></p>
+<p>Отделете <strong>15 минути</strong> за четене и проследяване на изчисленията. Основата е учебникът по медицинска статистика, с. 126–129 и 133–144, и листът с формули, с. 4. Алгоритъмът за Spearman с равни стойности и разграничаването на двата прогнозни интервала допълват изложението. Всички пациентски данни са учебни. В края на упражнение 6 текущата проверка е по <strong>χ² и правилото на трите сигми</strong>, темата от предишното упражнение.</p>
+<section id="най-напред-диаграма" class="level2">
+<h2 class="anchored" data-anchor-id="най-напред-диаграма">Най-напред диаграма</h2>
+<p>При две количествени измервания върху един и същ пациент всяка точка на диаграмата представя <strong>една двойка X, Y</strong>. Хоризонтално нанасяме X, вертикално — Y. Проверяваме посоката, формата, разсейването и отделните необичайни точки. Едни и същи пациенти с многократни измервания не образуват независими нови наблюдения.</p>
+<p>Примерът е с ИТМ (X, kg/m²) и систолно налягане (Y, mmHg) при осем пациенти:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">X</th>
+<th style="text-align: right;">20</th>
+<th style="text-align: right;">22</th>
+<th style="text-align: right;">24</th>
+<th style="text-align: right;">26</th>
+<th style="text-align: right;">28</th>
+<th style="text-align: right;">30</th>
+<th style="text-align: right;">32</th>
+<th style="text-align: right;">34</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Y</td>
+<td style="text-align: right;">112</td>
+<td style="text-align: right;">124</td>
+<td style="text-align: right;">114</td>
+<td style="text-align: right;">130</td>
+<td style="text-align: right;">122</td>
+<td style="text-align: right;">136</td>
+<td style="text-align: right;">128</td>
+<td style="text-align: right;">138</td>
+</tr>
+</tbody>
+</table>
+<p>Тенденцията е възходяща, но не всеки следващ пациент има по-високо налягане. Корелацията описва обща закономерност, а не задължително индивидуално съответствие.</p>
+</section>
+<section id="ковариация-и-pearson" class="level2">
+<h2 class="anchored" data-anchor-id="ковариация-и-pearson">Ковариация и Pearson</h2>
+<p>Ковариацията е средно произведение на отклоненията:</p>
+<p><img src="https://latex.codecogs.com/png.latex?%5Coperatorname%7Bcov%7D(X,Y)=%5Cfrac%7B%5Csum(X_i-%5Cbar%20X)(Y_i-%5Cbar%20Y)%7D%7Bn-1%7D."></p>
+<p>Еднопосочните отклонения от средните дават положително произведение, противопосочните — отрицателно. Ковариацията обаче зависи от мерните единици. Pearson я стандартизира чрез стандартните отклонения:</p>
+<p><img src="https://latex.codecogs.com/png.latex?r=%5Cfrac%7B%5Csum(X_i-%5Cbar%20X)(Y_i-%5Cbar%20Y)%7D%7B%5Csqrt%7B%5Csum(X_i-%5Cbar%20X)%5E2%5Csum(Y_i-%5Cbar%20Y)%5E2%7D%7D."></p>
+<p>За примера <img src="https://latex.codecogs.com/png.latex?%5Cbar%20X=27">, <img src="https://latex.codecogs.com/png.latex?%5Cbar%20Y=125%7B,%7D5">; сборовете са съответно 260, 168 и 622. Затова ковариацията е <img src="https://latex.codecogs.com/png.latex?260/7=37%7B,%7D14">, а <img src="https://latex.codecogs.com/png.latex?r=260/%5Csqrt%7B168%5Ctimes622%7D=0%7B,%7D80431">.</p>
+<p>r е безразмерно число от −1 до +1. Знакът показва <strong>посока</strong>, абсолютната стойност — <strong>сила на линейната връзка</strong>. Корелация −0,8 е по-силна от +0,3. При размяна на X и Y r не се променя. При константна променлива r не е определен. Стойност близо до нула не изключва нелинейна зависимост: например при симетрични X и <img src="https://latex.codecogs.com/png.latex?Y=X%5E2"> r може да е точно нула.</p>
+<p>Ориентировъчната скала на учебника за <img src="https://latex.codecogs.com/png.latex?%7Cr%7C"> е: 0–0,10 пренебрежимо слаба; 0,10–0,30 слаба; 0,30–0,50 умерена; 0,50–0,70 силна; 0,70–0,90 много силна; 0,90–1 почти перфектна или перфектна. Границите се допират и не са абсолютни клинични прагове. Посочвайте коефициента заедно с контекста. Това е различна скала от тази за φ.</p>
+</section>
+<section id="от-извадката-към-популацията" class="level2">
+<h2 class="anchored" data-anchor-id="от-извадката-към-популацията">От извадката към популацията</h2>
+<p>r оценява популационната корелация <strong>ρ</strong>. Двустранните хипотези са <img src="https://latex.codecogs.com/png.latex?H_0:%5Crho=0"> и <img src="https://latex.codecogs.com/png.latex?H_1:%5Crho%5Cne0">; не включваме „статистически значима“ в самата хипотеза.</p>
+<p><img src="https://latex.codecogs.com/png.latex?t=r%5Csqrt%7B%5Cfrac%7Bn-2%7D%7B1-r%5E2%7D%7D,%5Cqquad%20df=n-2."></p>
+<p>За осемте пациенти t = 3,316 и df = 6. В листа с формули двустранните критични стойности са 2,447 за p = 0,05 и 3,707 за p = 0,01. Следователно <strong>0,01 &lt; p &lt; 0,05</strong> (софтуер: 0,016). Отхвърляме <img src="https://latex.codecogs.com/png.latex?H_0">: има статистически значима, много силна положителна линейна корелация.</p>
+<p>Изчисляването на r само по себе си не изисква нормалност. Класическият t-тест за него изисква независими двойки и подходящ съвместен модел; точният му вариант предполага двувариантна нормалност. Линейността и липсата на доминиращи аутлайъри се проверяват графично. Две отделно нормални променливи не гарантират съвместна нормалност. При малки извадки допусканията са особено важни. Силата се описва с r; p зависи и от n.&nbsp;При p ≥ 0,05 пишем „не е установена статистически значима корелация“, а не „доказано няма връзка“.</p>
+</section>
+<section id="spearman-и-равни-рангове" class="level2">
+<h2 class="anchored" data-anchor-id="spearman-и-равни-рангове">Spearman и равни рангове</h2>
+<p>Spearman rₛ (среща се и като ρₛ) е Pearson върху <strong>ранговете</strong>. Подходящ е за подредени скали и монотонна връзка, която не е непременно права. Нормалност на изходните данни не се изисква. Подреждаме X и Y поотделно от най-малкото към най-голямото, като запазваме пациентските двойки.</p>
+<p>Без равни стойности може да се използва <img src="https://latex.codecogs.com/png.latex?r_s=1-6%5Csum%20d_i%5E2/%5Bn(n%5E2-1)%5D">. При равенства даваме <strong>средния ранг на заетите позиции</strong> и изчисляваме Pearson върху тези рангове. Например при X = 1; 2; 2; 3; 4; 4 ранговете са 1; 2,5; 2,5; 4; 5,5; 5,5. За Y = 1; 3; 2; 4; 4; 5 те са 1; 3; 2; 4,5; 4,5; 6. Получаваме <strong>rₛ = 0,94040</strong>. Кратката формула без поправка би дала 0,94286 и тук не е точна.</p>
+<p>Spearman е по-малко чувствителен към размера на крайната стойност, но не поправя зависими наблюдения или U-образна форма. Малкото n само по себе си не е основание да го изберем. При малки n и равни стойности p се намира с подходящ рангов или пермутационен метод; не се пренася автоматично t-тестът за Pearson.</p>
+</section>
+<section id="регресия-коефициенти-и-прогноза" class="level2">
+<h2 class="anchored" data-anchor-id="регресия-коефициенти-и-прогноза">Регресия: коефициенти и прогноза</h2>
+<p>Корелацията е симетрична; регресията избира <strong>резултат Y</strong> и <strong>предиктор X</strong>. Простият модел е <img src="https://latex.codecogs.com/png.latex?Y=bX+a+%5Cvarepsilon">, а предсказаното средно е <img src="https://latex.codecogs.com/png.latex?%5Chat%20Y=bX+a">. Методът на най-малките квадрати минимизира <img src="https://latex.codecogs.com/png.latex?%5Csum(Y_i-%5Chat%20Y_i)%5E2"> — квадратите на вертикалните остатъци.</p>
+<p><img src="https://latex.codecogs.com/png.latex?b=%5Cfrac%7Bn%5Csum%20XY-(%5Csum%20X)(%5Csum%20Y)%7D%7Bn%5Csum%20X%5E2-(%5Csum%20X)%5E2%7D,%5Cqquad%20a=%5Cbar%20Y-b%5Cbar%20X."></p>
+<p>За медицинския пример <img src="https://latex.codecogs.com/png.latex?%5Csum%20X=216">, <img src="https://latex.codecogs.com/png.latex?%5Csum%20Y=1004">, <img src="https://latex.codecogs.com/png.latex?%5Csum%20X%5E2=6000">, <img src="https://latex.codecogs.com/png.latex?%5Csum%20XY=27368">. Получаваме b = 1,547619 и a = 83,714286. При +1 kg/m² моделът предсказва средно <strong>+1,55 mmHg</strong>. Свободният член е стойност при ИТМ = 0 и няма физиологично тълкуване. Коефициентът b има мерни единици; r няма.</p>
+<p>При ИТМ 27 предсказаното средно е <strong>125,5 mmHg</strong>. Това не е точната стойност за всеки пациент. При същото X 95 % CI за средното е [120,27; 130,73], а 95 % предиктивният интервал за нов пациент е [109,80; 141,20] mmHg. Вторият е по-широк, защото включва индивидуалното разсейване. Тези интервали са софтуерно допълнение и зависят от допусканията на модела.</p>
+</section>
+<section id="остатъци-r²-и-ограничения" class="level2">
+<h2 class="anchored" data-anchor-id="остатъци-r²-и-ограничения">Остатъци, R² и ограничения</h2>
+<p>Остатъкът е <img src="https://latex.codecogs.com/png.latex?e_i=Y_i-%5Chat%20Y_i">. При X = 26 моделът дава 123,95, а наблюдаваното Y е 130; остатъкът е +6,05 mmHg. За целия модел <img src="https://latex.codecogs.com/png.latex?%5Csum%20e_i%5E2=219%7B,%7D619">, а остатъчната дисперсия е <img src="https://latex.codecogs.com/png.latex?S%5E2=219%7B,%7D619/(8-2)=36%7B,%7D603"> mmHg².</p>
+<p><img src="https://latex.codecogs.com/png.latex?R%5E2=1-%5Cfrac%7B%5Csum(Y_i-%5Chat%20Y_i)%5E2%7D%7B%5Csum(Y_i-%5Cbar%20Y)%5E2%7D=1-%5Cfrac%7B219%7B,%7D619%7D%7B622%7D=0%7B,%7D64691."></p>
+<p>При един X и свободен член <strong>R² = r²</strong>: 64,7 % от вариацията около средната се описва от модела. Това не е дял на правилно предсказаните пациенти или доказателство за причинност.</p>
+<p>Моделът изисква линейна средна връзка, независими грешки и приблизително постоянна дисперсия; за класическите t-тестове и интервали при малко n — нормални грешки. <strong>X не трябва да е нормално разпределено.</strong> Крива или фуния в остатъците предупреждава за проблем. Аутлайърите се проверяват по произход, без автоматично изтриване.</p>
+<p>Прогноза в наблюдавания диапазон е <strong>интерполация</strong>; извън него — <strong>екстраполация</strong>. При ИТМ 45 формулата може да се пресметне, но данните от 20–34 kg/m² не подкрепят надеждна прогноза там. Приложимостта зависи и от популацията и начина на измерване.</p>
+</section>
+<section id="дентален-пример-и-причинност" class="level2">
+<h2 class="anchored" data-anchor-id="дентален-пример-и-причинност">Дентален пример и причинност</h2>
+<p>За време за миене X (1–3,5 min) и плаков индекс Y (0–3) учебен модел е <img src="https://latex.codecogs.com/png.latex?%5Chat%20Y=-0%7B,%7D348571X+3%7B,%7D200952">. При +1 min се предсказва средно с 0,35 единици по-нисък индекс, а при 2,5 min — индекс 2,33. Отсечката при нула е извън данните и над скалата. Този тип тълкуване на <strong>регресионен модел</strong> е сред задължителните изпитни теми за Дентална медицина; примерът е учебен. За Медицина няма фиксирани пет задължителни въпроса.</p>
+<p>Нито r, нито b, нито R² установява причинен ефект. Техника на миене, възраст, здравни навици и подбор могат да обяснят част от връзката. Пишем „свързано е“, а причинен извод изисква подходящ дизайн и контрол на смесващите фактори.</p>
+<p>За значимостта и ранговите методи: <a href="https://stat.ethz.ch/R-manual/R-devel/library/stats/html/cor.test.html">официална документация на R — cor.test</a>. Примерът защо графиката е необходима е квартетът на <a href="https://doi.org/10.1080/00031305.1973.10478966">Anscombe (1973), DOI: 10.1080/00031305.1973.10478966</a>, показан в слайдовете.</p>
+</section>
+<section id="самопроверка" class="level2">
+<h2 class="anchored" data-anchor-id="самопроверка">Самопроверка</h2>
+<ol type="1">
+<li>Защо r = −0,8 е по-силна връзка от r = +0,3?</li>
+<li>Какъв ранг получават две равни стойности на позиции 3 и 4?</li>
+<li>Каква е разликата между b и r?</li>
+<li>Защо индивидуалната прогноза е по-несигурна от оценката на средното?</li>
+</ol>
+
+
+</section>
+
+ ]]></description>
+  <category>Bulgarian</category>
+  <category>Medical Statistics</category>
+  <category>Medicine | 2nd year</category>
+  <category>Dental Medicine</category>
+  <category>2026/2027</category>
+  <guid>https://kostadinoff.github.io/15-minute-learning/medical-statistics-correlation-regression-bg.html</guid>
+  <pubDate>Sat, 28 Nov 2026 22:00:00 GMT</pubDate>
+</item>
+<item>
   <title>14. Наблюдение и документален метод — 15-минутна подготовка</title>
   <dc:creator>Kostadin Kostadinov</dc:creator>
   <link>https://kostadinoff.github.io/15-minute-learning/dental-public-health-observation-documentary-bg.html</link>
@@ -3108,59 +3220,6 @@
   <category>Dental Medicine</category>
   <category>2026/2027</category>
   <guid>https://kostadinoff.github.io/15-minute-learning/dental-public-health-study-designs-bg.html</guid>
-  <pubDate>Mon, 02 Nov 2026 22:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>Epidemiological study designs: descriptive, analytic and experimental</title>
-  <dc:creator>Kostadin Kostadinov</dc:creator>
-  <link>https://kostadinoff.github.io/15-minute-learning/dental-public-health-study-designs-en.html</link>
-  <description><![CDATA[ 
-
-
-
-
-
-
-<p><a href="../2026-2027-classes/dental-10-en.pdf">Slides (PDF)</a> · <a href="../learning-tasks/dental-public-health-study-designs-en.html">Student tasks</a> · <a href="../15-minute-learning/dental-public-health-study-designs-bg.html">Български</a></p>
-<p>Set aside about <strong>15 minutes</strong> to read and reflect. The text follows the presentation “Epidemiological study designs”. Class 8 taught us to count — prevalence, incidence, person-time — and Class 9 applied the counts to oral diseases. This class shows how studies are built to answer questions with those counts. Afterwards you should be able to name the design of a study, calculate and interpret a relative risk, a risk difference and an odds ratio, and say what could make an association misleading.</p>
-<section id="three-questions-identify-almost-any-design" class="level2">
-<h2 class="anchored" data-anchor-id="three-questions-identify-almost-any-design">Three questions identify almost any design</h2>
-<p>First, <strong>did the investigator assign the exposure?</strong> If not, the study is <strong>observational</strong>: conditions are studied as they occur. If yes, it is <strong>experimental</strong> — a trial. Second, <strong>is there a comparison group?</strong> Descriptive and analytic refer to purpose: describing a pattern or testing a specified comparison. A cross-sectional study can serve either purpose; a comparison group alone does not define every design. Third, <strong>where does the study start?</strong> A case–control study starts with the outcome and looks back for the exposure; a cohort study starts with the exposure and follows people forward to the outcome; a cross-sectional study measures both at the same time. A good analytic design compares an outcome between groups, quantifies the comparison, manages errors and confounding, and establishes that the exposure came before the outcome (<a href="https://doi.org/10.1016/C2016-0-02234-9">Burt &amp; Eklund, 2021</a>, ch.&nbsp;12).</p>
-</section>
-<section id="descriptive-studies" class="level2">
-<h2 class="anchored" data-anchor-id="descriptive-studies">Descriptive studies</h2>
-<p>A <strong>case report</strong> describes one unusual patient and a <strong>case series</strong> several. They are the first signal of something new: the fluoride story began when Frederick McKay described Colorado children with “brown stain” — later recognised as fluorosis — who had less caries. A series has no comparison group and no denominator, so it cannot test a cause.</p>
-<p>The <strong>cross-sectional survey</strong> is the main descriptive design and the basis of the WHO oral health surveys of Class 9. Exposure and outcome are measured at the same moment, which gives <strong>prevalence</strong>. In a hypothetical survey of 300 twelve-year-olds, 50 of 100 daily drinkers of sugary drinks and 40 of 200 others had untreated caries: 50% against 20%, a prevalence ratio of 2.5. The association is real in the sample, but the survey cannot show whether the drinks came before the caries — the main limitation of a snapshot.</p>
-<p>An <strong>ecological study</strong> measures exposure and outcome for whole groups — towns, regions, countries. Studies of water fluoridation and hip fractures compared communities. They are quick and cheap, and suitable when the exposure is a group property such as a fluoridation policy, but they risk the <strong>ecological fallacy</strong>: an association between groups does not show that the same people had both the exposure and the outcome.</p>
-</section>
-<section id="cohort-and-casecontrol-studies" class="level2">
-<h2 class="anchored" data-anchor-id="cohort-and-casecontrol-studies">Cohort and case–control studies</h2>
-<p>Analytic studies speak the language of the <strong>2 × 2 table</strong>, with the exposure in the rows and the outcome in the columns (cells a, b, c, d).</p>
-<p>A <strong>cohort study</strong> starts with people free of the outcome, classified as exposed or unexposed, and follows them over time. Because new cases are counted, risks are compared directly. In a hypothetical cohort of 1000 adults aged 25, 60 of 400 smokers and 30 of 600 non-smokers developed periodontitis in five years: risks of 15% and 5%. The <strong>relative risk</strong> (RR) is 15/5 = 3.0 — smokers had three times the risk — and the <strong>risk difference</strong> is 10 percentage points over five years. That excess is <em>associated</em> with smoking in these data; calling it preventable by removing smoking needs causal assumptions and control of other explanations. A cohort can be <strong>prospective</strong> (exposure measured now, outcome later) or <strong>retrospective</strong> (past records identify the exposed and unexposed, who are followed up to the present). In the Dunedin birth cohort in New Zealand, cannabis use between ages 18 and 32 was associated with new periodontal attachment loss, with an adjusted RR of about 2.2 for the heaviest users (<a href="https://doi.org/10.1001/jama.299.5.525">Thomson et al., 2008</a>). Cohorts show temporality and give incidence, but they are slow, expensive, inefficient for rare outcomes and vulnerable to losses to follow-up.</p>
-<p>A <strong>case–control study</strong> starts at the other end: people with the outcome (cases) and comparable people without it (controls), whose past exposure is compared. The investigator decides how many cases and controls to take, so risks cannot be calculated; instead the <strong>odds ratio</strong> OR = ad/bc is used. With controls sampled among non-cases at the end, disease OR approximates RR when population outcome risks are small. With valid risk-set sampling and appropriate analysis, OR estimates an incidence rate ratio without rarity. For the disease-odds comparison: with risks of 2% and 1%, RR = 2.00 and OR = 2.02, but with risks of 40% and 20%, RR is still 2.00 while OR = 2.67 — odds are not risks. With 60 smokers among 100 patients with oral cancer and 50 among 200 controls, OR = (60 × 150)/(50 × 40) = 4.5. Case–control studies are the design of choice for rare diseases such as oral cancer, and Doll and Hill’s work on smoking and lung cancer was one (<a href="https://doi.org/10.1136/bmj.2.4682.739">Doll &amp; Hill, 1950</a>). Their weak points are the measurement of past exposure (<strong>recall bias</strong>) and the choice of controls (<strong>selection bias</strong>); matching must be accounted for in analysis and does not automatically remove confounding; inappropriate matching can lose information or introduce bias.</p>
-</section>
-<section id="experimental-studies" class="level2">
-<h2 class="anchored" data-anchor-id="experimental-studies">Experimental studies</h2>
-<p>In a <strong>randomised controlled trial</strong> (RCT) the investigator assigns the intervention by <strong>random allocation</strong>, with prespecified allocation probabilities, which may be unequal. Prognostic factors balance in expectation, not necessarily in the realised sample. Causal interpretation also requires sound conduct, ascertainment and analysis — the RCT is the “gold standard” for testing whether it works, for example whether fluoride varnish prevents caries. Randomisation must be protected by <strong>allocation concealment</strong>: whoever enrols a child must not know the next allocation. A <strong>placebo</strong> keeps participants unaware of their group, but the control need not be a placebo: when withholding an established benefit would be unethical, the control group receives the standard product, for example the standard varnish (an <strong>active control</strong>). Blinding should name <em>who</em> is unaware — participants, care providers, outcome assessors, analysts — because an examiner who expects a product to work may score the control group more strictly. Participant or provider masking can be difficult for visible programmes; blinded outcome assessment may still be feasible.</p>
-<p>When an intervention acts on groups, whole schools or towns are randomised (<strong>community or cluster trials</strong>). Weaker designs are common in dentistry: non-randomised trials such as the Vipeholm diet study, and <strong>before–after</strong> studies, where concurrent changes can explain an apparent effect. Grand Rapids began in 1945 with Muskegon as comparison until Muskegon began fluoridation in July 1951 (<a href="https://www.cdc.gov/fluoridation/timeline-for-community-water-fluoridation/">CDC timeline</a>); it was not an entirely uncontrolled before–after study. If untreated caries falls from 40% to 30% in a programme school but also from 35% to 30% in a comparison school, the extra change is (30 − 40) − (30 − 35) = −5 percentage points, not −10 — and even that assumes similar background trends. <strong>Crossover</strong> trials, in which each participant is their own control, suit short trials of reversible conditions such as gingivitis but not caries. <strong>Efficacy</strong> asks whether an intervention works under ideal conditions; <strong>effectiveness</strong> whether it works in everyday practice.</p>
-</section>
-<section id="errors-causation-and-evidence" class="level2">
-<h2 class="anchored" data-anchor-id="errors-causation-and-evidence">Errors, causation and evidence</h2>
-<p>An association may be wrong for three reasons. <strong>Random error</strong> (chance) shrinks with larger samples. <strong>Bias</strong> — systematic error from non-comparable groups (selection bias) or from measuring exposure or outcome differently (information bias) — does not. <strong>Confounding</strong> comes from a third factor linked with both exposure and outcome: drinkers have more oral cancer partly because they also smoke more. In a hypothetical cohort, new tooth loss over five years affects 34% of mouthrinse users and 16% of non-users (crude RR 2.125), yet within each age group the risks are equal (10% under 50, 40% from 50) and RR = 1: users are simply older. <strong>Stratification</strong> reveals the confounder. Randomisation balances prognostic factors in expectation, including unmeasured ones; observational studies can only restrict, match, stratify or adjust for those that were measured — and a larger sample improves precision, not validity.</p>
-<p>To judge whether an association is causal, Bradford Hill’s viewpoints ask about temporality, strength, consistency, dose–response, plausibility, coherence and experimental evidence (<a href="https://doi.org/10.1177/003591576505800503">Hill, 1965</a>); only <strong>temporality</strong> is required. The viewpoints guide reasoning; they are not a score, and neither a large RR nor many satisfied viewpoints proves causation. For the effects of prevention and treatment, a well-conducted randomised comparison usually protects best against confounding. But the strength of evidence depends on the question and on how well the study was done: burden needs a representative examination survey, rare harms a good case–control or cohort study, and many questions — are amalgams harmful? — cannot be tested in a trial at all.</p>
-<p>Before opening the <a href="../learning-tasks/dental-public-health-study-designs-en.html">student tasks</a>, remember the three questions of the class: <strong>who decided the exposure, is there a comparison group, and which came first?</strong></p>
-<p>Continue with <a href="../15-minute-learning/dental-public-health-cohort-risk-en.html">Class 11: cohort studies and risk</a> and <a href="../15-minute-learning/dental-public-health-case-control-en.html">Class 12: case–control studies</a>.</p>
-
-
-</section>
-
- ]]></description>
-  <category>English</category>
-  <category>Dental Public Health</category>
-  <category>Epidemiology</category>
-  <category>Dental Medicine</category>
-  <category>2026/2027</category>
-  <guid>https://kostadinoff.github.io/15-minute-learning/dental-public-health-study-designs-en.html</guid>
   <pubDate>Mon, 02 Nov 2026 22:00:00 GMT</pubDate>
 </item>
 </channel>

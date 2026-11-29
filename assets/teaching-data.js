@@ -1047,6 +1047,35 @@ window.TEACHING_DATA = {
                     { label: "15-минутна подготовка", href: "15-minute-learning/medical-statistics-chi-square-bg.html" },
                     { label: "Задачи за студенти", href: "learning-tasks/medical-statistics-chi-square-bg.html" }
                   ]
+                },
+                {
+                  "title": "Упражнение 6 · Корелация и проста линейна регресия",
+                  "description": "Диаграма на разсейването, ковариация, Pearson r и t-проверка, Spearman със средни рангове при равенства; корелация и причинност, Anscombe; метод на най-малките квадрати, a и b, прогноза, остатъци, допускания и R²; медицински и дентален пример и задължителната дентална тема за регресионния модел; текуща проверка по χ² и правилото на трите сигми.",
+                  "tags": [
+                    "корелация",
+                    "Pearson",
+                    "Spearman",
+                    "регресия"
+                  ],
+                  "date": "2026-11-29",
+                  "version": "1.0",
+                  "files": [
+                    {
+                      "label": "Слайдове (PDF)",
+                      "href": "2026-2027-classes/stat-06-bg.pdf",
+                      "kind": "pdf"
+                    }
+                  ],
+                  "links": [
+                    {
+                      "label": "15-минутна подготовка",
+                      "href": "15-minute-learning/medical-statistics-correlation-regression-bg.html"
+                    },
+                    {
+                      "label": "Задачи за студенти",
+                      "href": "learning-tasks/medical-statistics-correlation-regression-bg.html"
+                    }
+                  ]
                 }
               ],
               handouts: [
@@ -1089,6 +1118,24 @@ window.TEACHING_DATA = {
                   date: "2026-11-27",
                   version: "1.0",
                   files: [{ label: "Задание (PDF)", href: "2026-2027-classes/stat-05-bg-homework.pdf", kind: "pdf" }]
+                },
+                {
+                  "title": "Домашна 6 · Корелация и регресия",
+                  "description": "Четири задачи: възраст и налягане (Pearson, t, регресия и остатък); Spearman с равни рангове; дентален регресионен модел и екстраполация; нелинейна връзка, допускания и прогнозни интервали.",
+                  "tags": [
+                    "домашна работа",
+                    "корелация",
+                    "регресия"
+                  ],
+                  "date": "2026-11-29",
+                  "version": "1.0",
+                  "files": [
+                    {
+                      "label": "Задание (PDF)",
+                      "href": "2026-2027-classes/stat-06-bg-homework.pdf",
+                      "kind": "pdf"
+                    }
+                  ]
                 }
               ]
             }
