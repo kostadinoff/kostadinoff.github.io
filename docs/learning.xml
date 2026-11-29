@@ -490,7 +490,18 @@
 <p><img src="https://latex.codecogs.com/png.latex?r=%5Cfrac%7B%5Csum(X_i-%5Cbar%20X)(Y_i-%5Cbar%20Y)%7D%7B%5Csqrt%7B%5Csum(X_i-%5Cbar%20X)%5E2%5Csum(Y_i-%5Cbar%20Y)%5E2%7D%7D."></p>
 <p>За примера <img src="https://latex.codecogs.com/png.latex?%5Cbar%20X=27">, <img src="https://latex.codecogs.com/png.latex?%5Cbar%20Y=125%7B,%7D5">; сборовете са съответно 260, 168 и 622. Затова ковариацията е <img src="https://latex.codecogs.com/png.latex?260/7=37%7B,%7D14">, а <img src="https://latex.codecogs.com/png.latex?r=260/%5Csqrt%7B168%5Ctimes622%7D=0%7B,%7D80431">.</p>
 <p>r е безразмерно число от −1 до +1. Знакът показва <strong>посока</strong>, абсолютната стойност — <strong>сила на линейната връзка</strong>. Корелация −0,8 е по-силна от +0,3. При размяна на X и Y r не се променя. При константна променлива r не е определен. Стойност близо до нула не изключва нелинейна зависимост: например при симетрични X и <img src="https://latex.codecogs.com/png.latex?Y=X%5E2"> r може да е точно нула.</p>
+<section id="пет-стъпки-на-ръчното-изчисление" class="level3">
+<h3 class="anchored" data-anchor-id="пет-стъпки-на-ръчното-изчисление">Пет стъпки на ръчното изчисление</h3>
+<ol type="1">
+<li>Средни аритметични <img src="https://latex.codecogs.com/png.latex?%5Cbar%20X"> и <img src="https://latex.codecogs.com/png.latex?%5Cbar%20Y"> от сборовете в последния ред на таблицата.</li>
+<li>Отклонения <img src="https://latex.codecogs.com/png.latex?d_x=X_i-%5Cbar%20X"> и <img src="https://latex.codecogs.com/png.latex?d_y=Y_i-%5Cbar%20Y">. Проверка: <img src="https://latex.codecogs.com/png.latex?%5Csum%20d_x=%5Csum%20d_y=0">.</li>
+<li>Колони <img src="https://latex.codecogs.com/png.latex?d_xd_y">, <img src="https://latex.codecogs.com/png.latex?d_x%5E2">, <img src="https://latex.codecogs.com/png.latex?d_y%5E2">, техните сборове и <img src="https://latex.codecogs.com/png.latex?r=%5Csum%20d_xd_y/%5Csqrt%7B%5Csum%20d_x%5E2%5Csum%20d_y%5E2%7D">.</li>
+<li><img src="https://latex.codecogs.com/png.latex?H_0"> (работна хипотеза) и <img src="https://latex.codecogs.com/png.latex?H_1">; <img src="https://latex.codecogs.com/png.latex?t">, df и интервал на p от листа с формули.</li>
+<li>Заключение за посока, сила и значимост — без причинен извод.</li>
+</ol>
+<p>Средните не се закръгляват преди стъпка 2: при закръглена средна сборът на отклоненията вече не е нула и r се изкривява систематично. При <strong>пълна (функционална)</strong> зависимост <img src="https://latex.codecogs.com/png.latex?Y=f(X)"> на всяко X съответства точно определено Y; в медицината връзките са статистически — при еднакво X стойностите на Y се разсейват.</p>
 <p>Ориентировъчната скала на учебника за <img src="https://latex.codecogs.com/png.latex?%7Cr%7C"> е: 0–0,10 пренебрежимо слаба; 0,10–0,30 слаба; 0,30–0,50 умерена; 0,50–0,70 силна; 0,70–0,90 много силна; 0,90–1 почти перфектна или перфектна. Границите се допират и не са абсолютни клинични прагове. Посочвайте коефициента заедно с контекста. Това е различна скала от тази за φ.</p>
+</section>
 </section>
 <section id="от-извадката-към-популацията" class="level2">
 <h2 class="anchored" data-anchor-id="от-извадката-към-популацията">От извадката към популацията</h2>
@@ -498,6 +509,57 @@
 <p><img src="https://latex.codecogs.com/png.latex?t=r%5Csqrt%7B%5Cfrac%7Bn-2%7D%7B1-r%5E2%7D%7D,%5Cqquad%20df=n-2."></p>
 <p>За осемте пациенти t = 3,316 и df = 6. В листа с формули двустранните критични стойности са 2,447 за p = 0,05 и 3,707 за p = 0,01. Следователно <strong>0,01 &lt; p &lt; 0,05</strong> (софтуер: 0,016). Отхвърляме <img src="https://latex.codecogs.com/png.latex?H_0">: има статистически значима, много силна положителна линейна корелация.</p>
 <p>Изчисляването на r само по себе си не изисква нормалност. Класическият t-тест за него изисква независими двойки и подходящ съвместен модел; точният му вариант предполага двувариантна нормалност. Линейността и липсата на доминиращи аутлайъри се проверяват графично. Две отделно нормални променливи не гарантират съвместна нормалност. При малки извадки допусканията са особено важни. Силата се описва с r; p зависи и от n.&nbsp;При p ≥ 0,05 пишем „не е установена статистически значима корелация“, а не „доказано няма връзка“.</p>
+</section>
+<section id="епидемиологичен-пример-корелация-между-области" class="level2">
+<h2 class="anchored" data-anchor-id="епидемиологичен-пример-корелация-между-области">Епидемиологичен пример: корелация между области</h2>
+<p>В <strong>екологично</strong> изследване единицата на наблюдение е групата — тук осем хипотетични области. X е делът на ежедневно пушещите мъже (%), Y — стандартизираната по възраст смъртност от рак на белия дроб при мъжете на 100 000 (учебни данни):</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Област</th>
+<th style="text-align: right;">А</th>
+<th style="text-align: right;">Б</th>
+<th style="text-align: right;">В</th>
+<th style="text-align: right;">Г</th>
+<th style="text-align: right;">Д</th>
+<th style="text-align: right;">Е</th>
+<th style="text-align: right;">Ж</th>
+<th style="text-align: right;">З</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">X, %</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">26</td>
+<td style="text-align: right;">28</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">34</td>
+<td style="text-align: right;">36</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Y</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">47</td>
+<td style="text-align: right;">42</td>
+<td style="text-align: right;">45</td>
+<td style="text-align: right;">53</td>
+<td style="text-align: right;">46</td>
+<td style="text-align: right;">51</td>
+<td style="text-align: right;">60</td>
+</tr>
+</tbody>
+</table>
+<p><img src="https://latex.codecogs.com/png.latex?%5Cbar%20X=29">, <img src="https://latex.codecogs.com/png.latex?%5Cbar%20Y=48">; <img src="https://latex.codecogs.com/png.latex?%5Csum%20d_xd_y=180">, <img src="https://latex.codecogs.com/png.latex?%5Csum%20d_x%5E2=168">, <img src="https://latex.codecogs.com/png.latex?%5Csum%20d_y%5E2=292">. Тогава <img src="https://latex.codecogs.com/png.latex?r=180/%5Csqrt%7B168%5Ctimes292%7D=0%7B,%7D8127">, t = 3,416, df = 6, <strong>0,01 &lt; p &lt; 0,05</strong> (софтуер: 0,014), <img src="https://latex.codecogs.com/png.latex?r%5E2%5Capprox66%5C,%5C%25">. Регресионната права е <img src="https://latex.codecogs.com/png.latex?%5Chat%20Y=1%7B,%7D0714X+16%7B,%7D93">: области с 1 п.п. повече пушачи имат средно с 1,07 на 100 000 по-висока смъртност.</p>
+<p>Какво <strong>не</strong> следва:</p>
+<ul>
+<li><strong>Екологична грешка.</strong> Връзка между групи не се пренася автоматично върху индивиди. В класическия пример на Robinson (1950) корелацията между дела на родените в чужбина и неграмотността е −0,53 между щатите на САЩ, а +0,12 между отделните хора.</li>
+<li><strong>Смущаващи фактори и времева последователност.</strong> Смъртността е стандартизирана по възраст, но делът на пушачите не е; това не гарантира отстраняване на смущаването от възрастта. Урбанизацията, професионалната експозиция, радонът и социалното положение остават. Ракът днес отразява пушенето отпреди 20–30 години. Критериите на Bradford Hill (1965) напомнят, че силата на връзката е само един от аргументите за причинност.</li>
+<li><strong>Една точка.</strong> Ако добавим област с 24 % пушачи и смъртност 72 на 100 000 (напр. с промишлена експозиция), r пада от 0,81 до 0,19 (p = 0,63). Проверяваме и обясняваме такава точка, не я изтриваме.</li>
+<li><strong>Значимост ≠ сила.</strong> При n = 8 за p &lt; 0,05 е нужно <img src="https://latex.codecogs.com/png.latex?%7Cr%7C%5Cge0%7B,%7D707">; при n = 100 стига 0,197. Затова докладваме r, n и p заедно.</li>
+</ul>
 </section>
 <section id="spearman-и-равни-рангове" class="level2">
 <h2 class="anchored" data-anchor-id="spearman-и-равни-рангове">Spearman и равни рангове</h2>
@@ -533,6 +595,7 @@
 <li>Какъв ранг получават две равни стойности на позиции 3 и 4?</li>
 <li>Каква е разликата между b и r?</li>
 <li>Защо индивидуалната прогноза е по-несигурна от оценката на средното?</li>
+<li>Защо r = 0,81 между области не показва колко пъти пушачът е с по-висок риск?</li>
 </ol>
 
 
