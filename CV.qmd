@@ -73,7 +73,7 @@ drkostadinkostadinov@gmail.com  |  kostadinr.kostadinov@mu-plovdiv.bg  |  Plovdi
 
 [ORCID 0000-0003-1414-8738](https://orcid.org/0000-0003-1414-8738) · [Google Scholar](https://scholar.google.com/citations?user=nQOcsJkAAAAJ&hl=en) · [Scopus Author ID 57542360900](https://www.scopus.com/authid/detail.uri?authorId=57542360900) · [Web of Science AEE-9300-2022](https://www.webofscience.com/wos/author/record/AEE-9300-2022) · [GitHub](https://github.com/kostadinoff) · [LinkedIn](https://www.linkedin.com/in/kostadinovmd/) · [X](https://x.com/kostadinoffMD)
 
-*Last updated: November 2026.*
+*Last updated: December 2026.*
 
 # Academic profile
 
@@ -586,6 +586,7 @@ Presenter roles are stated where documented. Entries marked **Co-author** were p
 
 `2026`
 
+- **Special Award for Researcher Contribution to Open Science, ORBIT 2026** | National Open Science Awards "ORBIT" (2nd edition), Pilot Programme for Open, Responsible and Citizen Science, Ministry of Education and Science; ceremony at the Institute of Mathematics and Informatics, Bulgarian Academy of Sciences, Sofia, 1 December 2026
 - **First place, Best Poster** | European Biotechnology Congress 2026, Varna | Team award for accelerated antimicrobial susceptibility testing in urinary tract infections (Rupcheva M, **Kostadinov K**, Tashev R, et al.), funded under PSNIIR-MUP Contract BG-RRP-2.004-0007-C03
 
 `2025`
