@@ -1,5 +1,5 @@
 ---
-title: "12. Case–control studies and the odds ratio — Group tasks"
+title: "12\\. Case–control studies and the odds ratio — Group tasks"
 author: "Kostadin Kostadinov"
 date: 2026-11-12
 lang: en

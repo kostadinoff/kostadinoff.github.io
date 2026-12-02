@@ -1,5 +1,5 @@
 ---
-title: "14. Observation and documentary methods — Tasks"
+title: "14\\. Observation and documentary methods — Tasks"
 author: "Kostadin Kostadinov"
 date: 2026-11-28
 lang: en

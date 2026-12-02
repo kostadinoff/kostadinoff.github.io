@@ -1,5 +1,5 @@
 ---
-title: "13. Анкетен метод и интервю — Задачи"
+title: "13\\. Анкетен метод и интервю — Задачи"
 author: "Kostadin Kostadinov"
 date: 2026-11-28
 lang: bg

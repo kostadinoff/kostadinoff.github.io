@@ -1,5 +1,5 @@
 ---
-title: "11. Cohort studies and risk assessment — Group tasks"
+title: "11\\. Cohort studies and risk assessment — Group tasks"
 author: "Kostadin Kostadinov"
 date: 2026-11-12
 lang: en

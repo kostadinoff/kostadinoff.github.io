@@ -1,5 +1,5 @@
 ---
-title: "12. Case–control studies and the odds ratio — 15-minute reading"
+title: "12\\. Case–control studies and the odds ratio — 15-minute reading"
 author: "Kostadin Kostadinov"
 date: 2026-11-12
 lang: en
