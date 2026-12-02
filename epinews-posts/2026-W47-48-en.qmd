@@ -1,0 +1,57 @@
+---
+title: "Epidemiological News: Weeks 47–48, 2026"
+author: "Kostadin Kostadinov"
+date: 2026-12-02
+description: "Weeks 47–48 of 2026 (16–29 November) brought continued Bundibugyo Ebola transmission, a new cVDPV1 emergence in Syria and WHO reporting of a fatal cattle-associated A(H5N1) infection. EU/EEA respiratory activity increased in Week 47. Bulgaria's influenza/ARI consultations rose 12.7%, COVID-19 notifications increased from 66 to 150, and measles rose from nine to 15, with persistent cumulative hepatitis and campylobacteriosis excesses."
+categories:
+  - "English"
+title-meta: "Epidemiological News: Weeks 47–48, 2026"
+author-meta: "Kostadin Kostadinov"
+date-meta: 2026-12-02
+---
+
+## Infectious Diseases: Global Perspective
+
+### Contact and Body-Fluid Transmission
+
+- **Bundibugyo Ebola disease — emergency status continues.** WHO's 20 November report recorded 11,613 confirmed cases and 5678 deaths in the Democratic Republic of the Congo through 17 November; 48 health zones had active transmission. The event remained a public health emergency of international concern following the 18 November decision. ECDC subsequently recorded 12,021 DRC cases and 5904 deaths through 24 November. These cumulative totals have different cutoffs. ECDC assessed infection likelihood for EU/EEA residents as very low; exposed travellers and healthcare referral remain Bulgaria's operational concern. [WHO, 20 November](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630), [ECDC, 26 November](https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-11-26).
+
+### Fecal-Oral Transmission
+
+- **Polio — new emergence in Syria.** WHO's 23 November notice described three confirmed paralytic cases caused by circulating vaccine-derived poliovirus type 1 (cVDPV1) in Deir Ez Zor through 13 November. Genetically linked virus in three contacts without paralysis supported person-to-person transmission. Twelve additional acute flaccid paralysis cases reported during 9–20 November remained under investigation, outside the confirmed count. For Bulgaria, the relevance is importation preparedness and recognition of acute flaccid paralysis amid regional vaccination gaps. [WHO Disease Outbreak News](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON628).
+
+### Respiratory and Zoonotic Transmission
+
+- **Avian influenza A(H5N1) — fatal infection following cattle exposure.** WHO's 24 November report covered three infected dairy workers in Washington State, notified between 16 October and 4 November, including one patient who died on 1 November. It was the first reported death following exposure to infected dairy cattle or their contaminated environment. No evidence of human-to-human transmission was identified. WHO assessed general-population risk as low and occupational risk as low to moderate. This earlier cluster's new assessment is relevant to Bulgarian One Health surveillance and occupational exposure histories. [WHO Disease Outbreak News](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON629).
+
+---
+
+## Infectious Diseases: European Union/European Economic Area
+
+### Respiratory and Droplet Transmission
+
+- **Respiratory season — activity increases.** ECDC's 27 November summary covers **Week 47**. Respiratory illness activity increased across the EU/EEA; SARS-CoV-2 and influenza case numbers rose in several countries. RSV remained very low but was increasing. These regional findings cannot establish Bulgarian pathogen attribution or a Week 48 estimate. This series now uses daily event updates and ERVISS following discontinuation of the weekly CDTR. [ECDC Week 47 summary](https://www.ecdc.europa.eu/en/publications-data/weekly-respiratory-virus-update-week-47-november-2026), [Week 46 event update, 23 November](https://www.ecdc.europa.eu/en/public-health-events/2023-irv-00007/2026-11-23), [CDTR archive notice](https://www.ecdc.europa.eu/en/publications-and-data/monitoring/weekly-threats-reports).
+
+### Vector-Borne Transmission
+
+- **European neighbour — first local chikungunya cases in Switzerland.** WHO's 17 November notice described four locally acquired cases in Ticino, identified in October, with the earliest onset in August. None had recent travel to a transmission area; enhanced surveillance found no additional suspected cases. WHO considered further local transmission risk low as mosquito activity declined. Switzerland is outside the EU/EEA; the event is relevant to Bulgaria because introduction into areas with established *Aedes albopictus* can support local transmission. [WHO Disease Outbreak News](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON627).
+
+---
+
+## Infectious Diseases: Bulgaria
+
+The comparison covers **Week 47 (16–22 November)** and **Week 48 (23–29 November)**, with sources retrieved on **2 December**. Weekly notifications are affected by ascertainment and reporting; international notices above may concern earlier events.
+
+### Respiratory and Droplet Transmission
+
+- **Influenza/ARI — further rise, still described as low activity.** Consultations increased from 3201 to 3608 among 347,523 monitored people (**+12.7%**), with incidence rising from 92.11 to 103.82 per 10,000. Week 48 incidence was highest among children aged 0–4, at 457.92 per 10,000. The weekly increase is below the 20% signal threshold and is included for seasonal continuity. These syndromic counts do not measure influenza infections alone. Archived dashboard pages were date-checked: offset=1 showed Week 48 and offset=2 Week 47 on retrieval. [Week 47 report](https://grippe.gateway.bg/page.php?category=80&id=1102), [Week 48 report](https://grippe.gateway.bg/page.php?category=80&id=1103), [Week 48 dashboard](https://grippe.gateway.bg/table.php?offset=1), [Week 47 dashboard](https://grippe.gateway.bg/table.php?offset=2).
+
+- **COVID-19 — marked increase in notifications.** Cases rose from 66 to 150 (**+127.3%**); Week 48 comprised one possible, one probable and 148 confirmed cases. The cumulative total remained below 2025: 804 versus 2949 (**−72.7%**). The rise warrants monitoring, while aggregate notifications cannot separate changing transmission from changing testing or reporting. [NCIPD Week 47](https://www.ncipd.org/images/Bulletin/bg/2026/Analysis_week_47.pdf), [Week 48](https://www.ncipd.org/images/Bulletin/bg/2026/Analysis_week_48.pdf).
+
+- **Measles — twenty-four notifications, concentrated in Sofia-grad.** Week 47 recorded nine cases: Sofia-grad eight and Pleven one. Week 48 recorded 15, all in Sofia-grad (**+66.7%**). Both national totals equal the district sums and all measles cells are populated. The fortnight's 24 notifications follow 14 in Weeks 45–46; the figures support continued surveillance but do not alone establish new transmission chains. [NCPHA Week 47](https://ncpha.government.bg/uploads/statistics/current/2026/ZRZ_WEEK_47.xls), [Week 48](https://ncpha.government.bg/uploads/statistics/current/2026/ZRZ_WEEK_48.xls).
+
+- **Scarlet fever — little weekly change.** Notifications fell from 60 to 58, below the signal threshold and included for continuity. Week 48 comprised 23 possible, 16 probable and 19 confirmed cases. Cumulative notifications were 2262 versus 3235 (**−30.1%**), maintaining the annual deficit tracked in preceding issues. [NCIPD Week 48](https://www.ncipd.org/images/Bulletin/bg/2026/Analysis_week_48.pdf).
+
+### Fecal-Oral and Bloodborne Transmission
+
+- **Hepatitis and campylobacteriosis — lower weekly counts, persistent annual excesses.** Hepatitis ABCDEN fell from 44 to 27 notifications (**−38.6%**); cumulative notifications were 1599 versus 1433 (**+11.6%**). Virus-specific attribution remains impossible from the aggregate category. Confirmed campylobacteriosis fell from 13 to 11, a sub-threshold change included for continuity; its cumulative total was 574 versus 448 (**+28.1%**). Both annual excesses narrowed further from Weeks 45–46, without identifying a common source or proving a sustained decline in transmission. [NCIPD Week 47](https://www.ncipd.org/images/Bulletin/bg/2026/Analysis_week_47.pdf), [Week 48](https://www.ncipd.org/images/Bulletin/bg/2026/Analysis_week_48.pdf).

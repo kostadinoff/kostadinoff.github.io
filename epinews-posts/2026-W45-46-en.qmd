@@ -1,0 +1,51 @@
+---
+title: "Epidemiological News: Weeks 45–46, 2026"
+author: "Kostadin Kostadinov"
+date: 2026-12-02
+description: "Weeks 45–46 of 2026 (2–15 November) brought continued Bundibugyo Ebola transmission and delayed notification of two MERS cases in Qatar. EU/EEA respiratory activity remained low in Week 45. Bulgaria recorded 3030 influenza/ARI consultations in Week 46, up 13.4% from the revised Week 45 count; COVID-19 notifications were 68 in each week, measles fell from 12 to two, and cumulative hepatitis and campylobacteriosis excesses narrowed."
+categories:
+  - "English"
+title-meta: "Epidemiological News: Weeks 45–46, 2026"
+author-meta: "Kostadin Kostadinov"
+date-meta: 2026-12-02
+---
+
+## Infectious Diseases: Global Perspective
+
+### Contact and Body-Fluid Transmission
+
+- **Bundibugyo Ebola disease — persistent transmission and medical evacuations.** WHO's 6 November report recorded 10,668 confirmed cases and 5198 deaths in the Democratic Republic of the Congo through 3 November, with active transmission in 51 health zones. Kenya and Nigeria reported no additional cases in that update. Switzerland and the United Kingdom had received medically evacuated patients; this does not establish local transmission in either receiving country. ECDC's 13 November update raised the DRC total to 11,197 cases and 5471 deaths, using data through 11 November, while assessing infection likelihood for EU/EEA residents as very low. These cumulative snapshots are not fortnight incidence. For Bulgaria, the relevance remains recognition and safe referral of exposed travellers. [WHO, 6 November](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON625), [ECDC, 13 November](https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-11-13).
+
+### Respiratory and Zoonotic Transmission
+
+- **MERS — two earlier infections reported from Qatar.** WHO's 13 November notice concerned two men with underlying conditions and occupational camel exposure, whose infections were confirmed in August and notified internationally on 29 October. Both recovered; all 99 identified contacts tested negative, with no secondary cases detected. The patients worked at separate farms and had no identified epidemiological link. This is delayed reporting of sporadic zoonotic infections, rather than evidence of a November surge. Exposure history remains relevant when assessing severe respiratory illness in a traveller returning to Bulgaria. [WHO Disease Outbreak News](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON626).
+
+---
+
+## Infectious Diseases: European Union/European Economic Area
+
+### Respiratory and Droplet Transmission
+
+- **Respiratory season — low activity, with influenza starting to rise.** ECDC's 13 November respiratory summary covers **Week 45**, not the complete fortnight. Respiratory illness remained at baseline or low levels; SARS-CoV-2 was the most prevalent virus, influenza increased from low levels in several countries, and RSV activity remained very low. This regional picture provides seasonal context for Bulgaria's rising consultation counts; it cannot identify the pathogens responsible for the national increase. No Week 46 EU estimate is inferred from this update. [ECDC Week 45 summary](https://www.ecdc.europa.eu/en/publications-data/weekly-respiratory-virus-update-week-45-october-2026), [ERVISS](https://www.ecdc.europa.eu/en/publications-data/european-respiratory-virus-surveillance-summary-erviss).
+
+- **Measles — monthly surveillance still highlights Bulgaria.** ECDC's 6 November update retained September's 66 EU/EEA cases, including 25 from Bulgaria. Separately, its epidemic intelligence summary cited 592 confirmed Bulgarian cases through Week 44. These differently timed surveillance streams must not be added to the current weekly notifications. The monthly figures provide continuity with the preceding issue, rather than a new fortnight total. [ECDC monthly monitoring](https://www.ecdc.europa.eu/en/public-health-events/2011-eip-00003/2026-11-06).
+
+---
+
+## Infectious Diseases: Bulgaria
+
+The comparison covers **Week 45 (2–8 November)** and **Week 46 (9–15 November)**. Sources were retrieved on **2 December**; subsequent revisions and publication delays therefore remain relevant. Counts are notifications or sentinel consultations, not complete measures of infections.
+
+### Respiratory and Droplet Transmission
+
+- **Influenza/ARI — consultations rise, with a revised baseline.** The original Week 45 report gave 2669 consultations; Week 46 revised that comparator to **2673** and recorded **3030** consultations among 347,560 monitored people (**+13.4%**). Reported incidence rose from 76.91 to 87.18 per 10,000; children aged 0–4 had the highest Week 46 rate, 391.15. The within-fortnight increase is below the series' 20% signal threshold and is included for seasonal continuity. NCIPD described activity as low. Its laboratory summary detected A(H1N1)pdm09 in four of 48 respiratory samples that week; this selected sample does not estimate population prevalence. [Week 45](https://grippe.gateway.bg/page.php?category=80&id=1100), [Week 46](https://grippe.gateway.bg/page.php?category=80&id=1101).
+
+- **COVID-19 — a step up from Week 44, then a plateau.** Confirmed notifications increased from 32 in Week 44 to 68 in Week 45 (**+112.5%**) and remained at 68 in Week 46. The cumulative total reached 588 versus 2760 in 2025 (**−78.7%**). Testing and reporting affect these comparisons; stable notifications do not establish stable infection incidence. [NCIPD Week 45](https://www.ncipd.org/images/Bulletin/bg/2026/Analysis_week_45.pdf), [Week 46](https://www.ncipd.org/images/Bulletin/bg/2026/Analysis_week_46.pdf).
+
+- **Measles — fourteen notifications across the fortnight.** Week 45 recorded 12 cases, all in Sofia-grad; Week 46 recorded two, one each in Pleven and Sofia-grad (**−83.3%**). The national totals equal the district sums, and all measles cells are populated in both spreadsheets. This differs from the missing cells in Week 42; neither low counts nor a weekly decrease establish interruption of transmission. [NCPHA Week 45](https://ncpha.government.bg/uploads/statistics/current/2026/ZRZ_WEEK_45.xls), [Week 46](https://ncpha.government.bg/uploads/statistics/current/2026/ZRZ_WEEK_46.xls).
+
+- **Scarlet fever — rebound after the Week 45 fall.** Notifications moved from 62 in Week 44 to 44, then 56 (**+27.3%** within the fortnight). Week 46 comprised 20 possible, 22 probable and 14 confirmed cases. Cumulative notifications were 2144 versus 3039 (**−29.5%**). The weekly rebound is a surveillance signal, without evidence here of a linked outbreak. [NCIPD Week 46](https://www.ncipd.org/images/Bulletin/bg/2026/Analysis_week_46.pdf).
+
+### Fecal-Oral and Bloodborne Transmission
+
+- **Hepatitis and campylobacteriosis — annual excesses narrow.** Hepatitis ABCDEN notifications fell from 30 to 24 (**−20.0%**); the cumulative total was 1528 versus 1307 (**+16.9%**), compared with a 20.0% excess in the preceding issue. The aggregate category prevents virus-specific attribution. Confirmed campylobacteriosis fell from eight to seven; its cumulative total remained elevated at 550 versus 420 (**+31.0%**). The one-case weekly fall is below threshold and is included to maintain the series' annual comparison. [NCIPD Week 45](https://www.ncipd.org/images/Bulletin/bg/2026/Analysis_week_45.pdf), [Week 46](https://www.ncipd.org/images/Bulletin/bg/2026/Analysis_week_46.pdf).
