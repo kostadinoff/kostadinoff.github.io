@@ -81,7 +81,7 @@ Physician-epidemiologist and Chief Assistant Professor in the Department of Soci
 
 Holds an MD, a PhD in social medicine and public health, an MPH, and master's degrees in economics and finance, statistical business consulting, and impact assessment and policy appraisal, and is currently reading for a Master of Laws. Board-certified in Social Medicine and Organisation of Health Care and Pharmacy, and currently in residency training in Infectious Disease Epidemiology.
 
-Develops and publishes open research software: [`kkstatfun`](kkstatfun.qmd), an R toolkit of 170 functions for medical statistics, epidemiology and health economics. Associate Editor at JMIR Publications, Editorial Board Member of BMC Public Health (Springer Nature), and founder of the Social Epidemiology Lab.
+Develops and publishes open research software: [`kkstatfun`](kkstatfun.qmd), an R toolkit of 170 functions for medical statistics, epidemiology and health economics. Associate Editor of *JMIRx Med* (JMIR Publications), Editorial Board Member of BMC Public Health (Springer Nature), and founder of the Social Epidemiology Lab.
 
 # Research interests
 
@@ -211,9 +211,9 @@ The publication record is organised around six research programmes:
 
 ## International projects
 
-`October 2026 – Present`
+`November 2026 – Present`
 
-- **1HEALTH-NET** — COST Action CA25101 "One Health Network for Infectious Diseases Detection, Monitoring and Prevention" | European Cooperation in Science and Technology (COST) | Role: **Working Group Member** (application approved by the Management Committee, November 2026)
+- **1HEALTH-NET** — COST Action CA25101 "Pan-European One Health Network for Infectious Diseases Detection, Monitoring and Prevention" | European Cooperation in Science and Technology (COST) | Role: **Working Group Member** (approved by the Management Committee on 27 November 2026)
 
 `2024 – 2026`
 
@@ -238,12 +238,6 @@ The publication record is organised around six research programmes:
     - Role: **Researcher** — leading contribution to the development, methodology, analysis and reporting of the training evaluation
     - Main output: Korhonen J, Lahti M, **Kostadinov K**, et al. Fostering Mental Health Literacy Among Primary School Professionals. *Int J Environ Res Public Health*. 2025;22:435
 
-`2025 – 2026`
-
-- **"Combined Effects of Exposure to Natural and Built Environment – Informing Healthy and Sustainable Urban Development"** | National Science Programme with EU funding (Recovery and Resilience Plan)
-    - Role: **Researcher** — epidemiological study design, exposure–outcome modelling and statistical analysis of urban environmental exposures and population health outcomes
-    - Main outputs: stakeholder survey in *Urban Science* (2026); health impact assessment framework presented at AESOP 2025; land cover and allergic rhinitis analysis presented at ISEE 2026
-
 `March – May 2020`
 
 - **"Interdisciplinarity, Multiculturalism and Patient Care in Non-Standard Situations in the Context of Didactic Activities in Medical and Health Sciences at Medical Simulation Centres"** | Erasmus+ Programme, Key Action 2 | Project No. 2019-1-PL01-KA203-065205 | Role: **Researcher**
@@ -254,9 +248,15 @@ The publication record is organised around six research programmes:
 
 ## National projects and programmes
 
-`2026 – Present`
+`November 2026 – Present`
 
-- **"Association of Transport Noise with Mental Health and Well-Being in Residents of Sofia: Underlying Mechanisms, Health and Socio-Economic Impact"** | Bulgarian National Science Fund, 2026 call for fundamental research | Contract КП-06-ПН05/20 (BNSF-1.011-0133) | Principal Investigator: Assoc. Prof. Angel Dzhambov, MD, PhD, DSc, Medical University of Plovdiv | Role: **Research team member**
+- **"Association of Transport Noise with Mental Health and Well-Being in Residents of Sofia: Underlying Mechanisms, Health and Socio-Economic Impact"** | Bulgarian National Science Fund, 2026 call for fundamental research | Contract КП-06-Н05/11 of 12 November 2026 (proposal КП-06-ПН05/20, BNSF-1.011-0133) | Principal Investigator: Assoc. Prof. Angel Dzhambov, MD, PhD, DSc, Medical University of Plovdiv | Role: **Research team member**
+
+`2025 – 2026`
+
+- **"Combined Effects of Exposure to Natural and Built Environment – Informing Healthy and Sustainable Urban Development"** | National Science Programme with EU funding (Recovery and Resilience Plan)
+    - Role: **Researcher** — epidemiological study design, exposure–outcome modelling and statistical analysis of urban environmental exposures and population health outcomes
+    - Main outputs: cross-sectional study of environmental characteristics and physical activity in *International Journal of Hygiene and Environmental Health* (2026); stakeholder survey in *Urban Science* (2026); health impact assessment framework presented at AESOP 2025; land cover and allergic rhinitis analysis presented at ISEE 2026
 
 `December 2025 – June 2026`
 
@@ -297,6 +297,11 @@ The publication record is organised around six research programmes:
 # Publications
 
 {{< include _publications.md >}}
+
+## Accepted manuscripts (in press)
+
+- **Kostadinov K**, Chepilska S, Rangelova V, Kevorkyan A. What a national health information system measures: a cross-sectional analysis of respiratory syncytial virus records in Bulgaria, 2022–2026. *Folia Medica*. Accepted 5 November 2026 (manuscript no. 215603).
+- Kevorkyan A, Stefanov S, **Kostadinov K**, Raycheva R. Hepatitis C virus in transfusion-dependent thalassaemia: a scoping review of prevalence, donor screening, and the direct-acting antiviral era. *Folia Medica*. Accepted 24 November 2026 (manuscript no. 216512).
 
 # Research software and open science
 
@@ -408,13 +413,18 @@ All teaching texts are written in Quarto and published openly at [kostadinoff.gi
 
 `Since 2025`
 
-- **Peer reviewer** for international peer-reviewed journals in public health, health policy and epidemiology
+- **Peer reviewer** for international peer-reviewed journals in public health, epidemiology, health economics and clinical medicine
+    - **2026 record** (to 2 December 2026): **111 manuscripts reviewed for 62 international journals**, including *Healthcare* (18), *Cancers* (5), *PLOS ONE* (5), *International Journal of Environmental Research and Public Health* (4), *Journal of Evaluation in Clinical Practice* (4), *Pathogens* (4), *Journal of Market Access & Health Policy* (3), *Life* (3), *BMJ Public Health*, *Cancer Medicine*, *Frontiers in Public Health*, *BMC Public Health*, *BMC Health Services Research*, *Health & Place*, *Journal of Medical Internet Research* and *Orphanet Journal of Rare Diseases*
 
 # Invited lectures and keynotes
 
-`13–15 July 2026`
+`19 November 2026`
 
-- **Invited Speaker** | Air Quality Reporter Briefing | Breathe Cities | London, United Kingdom
+- **Invited Speaker** | Regional Balkan Conference on Responsible Governance of Artificial Intelligence in Bioscience Research (19–20 November 2026) | Health Security Partners & Balkan Association for Vector-Borne Diseases (BAVBD) | Palić, Serbia | *"From National Health Data to Reproducible Evidence: A Responsible AI-Assisted Workflow Using Bulgaria's NHIS"* | **Kostadinov K**
+
+`14 July 2026`
+
+- **Invited Speaker** | Air Quality Reporter Briefing (13–15 July 2026) | Breathe Cities | The Garden Museum, London, United Kingdom | Session *"The Invisible Killer No One Is Talking About"*
 
 `10 July 2026`
 
@@ -440,11 +450,13 @@ Presenter roles are stated where documented. Entries marked **Co-author** were p
 
 `2026`
 
-- **ISEE 2026** — International Society for Environmental Epidemiology | *["Land cover diversity and prevalence of allergic rhinitis/hay fever among Bulgarian urban adults"](https://doi.org/10.1097/01.ee9.0001298268.23166.47)* | Markevych I, Baumbach C, Burov A, Helbich M, Dimitrova D, **Kostadinov K**, Nieuwenhuijsen MJ, Dzhambov AM | Poster presentation | Co-author
+- **ISEE 2026** — International Society for Environmental Epidemiology | *["Land cover diversity and prevalence of allergic rhinitis/hay fever among Bulgarian urban adults"](https://doi.org/10.1097/01.ee9.0001298268.23166.47)* | Markevych I, Baumbach C, Burov A, Helbich M, Dimitrova D, **Kostadinov KR**, Nieuwenhuijsen MJ, Dzhambov AM | Poster presentation | Co-author
 
 `24–25 April 2026`
 
-- **European Biotechnology Congress 2026** | Varna, Bulgaria | *"Accelerated antimicrobial susceptibility testing in patients with urinary tract infections: laser light scattering versus disc diffusion"* | Rupcheva M, **Kostadinov K**, Tashev R, Markova P, Zheleva V, Tsvetkova Y, Atanasova M, Petrov M | Poster presentation | Co-author | **First place, Best Poster**
+- **European Biotechnology Congress 2026** | Varna, Bulgaria
+    1. *["Real-World External Validation of BrainScan Artificial Intelligence for Intracranial Hemorrhage Detection on Non-Contrast Head Computed Tomography"](https://reference-global.com/download/article/10.2478/ebtj-2026-0010.pdf#page=18)* | Sitnikov I, Halil E, Atanasova N, Popova P, **Kostadinov K**, Atanasova P | Oral presentation (*The EuroBiotech Journal*. 2026;10(3):120) | Co-author | **Second place, Maria Pia Viola Magni Best Oral Presentation Awards** (presenting author I. Sitnikov)
+    2. *["Accelerated Antimicrobial Susceptibility Testing in Patients with UTIs: A Comparative Study of the Laser Light Scattering vs. Disk Diffusion Method"](https://reference-global.com/download/article/10.2478/ebtj-2026-0010.pdf#page=21)* | Rupcheva MY, **Kostadinov K**, Tashev R, Markova P, Zheleva V, Tsvetkova Y, Atanasova M, Petrov MM | Poster presentation (*The EuroBiotech Journal*. 2026;10(3):123) | Co-author | **First place, Best Poster** (presenting author M. Rupcheva)
 
 `11–14 November 2025`
 
@@ -510,13 +522,13 @@ Presenter roles are stated where documented. Entries marked **Co-author** were p
 
 - **Round Table "Healthcare Expenditure in Bulgaria – Statistical Aspects"** | D. A. Tsenov Academy of Economics, Svishtov (hybrid) | *["Accuracy of Budget Impact Projections in Bulgarian Health Technology Assessment, 2020–2025"](https://www.uni-svishtov.bg/bg/events/kragla-masa-razhodite-za-zdraveopazvane-v-bulgaria-%E2%80%93-statisticheski-aspekti)* | **Kostadinov K**, Raycheva R, Zdravkova-Aneva I, Shopova M, Ovchinnikov E, Petkov P | Oral presentation | Presenter
 
-`26 September 2026`
+`25–27 September 2026`
 
-- **8th National Conference of Epidemiology "One Health in a Dynamic Global World"** | Stara Zagora | *"Epidemiological Burden and Cost-Effectiveness of Universal Varicella Vaccination in Bulgaria: An Analysis of National Administrative Data with Dynamic Modelling"* | **Kostadinov K**, Raycheva R, Kevorkyan A, Rangelova V, Parmakova K | Oral presentation | Presenter
+- **8th National Conference of Epidemiology "One Health in a Dynamic Global World"** | Stara Zagora | *"Epidemiological Burden and Cost-Effectiveness of Universal Varicella Vaccination in Bulgaria: An Analysis of National Administrative Data with Dynamic Modelling"* | **Kostadinov K** | Oral presentation (26 September 2026; Abstract Book, p. 35) | Presenter
 
 `17–18 April 2026`
 
-- **Science and Youth 2026** | Plovdiv | *"Application of the Evidence-Based Psychotherapy Focusing on the Correlation Between Early Dysfunctional Schemas and Current Capabilities"* | Velchev V, Cherneva M, **Kostadinov K**, Stoyanova K, Arabadzhiev Z | Co-author
+- **Science and Youth 2026** | Plovdiv | *"Application of the Evidence-Based Psychotherapy Focusing on the Correlation Between Early Dysfunctional Schemas and Current Capabilities"* | Velchev V, Cherneva M, **Kostadinov K**, Stoyanova K, Arabadzhiev Z | Oral presentation (Abstract Book, p. 139) | Co-author (presented by V. Velchev)
 
 `12–13 September 2025`
 
@@ -587,7 +599,8 @@ Presenter roles are stated where documented. Entries marked **Co-author** were p
 `2026`
 
 - **Special Award for Researcher Contribution to Open Science, ORBIT 2026** | National Open Science Awards "ORBIT" (2nd edition), Pilot Programme for Open, Responsible and Citizen Science, Ministry of Education and Science; ceremony at the Institute of Mathematics and Informatics, Bulgarian Academy of Sciences, Sofia, 1 December 2026
-- **First place, Best Poster** | European Biotechnology Congress 2026, Varna | Team award for accelerated antimicrobial susceptibility testing in urinary tract infections (Rupcheva M, **Kostadinov K**, Tashev R, et al.), funded under PSNIIR-MUP Contract BG-RRP-2.004-0007-C03
+- **First place, Best Poster** *(co-author of the awarded poster)* | European Biotechnology Congress 2026, Varna (24–25 April 2026) | Awarded to presenting author Milena Yancheva Rupcheva for *"Accelerated Antimicrobial Susceptibility Testing in Patients with UTIs: A Comparative Study of the Laser Light Scattering vs. Disk Diffusion Method"* (Rupcheva MY, **Kostadinov K**, Tashev R, et al.; funded under Contract BG-RRP-2.004-0007-C01 and Research Project No. 3.4.3/15.01.2024)
+- **Second place, Maria Pia Viola Magni Best Oral Presentation Awards** *(co-author of the awarded oral presentation)* | European Biotechnology Congress 2026, Varna (24–25 April 2026) | Awarded to presenting author Ivan Sitnikov for *"Real-World External Validation of BrainScan Artificial Intelligence for Intracranial Hemorrhage Detection on Non-Contrast Head Computed Tomography"* (Sitnikov I, Halil E, Atanasova N, Popova P, **Kostadinov K**, Atanasova P)
 
 `2025`
 
@@ -684,6 +697,8 @@ Presenter roles are stated where documented. Entries marked **Co-author** were p
 
 ## Professional memberships — national
 
+`Active (confirmed October 2026)` Bulgarian Scientific Society of Epidemiology of Infectious and Non-Infectious Diseases
+
 `Since 2020` Bulgarian Scientific Society for Public Health
 
 `Since 2020` Association for Social Research and Applied Research Practices
@@ -738,28 +753,41 @@ Presenter roles are stated where documented. Entries marked **Co-author** were p
 
 `9–11 September 2026`
 
-- Thematic course | Vaccinology | Medical University of Pleven | Online
+- Thematic CME course | Vaccinology | Medical University of Pleven & Bulgarian Medical Association | 17 BMA CME credits (BMA Certificate No. 24606; MU-Pleven Certificate No. 110 of 14 September 2026)
 
 `July 2026`
 
-- GenEpi-BioTrain virtual training 28 | Genomics and epidemiology of polioviruses: how a virus resists eradication? | ECDC | Online | 17 and 20 July 2026 | Certificate of completion (code sVGYAN5bMP)
+- GenEpi-BioTrain virtual training 28 | Genomics and epidemiology of polioviruses: how a virus resists eradication? | ECDC | Online | 17 and 20 July 2026 | Certificate of participation (code sVGYAN5bMP)
 - E-learning course | Community engagement and socially vulnerable populations | ECDC | 4 July 2026 | Certificate of completion (code V2swzV62FB, 2 APHEA credits)
+
+`April 2026`
+
+- GenEpi-BioTrain virtual training 25 | Mobile labs and field sequencing during outbreaks | ECDC | Online | 13 and 15 April 2026 | Certificate of participation (code zThkQHM18g)
+- E-learning course | Theories, models and frameworks: behaviour change for infectious disease prevention and control | ECDC | 11 April 2026 | Certificate of completion (code KDHd8Qjr02, 1 APHEA credit)
 
 `March 2026`
 
+- GenEpi-BioTrain virtual training 24 | Antigen surveillance: from evolution to immune escape | ECDC | Online | 23 and 25 March 2026 | Certificate of participation (code EnCXGq8Eeq)
 - E-learning course | Behavioural and social research methodologies for the prevention and control of infectious diseases | ECDC | 19 March 2026 | Certificate of completion (code aDBwAbupxJ, 2 APHEA credits)
-- E-learning course | Multisectoral collaboration for the implementation of a One Health approach to communicable diseases | ECDC | Certificate of completion
-- GenEpi-BioTrain virtual training 24 | Antigen surveillance: from evolution to immune escape | ECDC | 23 and 25 March 2026 | Certificate of completion
-- AURORAE webinar | Serology of seasonal influenza | ECDC/AURORAE | 12 March 2026 | Certificate of completion
+- AURORAE webinar | Serology of seasonal influenza | ECDC/AURORAE | Online | 12 March 2026 | Certificate of participation (code L3jFfblyHn)
+- E-learning course | Multisectoral collaboration for the implementation of a One Health approach to communicable diseases | ECDC | 3 March 2026 | Certificate of completion (code s5CSb3TA0V, 1.5 APHEA CPD points)
 
 `January 2026`
 
-- GenEpi-BioTrain virtual training 22 | Genomic epidemiology and outbreak investigation of *Brucella* spp. in a One Health context | ECDC | Certificate of completion
-- AURORAE webinar | INSaFLU-TELEVIR bioinformatics platform: virus metagenomic detection | ECDC/AURORAE | Certificate of completion
+- AURORAE webinar | INSaFLU-TELEVIR bioinformatics platform: virus metagenomic detection | ECDC/AURORAE | Online | 22 January 2026
+- GenEpi-BioTrain virtual training 22 | Genomic epidemiology and outbreak investigation of *Brucella* spp. in a One Health context | ECDC | Online | 19 and 26 January 2026
 
-`October 2025 – January 2026`
+`23 October 2025 – 19 February 2026`
 
-- **InfektEpiLehre** | Robert Koch Institute (RKI), Department of Infectious Disease Epidemiology | Curriculum for specialised infectious disease epidemiology | Berlin, Germany
+- **InfektEpiLehre** | Seminar series *"Infectious Disease Epidemiology"* | Robert Koch Institute (RKI), Department for Infectious Disease Epidemiology | Berlin, Germany | 15 of 15 seminars of 90 minutes each; Certificate of attendance dated 3 March 2026
+
+`28 October – 2 December 2025`
+
+- Professional training | SQL: Data Analysis and Reporting | 60 academic hours | Certificate of completion (NAVET Licence No. 2004194)
+
+`25 August – 29 October 2025`
+
+- Professional training | Python: Data Analysis and Machine Learning | 75 academic hours | Certificate of completion (NAVET Licence No. 2004194)
 
 `November 2025`
 
@@ -789,11 +817,6 @@ Presenter roles are stated where documented. Entries marked **Co-author** were p
 `17–20 February 2025`
 
 - GenEpi-BioTrain virtual training 14 | R data analysis and visualisation | ECDC
-
-`September 2024 – 2026`
-
-- Professional training | SQL: Data Analysis and Reporting | 60 hours | Certificate of completion
-- Professional training | Python: Data Analysis and Machine Learning | 75 hours | Certificate of completion
 
 `September 2024`
 
