@@ -10,7 +10,7 @@ author-meta: "Kostadin Kostadinov"
 date-meta: "2026-11-29"
 ---
 
-[Slides (PDF)](../2026-2027-classes/dental-socmed-13-en.pdf) · [Student tasks](../learning-tasks/dental-social-medicine-role-plays-en.qmd)
+[Slides (PDF)](../2026-2027-classes/dental-socmed-13-en.pdf) · [Student tasks](../learning-tasks/dental-social-medicine-role-plays-en.qmd) · [Role-play scenarios (PDF)](../2026-2027-classes/dental-socmed-13-en-role-play-scenarios.pdf)
 
 Set aside **15 minutes** to read. The lecture takes eight situations — four from the department's case collection and four of the types named in the official communication task — and analyses each: the mechanism of the difficulty, what the evidence and the law say, a recommended structure, phrases that help and harm, and an annotated model dialogue.
 

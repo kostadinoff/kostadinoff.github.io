@@ -10,11 +10,15 @@ author-meta: "Kostadin Kostadinov"
 date-meta: "2026-11-29"
 ---
 
-[Slides (PDF)](../2026-2027-classes/dental-socmed-13-en.pdf) · [15-minute reading](../15-minute-learning/dental-social-medicine-role-plays-en.qmd)
+[Slides (PDF)](../2026-2027-classes/dental-socmed-13-en.pdf) · [15-minute reading](../15-minute-learning/dental-social-medicine-role-plays-en.qmd) · [Role-play scenarios (PDF)](../2026-2027-classes/dental-socmed-13-en-role-play-scenarios.pdf)
 
 ## How to work
 
 Read the [15-minute preparation](../15-minute-learning/dental-social-medicine-role-plays-en.qmd), then use **75 minutes** for the five tasks: **10 + 15 + 15 + 15 + 20 minutes**. The tasks apply the lecture's approach — mechanism, recommended structure, helpful and harmful phrases, model dialogue — and can also be practised as role plays in pairs or trios. They are not graded.
+
+## Role-play scenarios
+
+The [role-play scenarios (PDF, 15 pages)](../2026-2027-classes/dental-socmed-13-en-role-play-scenarios.pdf) contain the ground rules, the three roles and three rounds, the observer checklist, how to give feedback, **eight scenarios** with a dentist card, a patient card and an observer focus (four from the course cases), and a whole-group SBAR exercise. Work in trios: read only your own card, play for 8 minutes, give feedback for 7 minutes, then rotate.
 
 ## Observation guide (Calgary–Cambridge based)
 

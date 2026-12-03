@@ -1866,6 +1866,25 @@ window.TEACHING_DATA = {
                   ]
                 },
                 {
+                  "title": "Class 13 · Role-play scenarios",
+                  "description": "Ground rules for a safe simulation, three roles and three rounds, the observer checklist (Calgary–Cambridge) and how to give feedback; eight scenarios, each with a dentist card, a patient card and an observer focus (four from the course cases); and a whole-group SBAR exercise on an unrecorded penicillin allergy.",
+                  "tags": [
+                    "role play",
+                    "communication",
+                    "simulation",
+                    "handout"
+                  ],
+                  "date": "2026-12-03",
+                  "version": "1.0",
+                  "files": [
+                    {
+                      "label": "Scenarios (PDF)",
+                      "href": "2026-2027-classes/dental-socmed-13-en-role-play-scenarios.pdf",
+                      "kind": "pdf"
+                    }
+                  ]
+                },
+                {
                   "title": "Class 14 · Analysing dentist–patient communication: the individual written assignment",
                   "description": "A lecture on how to analyse a communication case — description, analysis and evaluation; six analytical lenses; the mechanism from behaviour to consequence; reflective writing with Gibbs and Driscoll — with full model answers for both options of the department's assignment (analysis of a situation, or an educational dialogue), its three criteria of one point each, common mistakes and the case list. The assignment is written individually after the class.",
                   "tags": [
