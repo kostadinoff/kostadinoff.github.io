@@ -10,7 +10,277 @@
 <atom:link href="https://kostadinoff.github.io/blog.xml" rel="self" type="application/rss+xml"/>
 <description>Essays on research workflows, epidemiological methods, and scientific tooling.</description>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Wed, 26 Aug 2026 21:00:00 GMT</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 22:00:00 GMT</lastBuildDate>
+<item>
+  <title>From One Chatbot to a Multi-Agent Research Workstation: Omarchy, Herdr, Shared Memory and Skills for Epidemiology</title>
+  <dc:creator>Kostadin Kostadinov</dc:creator>
+  <link>https://kostadinoff.github.io/blog/omarchy-herdr-multi-agent-epidemiology.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+
+<p>In <a href="../blog/markdown-first-research-workflow.html">an earlier post</a>, I argued that the unit of AI-assisted research is a plain-text project folder, not a chat window. That rule solved the first problem: keeping analyses, manuscripts, references and outputs reproducible when a single coding agent helps with a single study.</p>
+<p>It did not solve the second problem. An academic epidemiologist is rarely doing one thing at a time. On a typical week I am answering three peer-review reports on a cost-effectiveness model, auditing an R pipeline for a doctoral dissertation, updating national surveillance notes, preparing teaching decks in two languages, and switching between a home workstation, an office desktop and laptops. Trying to run all of that through one terminal session, or through scattered browser tabs with separate histories, breaks down fast. Context bleeds between studies. A long model run blocks a quick look-up. Two different models on two different machines forget the exact decision you made yesterday about a denominator, a case definition, or a journal’s table layout.</p>
+<p>Over the past several months I rebuilt my research environment around five simple layers: <strong>Omarchy</strong> as a uniform Linux desktop across machines, <strong>Herdr</strong> to coordinate visible parallel agents, <strong>synced project folders</strong> paired with Git, a single plain-text <strong>shared memory</strong> read by every agent harness, and a canonical library of <strong>domain skills</strong> for epidemiology, biostatistics and scientific publishing. None of these pieces is exotic. Their value comes from how cleanly they fit together and how strictly they separate what an agent can automate from what still requires human judgement.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>The short version
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Run one uniform Linux environment (Omarchy) across your machines. Keep one persistent coordinator agent in Herdr that delegates real work to visible, isolated worker agents in each study folder. Mix models by strength, and let a second agent independently recalculate your numbers from the clean dataset. Store deliberately maintained memory and domain skills as plain Markdown in a synced folder so every model on every machine inherits the same standards.</p>
+</div>
+</div>
+<section id="the-architecture-at-a-glance" class="level2">
+<h2 class="anchored" data-anchor-id="the-architecture-at-a-glance">1. The architecture at a glance</h2>
+<p>Before getting into individual tools, it helps to see how the pieces connect. Every layer has one job and stays readable as plain text on disk.</p>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div id="fig-workstation-stack" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-workstation-stack-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div>
+
+<pre class="mermaid mermaid-js" data-label="fig-workstation-stack">flowchart TD
+  R["Researcher (PI &amp; final reviewer)"] --&gt; C["Coordinator agent in Herdr&lt;br/&gt;(one active master, model-agnostic)"]
+  C --&gt; W1["Worker 1: R pipeline &amp; manuscript&lt;br/&gt;(e.g. Claude Code in study folder A)"]
+  C --&gt; W2["Worker 2: Independent audit&lt;br/&gt;(e.g. Codex recalculating from clean RDS)"]
+  C --&gt; W3["Remote worker on another machine&lt;br/&gt;(via Tailscale SSH + hc --on)"]
+  M["Synced shared memory&lt;br/&gt;(MEMORY.md + topic notes + handoff)"] -. read at start .-&gt; C
+  M -. read on demand .-&gt; W1
+  S["Canonical skill library&lt;br/&gt;(epidemiology, R, Quarto, MDPI, reviews)"] -. synced to all CLIs .-&gt; W1
+  S -. synced to all CLIs .-&gt; W2
+  W1 --&gt; P["Study folder&lt;br/&gt;(immutable raw data, scripts, output, manuscript)"]
+  W2 --&gt; P
+  P --&gt; G["Git history &amp; reproducible renders&lt;br/&gt;(PDF, DOCX, HTML, Zenodo)"]
+</pre>
+</div>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-workstation-stack-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: Five-layer multi-agent research architecture: a uniform OS, a single coordinator spawning visible workers, synced plain-text memory and skills, and strict project-folder boundaries.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>Notice what sits at the centre of the diagram: not a proprietary cloud workspace, and not a single AI vendor. If one provider hits a rate limit, degrades on a task, or releases a better model tomorrow, I swap the agent CLI without losing my folders, my memory, or my methodological checklists.</p>
+</section>
+<section id="why-omarchy-as-the-base-operating-system" class="level2">
+<h2 class="anchored" data-anchor-id="why-omarchy-as-the-base-operating-system">2. Why Omarchy as the base operating system</h2>
+<p>Most researchers treat their operating system as neutral background. Once you work heavily with terminal-based coding agents, the desktop environment stops being cosmetic and starts determining how much friction every task carries.</p>
+<p>I run <a href="https://omarchy.org/">Omarchy</a>, an opinionated Arch Linux and Hyprland desktop, across five machines (a home desktop with a dedicated GPU, an office workstation, and three laptops) linked over a private Tailscale mesh network. Four properties make it unusually well suited to quantitative research with AI agents:</p>
+<ul>
+<li><strong>Everything is terminal-native and scriptable.</strong> R, Python (<code>uv</code>), Quarto, Typst, Pandoc, DuckDB, Git, <code>pdfinfo</code>, <code>pdftoppm</code> and LibreOffice headless conversions sit in one consistent shell environment (Ghostty + Zsh) without fighting Windows path translation, CRLF line endings, or broken UTF-8 locales. (Anyone who has watched R silently corrupt Cyrillic column names under <code>LANG=C</code> appreciates a clean <code>en_US.UTF-8</code> default.)</li>
+<li><strong>Consistent dotfiles across five machines.</strong> One configuration kit keeps terminal keybindings, R build flags, Quarto versions, citation styles, and agent wrappers aligned across desktop and laptops. Moving from the office to home does not mean re-learning where tools live.</li>
+<li><strong>Clean browser isolation.</strong> My personal browser stays completely off-limits to agents. Whenever a workflow genuinely needs a browser, such as an institutional web portal or a journal submission system, agents use a separate, dedicated Chromium profile over CDP. Separating personal sessions from automated ones is a small habit that avoids major accidents.</li>
+<li><strong>Local compute when privacy demands it.</strong> Because the main workstation runs Linux with an NVIDIA GPU, local models (via Ollama or LM Studio) are first-class citizens in the same terminal setup. Anything involving sensitive drafts, student work, or data that should not leave the machine stays local.</li>
+</ul>
+</section>
+<section id="herdr-one-coordinator-visible-workers-and-independent-verification" class="level2">
+<h2 class="anchored" data-anchor-id="herdr-one-coordinator-visible-workers-and-independent-verification">3. Herdr: one coordinator, visible workers, and independent verification</h2>
+<p>Running one agent in a terminal is straightforward. Running three agents at once without losing track of what each one is editing, waiting on, or stuck behind is harder. That is what <strong>Herdr</strong> (<code>herdr-app</code> for the desktop workspace and <code>hc</code> for the underlying terminal runtime) solves.</p>
+<p>Herdr tracks every running agent terminal by structured status (<code>working</code>, <code>blocked</code>, <code>done</code>, <code>idle</code>, <code>error</code>), handles inter-agent messaging (<code>hc send</code> and <code>hc wait</code>), and reaches across machines over Tailscale (<code>hc run --on &lt;machine&gt; --bg ...</code>). On top of that plumbing, I follow four operational rules.</p>
+<section id="strictly-one-master-coordinator" class="level3">
+<h3 class="anchored" data-anchor-id="strictly-one-master-coordinator">Strictly one master coordinator</h3>
+<p>One persistent coordinator session runs on my main workstation. It does not matter which model fills that chair on a given day: Claude Code, Codex, Antigravity (<code>agy</code>), Kimi, Gemini, or Copilot can all play the coordinator role, provided there is strictly one active coordinator at a time.</p>
+<p>The coordinator’s job is triage, folder discipline, delegation, verification and reporting. Quick look-ups and single-file fixes happen inline. Anything multi-step (building an analysis chapter, revising a manuscript for three peer reviewers, running a fleet update across laptops) gets delegated to a dedicated background worker started in the exact project folder:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><span class="ex" style="color: null;
+background-color: null;
+font-style: inherit;">hc</span> run <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">--bg</span> <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">--name</span> varicella-rev <span class="dt" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">\</span></span>
+<span id="cb1-2">  <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">--cwd</span> /path/to/synced-root/PROJECTS/varicella-cea <span class="dt" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">\</span></span>
+<span id="cb1-3">  claude <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">--permission-mode</span> bypassPermissions <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"&lt;task brief&gt;"</span></span></code></pre></div></div>
+<p>Keeping the coordinator free means a twenty-minute R calibration or Quarto render never blocks me from asking a quick question or launching a second, unrelated task.</p>
+</section>
+<section id="visible-sub-agents-only" class="level3">
+<h3 class="anchored" data-anchor-id="visible-sub-agents-only">Visible sub-agents only</h3>
+<p>One mistake I learned to ban early is letting a worker hide helper calls inside silent shell subprocesses. When an agent spawns a reviewer or helper, it must launch that child visibly through <code>hc run --bg --name &lt;parent&gt;-&lt;role&gt; ...</code> so it appears nested under its parent in the Herdr sidebar. I can inspect its screen at any moment, catch a blocked prompt before it stalls for an hour, and verify what it actually checked. Once a temporary worker’s deliverable is verified, it is closed immediately (<code>hc kill</code> and <code>hc rm</code>). Idle agent tabs accumulate clutter and stale state.</p>
+</section>
+<section id="mix-models-and-audit-independently" class="level3">
+<h3 class="anchored" data-anchor-id="mix-models-and-audit-independently">Mix models and audit independently</h3>
+<p>Single-model self-review has a predictable blind spot: the model that made an analytical slip or misread an abstract often rationalises the same slip when asked to check its own output. Splitting drafting and auditing across two different models catches far more errors.</p>
+<p>In practice, my standard pattern for an epidemiological study or doctoral thesis chapter is:</p>
+<ol type="1">
+<li><strong>Primary worker (often Claude Code):</strong> inspects the cleaned dataset, writes the analytical decisions note, builds the modular R pipeline (<code>scripts/01</code> through <code>04</code>), generates figures and tables, and drafts the Quarto manuscript or response to reviewers.</li>
+<li><strong>Independent auditor (typically Codex, launched as a visible child worker):</strong> receives read-only instructions for the project source files. It recalculates every table cell, regression coefficient, confidence interval, and sensitivity scenario in memory directly from the immutable clean <code>.rds</code> dataset, checks every quoted figure in the prose against the tables, and verifies every cited paper’s claim against its actual abstract and DOI in <code>references.bib</code>.</li>
+</ol>
+<p>On a recent doctoral dissertation chapter (399 patients, 10 output tables, ordinal and Firth regression models), this two-agent workflow independently reproduced 177 out of 177 table cells with zero numerical discrepancies while flagging 12 subtle wording and literature-attribution issues, such as distinguishing a last discharge date from a proven registry closing date. Every single one of those 12 issues was fixed before rendering the final 152-page PDF. That is the kind of error-catching that justifies multi-agent work.</p>
+</section>
+</section>
+<section id="synced-folders-and-git-keeping-data-code-and-machines-aligned" class="level2">
+<h2 class="anchored" data-anchor-id="synced-folders-and-git-keeping-data-code-and-machines-aligned">4. Synced folders and Git: keeping data, code and machines aligned</h2>
+<p>Multi-agent work across five machines only works if files follow predictable boundaries. I combine two synchronisation layers, because each solves a problem the other handles poorly:</p>
+<ul>
+<li><strong>Git</strong> holds code, R packages, Quarto websites, LaTeX/Typst templates and manuscripts where line-by-line diffs, branching and exact commit history matter.</li>
+<li><strong>Cloud-synced folders (MEGA and pCloud)</strong> carry the full research tree across machines: raw administrative datasets, reference PDFs, rendered books, policy consultations, shared memory, helper scripts and canonical skills.</li>
+</ul>
+<pre class="text"><code>&lt;synced-root&gt;/
+├── memory/                  # single shared memory brain (MEMORY.md + topic notes)
+├── skills/                  # canonical Agent Skills library (synced to all CLIs)
+├── bin/                     # shared CLI helpers (newstudy, getbib, sync*skills)
+├── dotfiles/                # cross-machine configs (terminal, editor, Herdr, fonts)
+├── PROJECTS/                # one folder per study, manuscript or dissertation
+│   └── study-slug/
+│       ├── data/            # clean immutable .rds/.csv (+ private/ off-limits)
+│       ├── scripts/         # numbered reproducible R scripts
+│       ├── output/          # disposable figures, tables, models
+│       └── manuscript/      # Quarto source, _variables.yml, references.bib
+├── TEACHING/                # Typst lecture decks and student test banks
+└── TASKS/                   # dated rollout ledgers and independent audit reports</code></pre>
+<p>Three practical details save hours of debugging:</p>
+<ol type="1">
+<li><strong>Always switch and name the active folder.</strong> When a coordinator jumps from a vaccination cost-effectiveness revision to a teaching deck, it explicitly states the target folder and uses real absolute paths (not symlinks, which can trip tool sandbox checks). Nothing ever lands in the previous study’s directory.</li>
+<li><strong>Know what cloud sync drops.</strong> Synced drives preserve file contents, not POSIX executable bits or symlinks. Helper scripts are run explicitly (<code>bash &lt;root&gt;/bin/...</code> or <code>chmod +x</code> first), and symlinks are recreated per machine by a small setup script.</li>
+<li><strong>Lock down immutable inputs and private identifiers.</strong> Before any revision or new analysis phase, we verify SHA-256 checksums on the cleaned <code>.rds</code> dataset and data-preparation script. Identifiable keys (patient names, national IDs, student records) live in restricted <code>private/</code> folders that agents are explicitly instructed never to open and never to transmit to external APIs.</li>
+</ol>
+</section>
+<section id="shared-plain-text-memory-across-every-model" class="level2">
+<h2 class="anchored" data-anchor-id="shared-plain-text-memory-across-every-model">5. Shared plain-text memory across every model</h2>
+<p>Vendor-hosted “memory” features are convenient until you switch from Claude to Codex, or open Antigravity on a laptop, and realise each tool has its own invisible, slightly outdated summary of your preferences.</p>
+<p>My solution is boring and completely portable: <strong>one <code>memory/</code> folder inside the synced drive</strong>, linked into every agent harness via a short global <code>AGENTS.md</code> pointer (<code>~/.agents/AGENTS.md</code>, <code>~/.claude/</code>, <code>~/.codex/</code>, <code>~/.gemini/config/</code>). Every model reads the same files.</p>
+<p>The folder has three layers:</p>
+<ul>
+<li><strong><code>MEMORY.md</code> (strictly capped under 18 KB):</strong> a dense one-line-per-topic index so startup context stays light.</li>
+<li><strong>Topic and project notes:</strong> one concise Markdown file per study, machine, or standing feedback rule (for example, <code>project-varicella-vaccines-mdpi.md</code>, <code>feedback-declarations-strikethrough-and-review.md</code>, <code>omarchy-shell-troubleshooting.md</code>). Notes record dates, verified facts, and traps learned the hard way (never secrets or credentials).</li>
+<li><strong>A rolling coordinator handoff (<code>god-handoff.md</code>):</strong> replaced at major milestones rather than appended endlessly, listing current deadlines, manuscript states, and offline machines waiting for catch-up.</li>
+</ul>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3" style="background: #f1f3f5;"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb3-1"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">## Example feedback note (abbreviated)</span></span>
+<span id="cb3-2"></span>
+<span id="cb3-3"><span class="ss" style="color: #20794D;
+background-color: null;
+font-style: inherit;">- </span>**No author queries during secondary analysis:** take the best defensible</span>
+<span id="cb3-4">  statistical decision, record it in <span class="in" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">`data/qc/decisions-taskN.md`</span>, and run a</span>
+<span id="cb3-5">  sensitivity analysis.</span>
+<span id="cb3-6"><span class="ss" style="color: #20794D;
+background-color: null;
+font-style: inherit;">- </span>**Always include verified DOIs** for suggested or cited papers.</span>
+<span id="cb3-7"><span class="ss" style="color: #20794D;
+background-color: null;
+font-style: inherit;">- </span>**Check every declarative line on administrative forms,** not just blank</span>
+<span id="cb3-8">  fields; inspect the rendered PDF visually before sending.</span></code></pre></div></div>
+<p>Because memory is ordinary Markdown, I own it. When an agent makes a mistake once (say, misreading a journal’s table width rule, forgetting a local software trap, or leaving an uncrossed option on a form), the lesson is written into a 15-line note. From the next session onwards, Claude, Codex, Antigravity and Kimi all inherit that correction automatically.</p>
+</section>
+<section id="domain-skills-turning-general-agents-into-epidemiological-collaborators" class="level2">
+<h2 class="anchored" data-anchor-id="domain-skills-turning-general-agents-into-epidemiological-collaborators">6. Domain skills: turning general agents into epidemiological collaborators</h2>
+<p>If shared memory captures <em>your context and history</em>, <strong>skills</strong> capture <em>reusable methodological procedure</em>.</p>
+<p>An Agent Skill is a small self-contained directory containing a <code>SKILL.md</code> instruction file plus any supporting scripts or reference tables. Every major CLI harness now supports discovering skills from a local directory. Rather than maintaining eight diverging copies across tools, I keep one canonical library in <code>&lt;synced-root&gt;/skills/</code> and run a small wrapper script (<code>sync*skills</code>) that mirrors it into every agent root on every machine (<code>claude</code>, <code>codex</code>, <code>agy</code>, <code>kimi</code>, <code>gemini</code>, <code>opencode</code>, <code>pi</code>, <code>hermes</code>) and flags anything stale or missing.</p>
+<p>For epidemiology and public health research, generic coding prompts are rarely enough. The skills that make the biggest practical difference are narrow, opinionated, and grounded in domain standards:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Skill</th>
+<th>What it enforces</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>data-profiler</code></td>
+<td>Read-only first inspection of a new <code>.xlsx</code>/<code>.sav</code>/<code>.csv</code> dataset before cleaning: ID uniqueness, repeat rows, date traps, <code>-99</code> missing codes, Cyrillic/Latin homoglyphs, privacy checks.</td>
+</tr>
+<tr class="even">
+<td><code>stat-analysis</code> &amp; <code>kkstatfun-epi</code></td>
+<td>Statistical plan justification (estimands, confounding, splines, calibration, Firth/ordinal/survival/causal methods) paired with my own <a href="../kkstatfun.html"><code>kkstatfun</code></a> R package reference.</td>
+</tr>
+<tr class="odd">
+<td><code>target-trial-emulation</code> &amp; <code>health-economic-modelling</code></td>
+<td>Strict separation of time zero, immortal time bias, payer vs societal perspectives, transfers vs resource costs, discounting, PSA and CHEERS 2022 reporting.</td>
+</tr>
+<tr class="even">
+<td><code>kkplot-figures</code></td>
+<td>Publication-ready 300 dpi figures (<code>kkplot()</code>), direct labels, colourblind-safe palettes, finding-oriented captions, and no bar-plus-error-bar plots for continuous distributions.</td>
+</tr>
+<tr class="odd">
+<td><code>reporting-guidelines</code></td>
+<td>Checks manuscripts against verbatim EQUATOR checklists (STROBE, CONSORT, PRISMA, CHEERS, TRIPOD, TARGET) read from local files rather than recalled from model memory.</td>
+</tr>
+<tr class="even">
+<td><code>mdpi-manuscript</code> &amp; <code>analysis-to-manuscript</code></td>
+<td>Keeps one Markdown source feeding Quarto <code>_variables.yml</code> inline values (<code>?var:...</code>), journal-specific LaTeX/DOCX adapters, and clean upload bundles.</td>
+</tr>
+<tr class="odd">
+<td><code>peer-review-response</code></td>
+<td>Point-by-point revision discipline: verify verbatim manuscript anchors before proposing edits, run R blocks before drafting numerical replies, avoid invented literature and filler prose.</td>
+</tr>
+<tr class="even">
+<td><code>english-academic-style</code> &amp; <code>humanizer-en</code></td>
+<td>Calibrated hedging, inline numbers, justify-as-you-go prose, and stripping LLM tics (<em>delve</em>, <em>pivotal</em>, <em>underscore</em>, ornamental adverbs, stacked hedges).</td>
+</tr>
+</tbody>
+</table>
+<p>A skill only loads when a task triggers it. That keeps routine sessions fast while ensuring that the moment I ask for a cost-effectiveness sensitivity analysis, a STROBE compliance table, or an MDPI submission package, the agent immediately loads the exact methodological guardrails and format traps rather than improvising from scratch.</p>
+</section>
+<section id="what-a-real-epidemiological-workflow-looks-like" class="level2">
+<h2 class="anchored" data-anchor-id="what-a-real-epidemiological-workflow-looks-like">7. What a real epidemiological workflow looks like</h2>
+<p>To make this concrete, here is how a peer-review revision for a vaccination cost-effectiveness paper runs under this setup:</p>
+<ol type="1">
+<li><strong>Save and frame.</strong> The coordinator switches to the manuscript’s synced folder, archives the verbatim reviewer reports in <code>review/</code>, and creates a dated backup of <code>R/</code>, <code>manuscript/</code> and <code>submission/</code>.</li>
+<li><strong>Delegate the revision.</strong> A visible worker (Claude) checks every quantitative comment directly against the R scripts and raw administrative datasets. If a reviewer flags a counterintuitive utility weight, the worker verifies the original source table, tests a clinically coherent alternative, adds requested scenarios (such as pre-programme private vaccination or a one-off catch-up cohort), and re-runs <code>00_run_all.R</code> so every <code>_variables.yml</code> value, table and 300 dpi figure regenerates from code.</li>
+<li><strong>Independent audit.</strong> The worker spawns a visible Codex child agent to recalculate the new and modified outputs independently from the clean data, verify every new reference’s DOI and abstract, confirm 100% coverage of all reviewer comments, and audit the response document for style compliance.</li>
+<li><strong>Build and visually inspect.</strong> Quarto renders the clean journal PDF, journal-styled DOCX, tracked-changes diff, supplementary files and response document. Rendered pages are converted to PNG with <code>pdftoppm</code> and inspected visually for table overflow, clipped figures, or unresolved cross-references.</li>
+<li><strong>Human gate.</strong> Nothing is uploaded to the journal portal, pushed to GitHub, published to Zenodo, or emailed to co-authors. The worker writes a concise revision report, closes its child auditor, notifies the coordinator, and stops. I read the report, inspect the manuscript and response, and make the final call.</li>
+</ol>
+</section>
+<section id="hard-guardrails-and-what-stays-human" class="level2">
+<h2 class="anchored" data-anchor-id="hard-guardrails-and-what-stays-human">8. Hard guardrails and what stays human</h2>
+<p>Autonomy without boundaries is reckless, especially in health research. Every worker brief carries explicit hard limits:</p>
+<ul>
+<li><strong>No external side effects without explicit approval:</strong> no sending emails, no printing, no <code>git push</code>, no journal or Zenodo uploads, and no deleting files outside the active task folder.</li>
+<li><strong>No secrets in memory, logs or prompts:</strong> API keys and credentials stay in mode-600 files outside version control and are never echoed into conversation history or notes.</li>
+<li><strong>No clinical or student identifiers sent to third-party APIs:</strong> datasets are pseudonymised locally first, key tables stay in off-limits <code>private/</code> directories, and sensitive drafts run on local models.</li>
+<li><strong>Verify outputs, never trust “Done!”.</strong> Whether it is a system update across five machines or a Quarto PDF of a dissertation, completion means checking exit logs, checksums, rendered pages, and independent recalculations.</li>
+</ul>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>What multi-agent tooling does not replace
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Agents compress execution: writing scripts, cross-checking 177 table cells, converting formats, keeping five Linux machines aligned, and catching mechanical errors. They do not decide whether a causal estimand answers a meaningful public-health question, whether an administrative reimbursement code reflects clinical severity or billing incentives, or whether a policy conclusion goes beyond what the data can bear. The faster the machinery runs, the more carefully the researcher has to steer it.</p>
+</div>
+</div>
+<p>That is the real reason I built this workstation. Moving the mechanical weight of empirical work onto reproducible files, visible workers, and explicit checks leaves more time for study design, critical reading, and judgement.</p>
+
+
+</section>
+
+ ]]></description>
+  <category>AI</category>
+  <category>workflow</category>
+  <category>epidemiology</category>
+  <category>reproducibility</category>
+  <category>Linux</category>
+  <category>open science</category>
+  <guid>https://kostadinoff.github.io/blog/omarchy-herdr-multi-agent-epidemiology.html</guid>
+  <pubDate>Fri, 04 Dec 2026 22:00:00 GMT</pubDate>
+</item>
 <item>
   <title>A Markdown-First Research Workflow for My Colleagues (and Their AI Agents)</title>
   <dc:creator>Kostadin Kostadinov</dc:creator>
@@ -4499,7 +4769,7 @@ background-color: null;
 font-style: inherit;">"kkstatfun"</span>)</span></code></pre></div></div>
 </details>
 <div class="cell-output cell-output-stdout">
-<pre><code>#&gt; [1] '1.3.1'</code></pre>
+<pre><code>#&gt; [1] '1.4.0'</code></pre>
 </div>
 </div>
 <div class="callout callout-style-default callout-note callout-titled">
@@ -4512,7 +4782,7 @@ font-style: inherit;">"kkstatfun"</span>)</span></code></pre></div></div>
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Written in Quarto, rendered with knitr against R 4.6.1 and <code>kkstatfun</code> 1.3.1. The cohort is synthetic and the hospitals are fictional; the confounding is not. Corrections and disagreements to <a href="mailto:kostadinr.kostadinov@mu-plovdiv.bg">my inbox</a>.</p>
+<p>Written in Quarto, rendered with knitr against R 4.6.2 and <code>kkstatfun</code> 1.4.0. The cohort is synthetic and the hospitals are fictional; the confounding is not. Corrections and disagreements to <a href="mailto:kostadinr.kostadinov@mu-plovdiv.bg">my inbox</a>.</p>
 </div>
 </div>
 

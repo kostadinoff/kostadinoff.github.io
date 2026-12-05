@@ -63,6 +63,7 @@
   {
     "listing": "/index.html",
     "items": [
+      "/blog/omarchy-herdr-multi-agent-epidemiology.html",
       "/epinews-posts/2026-W45-46-en.html",
       "/epinews-posts/2026-W47-48-en.html",
       "/15-minute-learning/medical-ethics-transplantation-research-bg.html",
@@ -230,6 +231,7 @@
   {
     "listing": "/blog.html",
     "items": [
+      "/blog/omarchy-herdr-multi-agent-epidemiology.html",
       "/blog/markdown-first-research-workflow.html",
       "/blog/ai-qualitative-research.html",
       "/blog/kkstatfun-worked-example.html",
