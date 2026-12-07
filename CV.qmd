@@ -336,11 +336,12 @@ Undergraduate and postgraduate teaching at the Faculty of Public Health, Medical
 ::: {.table-responsive .cv-course-table}
 | Course | Level | Semester | Format | Language | Years |
 |:---|:---|:---|:---|:---|:---|
-| Biostatistics / Medical Statistics | Undergraduate | Winter | Lectures, practicals | BG · EN | 2021/22 – 2025/26 |
-| Medical Ethics | Undergraduate | Winter | Lectures, practicals | BG · EN | 2021/22 – 2025/26 |
-| Public Dental Health | Undergraduate (Dental Medicine) | Winter | Practicals | BG · EN | 2021/22 – 2025/26 |
+| Biostatistics / Medical Statistics | Undergraduate | Winter | Lectures, practicals | BG · EN | 2021/22 – 2026/27 |
+| Medical Ethics | Undergraduate | Winter | Lectures, practicals | BG · EN | 2021/22 – 2026/27 |
+| Public Dental Health | Undergraduate (Dental Medicine) | Winter | Practicals | BG · EN | 2021/22 – 2026/27 |
 | Clinical Trial Design for Non-Interventional Studies | Postgraduate | Winter | Lectures, practicals | EN | 2023/24 – 2025/26 |
-| Social Medicine and Public Health | Undergraduate | Summer | Lectures, practicals | BG · EN | 2021/22 – 2025/26 |
+| Social Medicine and Public Health | Undergraduate | Summer | Lectures, practicals | BG · EN | 2021/22 – 2026/27 |
+| Artificial Intelligence in Medical Research (Elective) | Undergraduate (Medicine) | Summer | Lectures | BG · EN | 2026/27 |
 
 : {tbl-colwidths="[25,17,11,15,12,20]"}
 :::
@@ -353,6 +354,8 @@ Undergraduate and postgraduate teaching at the Faculty of Public Health, Medical
 - International teaching mobility under Erasmus+ (see *International teaching mobility*)
 
 ## Semester record
+
+`2026/27` Winter: Biostatistics | Medical Ethics | Public Dental Health · Summer: Social Medicine and Public Health | Artificial Intelligence in Medical Research (Elective)
 
 `2025/26` Winter: Biostatistics | Medical Ethics | Public Dental Health | Clinical Trial Design for Non-Interventional Studies · Summer: Social Medicine and Public Health
 
