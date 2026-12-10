@@ -461,7 +461,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     </p>
     <div class="kk-badges">
       <a href="https://doi.org/10.5281/zenodo.18936019" target="_blank"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.18936019.svg" alt="DOI"></a>
-      <a href="https://github.com/kostadinoff/kkstatfun/releases" target="_blank"><img src="https://img.shields.io/badge/version-1.4.0-blue.svg" alt="Version 1.4.0"></a>
+      <a href="https://github.com/kostadinoff/kkstatfun/releases" target="_blank"><img src="https://img.shields.io/badge/version-1.4.1-blue.svg" alt="Version 1.4.1"></a>
       <a href="https://github.com/kostadinoff/kkstatfun" target="_blank"><img src="https://img.shields.io/badge/GitHub-kostadinoff%2Fkkstatfun-1E2A33?logo=github" alt="GitHub"></a>
       <img src="https://img.shields.io/badge/functions-170-8A5A24" alt="170 functions">
       <img src="https://img.shields.io/badge/license-MIT-35506A" alt="MIT license">
@@ -484,6 +484,16 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <h3 class="anchored" data-anchor-id="publication-ready">Publication-ready</h3>
 <p>Confidence intervals, effect sizes, and correct tests by default — plus themed plots — so output drops straight into a manuscript or a lecture.</p>
 </section>
+</div>
+<div class="callout callout-style-simple callout-note">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-body-container">
+<p><strong>New in 1.4.1 — methodological fixes, expanded IPTW support, and sharpened documentation.</strong> Fixes the Bruzzi bootstrap ratio direction and updates Miettinen’s adjusted PAF in <code>kk_paf()</code> to use an adjusted risk ratio (modified Poisson, with exposed-standardized RR under effect modification) while preserving supplied <code>glm</code> objects verbatim; computes within-arm ICC, planning DEFF for unequal cluster sizes, and flexible factor/character/logical/numeric arm handling in <code>kk_cluster_trial()</code>; extends <code>kk_iptw()</code> to continuous outcomes (mean difference), two-stage bootstrap CIs (<code>se_method = "bootstrap"</code>), and weight/positivity diagnostics (<code>attr(res, "diagnostics")</code>); and clarifies <code>kk_random_seq()</code> as a Wald–Wolfowitz runs test on observed sequences.</p>
+</div>
+</div>
 </div>
 <div class="callout callout-style-simple callout-note">
 <div class="callout-body d-flex">
@@ -591,7 +601,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </tr>
 <tr class="odd">
 <td><code>kk_paf()</code></td>
-<td>Crude and model-adjusted Population Attributable Fraction (Bruzzi standardization, Miettinen formula) with bootstrap CIs.</td>
+<td>Crude and model-adjusted Population Attributable Fraction (Bruzzi standardization, Miettinen adjusted-RR formula via modified Poisson or exposed-standardized RR) with percentile bootstrap CIs.</td>
 </tr>
 <tr class="even">
 <td><code>kk_nnt()</code></td>
@@ -833,7 +843,7 @@ Note
 </tr>
 <tr class="odd">
 <td><code>kk_cluster_trial()</code></td>
-<td>Analysis of cluster-randomized trials, accounting for intra-cluster correlation.</td>
+<td>Analysis of cluster-randomized trials with cluster-robust sandwich SEs, within-arm ICC, planning DEFF for unequal cluster sizes, effective sample size, and flexible arm labels.</td>
 </tr>
 <tr class="even">
 <td><code>kk_crossover_trial()</code></td>
@@ -964,7 +974,7 @@ Note
 <tbody>
 <tr class="odd">
 <td><code>kk_runs_test()</code> / <code>kk_random_seq()</code></td>
-<td>Runs test for randomness in a binary or numeric sequence.</td>
+<td>Wald–Wolfowitz / up-down runs test for randomness in an observed binary, categorical, or numeric sequence (not a trial allocation generator).</td>
 </tr>
 <tr class="even">
 <td><code>kk_frequency_test()</code></td>
@@ -993,7 +1003,7 @@ Note
 <tbody>
 <tr class="odd">
 <td><code>kk_iptw()</code></td>
-<td>Inverse-probability-of-treatment weighting (ATE/ATT) with stabilized weights and robust CIs.</td>
+<td>Inverse-probability-of-treatment weighting (ATE/ATT) for binary (RD, RR) and continuous (mean difference) outcomes with HC2 sandwich or two-stage bootstrap CIs and weight/positivity diagnostics.</td>
 </tr>
 <tr class="even">
 <td><code>kk_tmle()</code></td>
@@ -1449,11 +1459,11 @@ Note
 <span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a><span class="co">             Statistics and Epidemiology},</span></span>
 <span id="cb16-4"><a href="#cb16-4" aria-hidden="true" tabindex="-1"></a><span class="co">  author  = {Kostadinov, Kostadin},</span></span>
 <span id="cb16-5"><a href="#cb16-5" aria-hidden="true" tabindex="-1"></a><span class="co">  year    = {2026},</span></span>
-<span id="cb16-6"><a href="#cb16-6" aria-hidden="true" tabindex="-1"></a><span class="co">  version = {1.4.0},</span></span>
+<span id="cb16-6"><a href="#cb16-6" aria-hidden="true" tabindex="-1"></a><span class="co">  version = {1.4.1},</span></span>
 <span id="cb16-7"><a href="#cb16-7" aria-hidden="true" tabindex="-1"></a><span class="co">  url     = {https://github.com/kostadinoff/kkstatfun},</span></span>
 <span id="cb16-8"><a href="#cb16-8" aria-hidden="true" tabindex="-1"></a><span class="co">  doi     = {10.5281/zenodo.18936019},</span></span>
 <span id="cb16-9"><a href="#cb16-9" aria-hidden="true" tabindex="-1"></a><span class="co">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>The DOI above is the Zenodo <em>concept</em> DOI — it always resolves to the most recent release. To cite the exact version you used, take the version-specific DOI from <a href="https://doi.org/10.5281/zenodo.18936019">the Zenodo record</a> (for 1.4.0: <a href="https://doi.org/10.5281/zenodo.24088311">10.5281/zenodo.24088311</a>), or run <code>citation("kkstatfun")</code> in R.</p>
+<p>The DOI above is the Zenodo <em>concept</em> DOI — it always resolves to the most recent release. To cite the exact version you used, take the version-specific DOI from <a href="https://doi.org/10.5281/zenodo.18936019">the Zenodo record</a>, or run <code>citation("kkstatfun")</code> in R.</p>
 <div class="kk-cta">
 <p><a class="btn btn-secondary" href="https://github.com/kostadinoff/kkstatfun" target="_blank" role="button">View the source on GitHub</a> <a class="btn btn-outline-primary" href="https://doi.org/10.5281/zenodo.18936019" target="_blank" role="button">Archived release (Zenodo)</a></p>
 </div>

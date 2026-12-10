@@ -22,7 +22,7 @@ toc-title: "Function families"
     </p>
     <div class="kk-badges">
       <a href="https://doi.org/10.5281/zenodo.18936019" target="_blank"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.18936019.svg" alt="DOI"></a>
-      <a href="https://github.com/kostadinoff/kkstatfun/releases" target="_blank"><img src="https://img.shields.io/badge/version-1.4.0-blue.svg" alt="Version 1.4.0"></a>
+      <a href="https://github.com/kostadinoff/kkstatfun/releases" target="_blank"><img src="https://img.shields.io/badge/version-1.4.1-blue.svg" alt="Version 1.4.1"></a>
       <a href="https://github.com/kostadinoff/kkstatfun" target="_blank"><img src="https://img.shields.io/badge/GitHub-kostadinoff%2Fkkstatfun-1E2A33?logo=github" alt="GitHub"></a>
       <img src="https://img.shields.io/badge/functions-170-8A5A24" alt="170 functions">
       <img src="https://img.shields.io/badge/license-MIT-35506A" alt="MIT license">
@@ -52,6 +52,10 @@ The analysis functions honour `dplyr::group_by()`: pipe a grouped data frame in 
 Confidence intervals, effect sizes, and correct tests by default — plus themed plots — so output drops straight into a manuscript or a lecture.
 :::
 
+:::
+
+::: {.callout-note appearance="simple"}
+**New in 1.4.1 — methodological fixes, expanded IPTW support, and sharpened documentation.** Fixes the Bruzzi bootstrap ratio direction and updates Miettinen's adjusted PAF in `kk_paf()` to use an adjusted risk ratio (modified Poisson, with exposed-standardized RR under effect modification) while preserving supplied `glm` objects verbatim; computes within-arm ICC, planning DEFF for unequal cluster sizes, and flexible factor/character/logical/numeric arm handling in `kk_cluster_trial()`; extends `kk_iptw()` to continuous outcomes (mean difference), two-stage bootstrap CIs (`se_method = "bootstrap"`), and weight/positivity diagnostics (`attr(res, "diagnostics")`); and clarifies `kk_random_seq()` as a Wald–Wolfowitz runs test on observed sequences.
 :::
 
 ::: {.callout-note appearance="simple"}
@@ -124,7 +128,7 @@ The core epidemiology toolkit: turn exposures and outcomes into interpretable, c
 | `kk_reri()` | Relative Excess Risk due to Interaction (RERI), attributable proportion, and Synergy Index for additive interaction. |
 | `kk_matched_case_control()` | Conditional logistic regression (`survival::clogit`) for 1:1, 1:m, or variable-ratio matched case-control studies. |
 | `kk_case_crossover()` | Self-controlled case-crossover analysis — hazard vs. control windows within the same patient, controlling all time-invariant confounders. |
-| `kk_paf()` | Crude and model-adjusted Population Attributable Fraction (Bruzzi standardization, Miettinen formula) with bootstrap CIs. |
+| `kk_paf()` | Crude and model-adjusted Population Attributable Fraction (Bruzzi standardization, Miettinen adjusted-RR formula via modified Poisson or exposed-standardized RR) with percentile bootstrap CIs. |
 | `kk_nnt()` | Number Needed to Treat / Harm with ARR and RRR, with confidence intervals. |
 | `kk_survival_nnt()` | Time-varying ARR and NNT from Kaplan–Meier curves at specified horizons, with Greenwood-based CIs. |
 | `kk_sensitivity_analysis()` | How strong would an unmeasured confounder have to be to explain away an observed OR/RR? |
@@ -222,7 +226,7 @@ Sample size, power, and trial-specific analyses alongside proportion comparisons
 | `pcit()` | Proportion confidence intervals and tests. |
 | `compare_proportions_kk_glm()` | GLM-based proportion comparison for grouped count data. |
 | `plot_proportion_comparisons()` | Ready-made visualization of proportion-comparison results. |
-| `kk_cluster_trial()` | Analysis of cluster-randomized trials, accounting for intra-cluster correlation. |
+| `kk_cluster_trial()` | Analysis of cluster-randomized trials with cluster-robust sandwich SEs, within-arm ICC, planning DEFF for unequal cluster sizes, effective sample size, and flexible arm labels. |
 | `kk_crossover_trial()` | Analysis of two-period crossover trial data (period and sequence effects). |
 
 **Example — sample size for a cohort study:**
@@ -284,7 +288,7 @@ Tests for serial independence and randomness in ordered sequences.
 
 | Function | What it does |
 |---|---|
-| `kk_runs_test()` / `kk_random_seq()` | Runs test for randomness in a binary or numeric sequence. |
+| `kk_runs_test()` / `kk_random_seq()` | Wald–Wolfowitz / up-down runs test for randomness in an observed binary, categorical, or numeric sequence (not a trial allocation generator). |
 | `kk_frequency_test()` | Frequency (monobit) test — do the categories occur in expected proportions? |
 | `kk_mssd_test()` | Mean successive squared difference test for serial independence. |
 
@@ -294,7 +298,7 @@ Modern tools for estimating treatment effects from observational data.
 
 | Function | What it does |
 |---|---|
-| `kk_iptw()` | Inverse-probability-of-treatment weighting (ATE/ATT) with stabilized weights and robust CIs. |
+| `kk_iptw()` | Inverse-probability-of-treatment weighting (ATE/ATT) for binary (RD, RR) and continuous (mean difference) outcomes with HC2 sandwich or two-stage bootstrap CIs and weight/positivity diagnostics. |
 | `kk_tmle()` | Targeted maximum likelihood estimation of the ATE — double-robust, with efficient-influence-curve inference. |
 | `kk_smd()` / `kk_balance_table()` | Standardized mean differences and a covariate-balance table to check weighting/matching. |
 | `kk_causal_mediation()` | Causal mediation analysis: natural direct and indirect effects. |
@@ -511,13 +515,13 @@ If `kkstatfun` supports your work, please cite it:
              Statistics and Epidemiology},
   author  = {Kostadinov, Kostadin},
   year    = {2026},
-  version = {1.4.0},
+  version = {1.4.1},
   url     = {https://github.com/kostadinoff/kkstatfun},
   doi     = {10.5281/zenodo.18936019},
 }
 ```
 
-The DOI above is the Zenodo *concept* DOI — it always resolves to the most recent release. To cite the exact version you used, take the version-specific DOI from [the Zenodo record](https://doi.org/10.5281/zenodo.18936019) (for 1.4.0: [10.5281/zenodo.24088311](https://doi.org/10.5281/zenodo.24088311)), or run `citation("kkstatfun")` in R.
+The DOI above is the Zenodo *concept* DOI — it always resolves to the most recent release. To cite the exact version you used, take the version-specific DOI from [the Zenodo record](https://doi.org/10.5281/zenodo.18936019), or run `citation("kkstatfun")` in R.
 
 <div class="kk-cta">
   <a class="btn btn-secondary" href="https://github.com/kostadinoff/kkstatfun" target="_blank" role="button">View the source on GitHub</a>
