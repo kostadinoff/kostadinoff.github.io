@@ -1,0 +1,85 @@
+---
+title: "Epidemiological News: Weeks 49–50, 2026"
+author: "Kostadin Kostadinov"
+date: 2026-12-15
+description: "Weeks 49–50 of 2026 (30 November–13 December) brought a positive EMA committee opinion on an mRNA influenza vaccine and the first reported Nipah outbreak in Telangana, India. Influenza activity increased across the EU/EEA. Bulgaria’s sentinel influenza/ARI consultation rate rose 6.2% on the weekly dashboards. COVID-19 notifications climbed from 209 to 293. All 26 Week 49 measles notifications came from Sofia-grad, with Week 50 data still pending."
+categories:
+  - "English"
+title-meta: "Epidemiological News: Weeks 49–50, 2026"
+author-meta: "Kostadin Kostadinov"
+date-meta: 2026-12-15
+---
+
+## Non-Communicable Disease and Healthcare System Developments
+
+### European Medicines Agency
+
+- **Seasonal influenza vaccine — positive opinion for adults aged 50 and over.** At its 7–10 December meeting, EMA’s human medicines committee (CHMP) recommended ten medicines for approval, including mFlusiva, an mRNA influenza vaccine. The opinion does not establish availability in Bulgaria. EMA’s corrected tally also lists eight medicines for wider use. [CHMP highlights](https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026).
+
+- **Medicines safety and information.** EMA’s safety committee (PRAC) held its December meeting on 23–26 November. It neither opened nor concluded a referral. Separately, on 14 December, EMA and its partners opened voluntary submissions of electronic product information for centrally authorised vaccines, alongside paper leaflets. [PRAC calendar](https://www.ema.europa.eu/en/documents/other/prac-meetings-2025-and-2026_en.pdf), [27 November highlights](https://www.ema.europa.eu/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-23-26-november-2026), [vaccine information](https://www.ema.europa.eu/en/news/electronic-product-information-epi-goes-live-submissions-start-vaccines).
+
+- **Veterinary antimicrobials.** EMA published its first EU-wide breakdown of antimicrobial use in cattle, pigs, chickens and turkeys. Veterinary antimicrobial sales increased for a third consecutive year. [EMA, 7 December](https://www.ema.europa.eu/en/news/new-report-provides-first-eu-level-analysis-antimicrobial-use-animal-species).
+
+---
+
+## Infectious Diseases: Global Perspective
+
+### Contact and Body-Fluid Transmission
+
+- **Bundibugyo Ebola disease — sustained transmission.** WHO recorded 12,550 confirmed cases and 6209 deaths in the Democratic Republic of the Congo through 2 December. Transmission remained active in 44 health zones. ECDC’s cumulative figures through 8 December reached 12,956 cases and 6445 deaths. It assessed infection likelihood for EU/EEA residents as very low. For Bulgaria, recognition and safe referral of exposed travellers remain important. [WHO, 4 December](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632), [ECDC, 10 December](https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-10).
+
+### Zoonotic and Vector-Borne Transmission
+
+- **Nipah virus — first reported outbreak in Telangana, India.** By 13 December, seven people had laboratory-confirmed infection and five had died. Investigators were examining a possible shared exposure to palm wine. ECDC judged infection very unlikely for EU/EEA travellers in India, including those from Bulgaria. [ECDC, 14 December](https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00042/2026-12-14).
+
+- **Avian influenza A(H5N1).** Two infections in Oregon brought the October–November total among US dairy workers to five, including the three Washington cases covered previously. Investigators detected no further cases among close contacts. Conjunctivitis after cattle exposure merits attention in Bulgaria. [ECDC, 2 December](https://www.ecdc.europa.eu/en/public-health-events/2024-irv-00003/2026-12-02).
+
+- **Dengue, chikungunya and Zika.** WHO assessed global risk as moderate, citing the expanding range of *Aedes* mosquitoes. In Bulgaria, travel history helps distinguish imported infections from possible local transmission. [WHO, 3 December](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631).
+
+---
+
+## Infectious Diseases: European Union/European Economic Area
+
+### Respiratory and Droplet Transmission
+
+- **Influenza activity rises.** Among primary care patients tested for respiratory illness, influenza positivity overtook SARS-CoV-2 positivity between Weeks 48 and 49. Influenza A(H1N1)pdm09 predominated this season and RSV activity also rose. Regional results cannot identify the cause of Bulgaria’s consultation increase. No Week 50 EU/EEA summary was available on 15 December. [Week 48](https://www.ecdc.europa.eu/en/public-health-events/2023-irv-00007/2026-12-07), [Week 49](https://www.ecdc.europa.eu/en/public-health-events/2023-irv-00007/2026-12-14), [ERVISS](https://www.ecdc.europa.eu/en/publications-data/european-respiratory-virus-surveillance-summary-erviss).
+
+- **Measles and rubella — October data.** ECDC’s December release recorded 70 EU/EEA measles cases, including 30 in Italy and 15 in Bulgaria. Poland reported the only rubella case. [Monthly monitoring](https://www.ecdc.europa.eu/en/publications-data/monthly-measles-and-rubella-monitoring-report).
+
+### Vector-Borne Transmission
+
+- **West Nile virus.** Through 2 December, ECDC recorded 1924 locally acquired human infections across the EU/EEA this year, including eight in Bulgaria, where one person died. NCIPD recorded no new cases in either week. [ECDC, 11 December](https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00025/2026-12-11).
+
+- **Shamonda virus.** EFSA and ECDC judged further spread within the EU highly likely. With only one human infection documented, they assessed the public health impact as low overall but moderate for severely immunocompromised people. [Joint assessment, 30 November](https://www.ecdc.europa.eu/en/publications-data/joint-animal-and-public-health-risk-assessment-shamonda-virus-european-union).
+
+---
+
+## Infectious Diseases: Bulgaria
+
+We compare **Week 49 (30 November–6 December)** and **Week 50 (7–13 December)** as of **15 December**. Changes below the 20% weekly threshold are included for continuity. [NCIPD Week 48](https://www.ncipd.org/images/Bulletin/bg/2026/Analysis_week_48.pdf), [Week 49](https://www.ncipd.org/images/Bulletin/bg/2026/Analysis_week_49.pdf), [Week 50](https://www.ncipd.org/images/Bulletin/bg/2026/Analysis_week_50.pdf).
+
+### Respiratory and Droplet Transmission
+
+- **Influenza/ARI — three Week 49 counts.** The dashboards recorded **3661 consultations among 347,523 people** in Week 49 and **3906 among 349,123** in Week 50. The rate rose from 105.35 to 111.88 per 10,000 (**+6.2%**). The Week 49 narrative gives 3805 consultations and the Ministry reports 3647. Both retain Week 48’s 3608. The discrepancy remains unexplained. The Week 50 narrative was pending. [Week 49 dashboard](https://grippe.gateway.bg/table.php?offset=2), [Week 50 dashboard](https://grippe.gateway.bg/table.php?offset=1), [Week 48 report](https://grippe.gateway.bg/page.php?category=80&id=1103), [Week 49 report](https://grippe.gateway.bg/page.php?category=80&id=1104), [archive](https://grippe.gateway.bg/page.php?category=80), [Ministry](https://www.mh.government.bg/bg/novini/epidemichna-obstanovka/5095).
+
+- **Influenza vaccination.** Eligible children and people aged 65 or over can now receive free vaccination from another GP. [Ministry, 7 December](https://www.mh.government.bg/bg/novini/aktualno/5079).
+
+- **COVID-19 — consecutive increases.** Notifications rose from 150 in Week 48 to 209 (**+39.3%**) and then 293 (**+40.2%**), all confirmed in Week 50. Cumulative notifications reached 1306 versus 3077 in 2025 (**−57.6%**). Testing affects notification counts.
+
+- **Measles — all in Sofia-grad.** Notifications increased from 15 to 26 in Week 49 (**+73.3%**). All 28 district cells were complete and summed to the national total. NCPHA had yet to publish Week 50. [Week 48](https://ncpha.government.bg/uploads/statistics/current/2026/ZRZ_WEEK_48.xls), [Week 49](https://ncpha.government.bg/uploads/statistics/current/2026/ZRZ_WEEK_49.xls), [ZRZ register](https://ncpha.government.bg/index/3296-zarazni-zaboliavania.html).
+
+- **Scarlet fever.** Notifications rose from 58 to 82 (**+41.4%**), then to 97 (**+18.3%**). The cumulative total reached 2441 versus 3405 (**−28.3%**). Pertussis fell from two cases to zero.
+
+### Fecal-Oral and Bloodborne Transmission
+
+- **Acute viral hepatitis ABCDEN and campylobacteriosis.** Hepatitis notifications rebounded from 19 to 25 (**+31.6%**), with 1643 cumulative cases versus 1551 (**+5.9%**). The totals combine several viruses. Confirmed campylobacteriosis fell from 14 to six (**−57.1%**), yet cumulative cases reached 594 versus 470 (**+26.4%**).
+
+- **Other enteric infections.** Gastroenteritis/enterocolitis fell from 169 to 130 (**−23.1%**) and salmonellosis from ten to five. *E. coli* enteritis rose from nine to 11. Yersiniosis and listeriosis each fell from one to zero. Cumulative rotavirus gastroenteritis reached 984 versus 708 (**+39.0%**).
+
+### Vector-Borne and Zoonotic Transmission
+
+- **Lyme disease** fell from three cases to two. **Q fever** rose from zero to one, with 48 cumulative cases versus 38.
+
+### Sexual and Bloodborne Transmission
+
+- **Sexually transmitted infections.** Syphilis fell from 15 to four and congenital syphilis from one to zero. Gonorrhoea rose from five to six. Cumulative gonorrhoea (249 versus 118) and urogenital chlamydia (383 versus 182) each exceeded twice the corresponding 2025 total.
