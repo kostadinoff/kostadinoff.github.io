@@ -268,6 +268,10 @@ The publication record is organised around six research programmes:
 
 ## University projects
 
+`December 2026 – Present`
+
+- **"Study of Morphological, Cellular and Molecular Markers from the Synovial Membrane in Patients with Rheumatological Diseases (Psoriatic Arthritis, Rheumatoid Arthritis, Osteoarthritis)"** | Intra-university research project No. НО-07/2025 (ДПДП-07/2025, KOPVUP; funded under MES targeted state budget allocations for university research) | Principal Investigator: Assoc. Prof. Krasimir Kraev, MD, PhD | Role: **Statistical analysis and methodology** | Medical University of Plovdiv
+
 `2026`
 
 - **"Conflict Dynamics and Illness Behaviour"** | Project No. РНО1400 | Project Leader: Assoc. Prof. Zlatoslav Arabadzhiev, MD, PhD | Role: **Statistical analysis and methodology** | Medical University of Plovdiv
