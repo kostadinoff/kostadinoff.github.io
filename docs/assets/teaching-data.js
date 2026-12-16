@@ -1980,7 +1980,7 @@ window.TEACHING_DATA = {
       id: "epidemiology",
       title: "Applied epidemiology",
       blurb:
-        "A growing course on measuring disease in populations, study design, and the interpretation of epidemiological evidence.",
+        "Measuring disease in populations, epidemiological study designs, clinical trials and non-interventional studies, and the interpretation of epidemiological evidence.",
       languages: [
         {
           code: "en",
@@ -2004,17 +2004,7 @@ window.TEACHING_DATA = {
               handouts: []
             }
           ]
-        }
-      ]
-    },
-
-    /* ---------------------------------------------------------------- */
-    {
-      id: "clinical-trials",
-      title: "Clinical trials",
-      blurb:
-        "Seminars on the design of clinical trials and non-interventional studies, from randomisation to registry-based real-world evidence.",
-      languages: [
+        },
         {
           code: "bg",
           label: "Български",
@@ -2022,7 +2012,7 @@ window.TEACHING_DATA = {
             {
               id: "2025-2026",
               label: "2025/2026",
-              note: "Семинари по дизайн на клиничните изпитвания и неинтервенционалните проучвания.",
+              note: "Семинари по приложна епидемиология — дизайн на клиничните изпитвания и неинтервенционалните проучвания.",
               lectures: [
                 {
                   title: "Семинар 1 · Описателна епидемиология. Метаанализи",
@@ -2065,6 +2055,29 @@ window.TEACHING_DATA = {
                   files: [{ label: "Слайдове (PDF)", href: "2026-2027-classes/trials-full-bg.pdf", kind: "pdf" }]
                 }
               ],
+              handouts: []
+            }
+          ]
+        }
+      ]
+    },
+
+    /* ---------------------------------------------------------------- */
+    {
+      id: "ai-in-medicine",
+      title: "Artificial intelligence in medicine",
+      blurb:
+        "Elective course (СИП · Изкуствен интелект в медицината) covering clinical AI, medical research workflows, critical appraisal, and ethical and regulatory aspects.",
+      languages: [
+        {
+          code: "bg",
+          label: "Български",
+          years: [
+            {
+              id: "2026-2027",
+              label: "2026/2027",
+              note: "Свободноизбираема дисциплина (СИП) „Изкуствен интелект в медицината“ — материалите се добавят поетапно.",
+              lectures: [],
               handouts: []
             }
           ]
