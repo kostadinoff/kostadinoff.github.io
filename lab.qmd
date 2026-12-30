@@ -100,6 +100,10 @@ We don't stop at a p-value. Findings arrive framed for the manuscript, the commi
 
 The Lab draws on active academic work in infectious-disease surveillance, air-quality and environmental epidemiology, socio-economic burden-of-disease studies, and health-technology assessment — with results presented at ISPOR, EPH, and ECDC forums and published in peer-reviewed journals. See the full record on the [CV](CV.qmd).
 
+## Academic publishing & ISBN registration
+
+**Social Epidemiology Lab** (*„Лаборатория по социална епидемиология“ ЕООД*, UIC `208166645`) is a registered publisher with the National ISBN Agency at the St. St. Cyril and Methodius National Library of Bulgaria (publisher identifier **`978-619-7897`**, listed in the National Register of Books in Print, [booksinprint.bg](http://booksinprint.bg/){target="_blank"}). Through this imprint we publish open-access electronic textbooks, methodological handbooks, and analytical monographs archived with permanent Zenodo DOIs — starting with the 2027 second editions of [*Social Medicine & Public Health* (EN, ISBN `978-619-7897-01-2`)](study-guide.qmd#social-medicine-guide-en) and [*Социална медицина и обществено здраве* (BG, ISBN `978-619-7897-00-5`)](study-guide.qmd#social-medicine-guide-bg).
+
 ```{=html}
 <section class="lab-cta">
   <h2>Have a project in mind?</h2>
