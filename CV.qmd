@@ -374,6 +374,11 @@ Undergraduate and postgraduate teaching at the Faculty of Public Health, Medical
 
 # Teaching materials and textbooks
 
+`2027`
+
+- **Kostadinov KR**. ***Social Medicine & Public Health: Study Reference Guide for the Semester and State Exam*** (2nd revised and expanded edition) | Plovdiv: Laboratoria po socialna epidemiologia Ltd. (Social Epidemiology Lab); 2027 | Electronic edition (PDF) | ISBN 978-619-7897-01-2 · [doi:10.5281/zenodo.25793489](https://doi.org/10.5281/zenodo.25793489) | Also listed under *Publications — Books and monographs*
+- **Kostadinov KR**. ***Социална медицина и обществено здраве: Учебно помагало за семестриален и държавен изпит*** (*Social Medicine and Public Health*, Bulgarian 2nd revised and expanded edition) | Plovdiv: „Лаборатория по социална епидемиология“ ЕООД (Social Epidemiology Lab); 2027 | Electronic edition (PDF) | ISBN 978-619-7897-00-5 · [doi:10.5281/zenodo.25793487](https://doi.org/10.5281/zenodo.25793487) | Also listed under *Publications — Books and monographs*
+
 `2025 – Present`
 
 - ***Medical Statistics: A Practical Guide*** | Bulgarian and English editions | Open-access practical guide for undergraduate medical statistics teaching, with worked examples and reproducible exercises
@@ -381,10 +386,6 @@ Undergraduate and postgraduate teaching at the Faculty of Public Health, Medical
 `2025 – Present`
 
 - ***Medical Ethics and Deontology*** | Bulgarian and English editions | Open-access teaching text for undergraduate medical ethics
-
-`2025 – Present`
-
-- ***Social Medicine and Public Health*** | Semester book, English edition | Course text for the English-language undergraduate programme
 
 `2023`
 

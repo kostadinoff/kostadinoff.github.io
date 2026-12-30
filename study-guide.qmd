@@ -7,12 +7,29 @@ Semester study guides for the subjects I teach, together with the AI study noteb
 
 ## Social medicine
 
-The full semester study guide for the social medicine course (English programme).
+### Учебно помагало за семестриален и държавен изпит (български, изд. 2027) {#social-medicine-guide-bg}
+
+**Социална медицина и обществено здраве — Учебно помагало за семестриален и държавен изпит (Социална медицина и медицинска етика – II част).** Второ преработено и допълнено електронно издание (52 глави, 9 части, Пловдив: „Лаборатория по социална епидемиология“ ЕООД, 2027).
+
+**ISBN:** `978-619-7897-00-5` · **DOI:** [10.5281/zenodo.25793487](https://doi.org/10.5281/zenodo.25793487){target="_blank"}
 
 ```{=html}
 <div class="pdf-container">
-    <p>If the PDF does not appear, you can <a href="SOCIAL_SEMESTER_BOOK_EN.pdf" target="_blank">download it here</a>.</p>
-    <iframe src="SOCIAL_SEMESTER_BOOK_EN.pdf" width="100%" height="800px" style="border: none;" loading="lazy"></iframe>
+    <p>Ако PDF файлът не се зареди, можете да го <a href="social-medicine-study-guide-bg-2027.pdf" target="_blank">изтеглите оттук (PDF)</a> или от <a href="https://doi.org/10.5281/zenodo.25793487" target="_blank">Zenodo архива</a>.</p>
+    <iframe src="social-medicine-study-guide-bg-2027.pdf" width="100%" height="800px" style="border: none;" loading="lazy"></iframe>
+</div>
+```
+
+### Study Reference Guide for the Semester and State Exam (English, 2027 Edition) {#social-medicine-guide-en}
+
+**Social Medicine & Public Health — Study Reference Guide for the Semester and State Exam.** Second revised and expanded electronic edition (52 chapters across 9 parts, Plovdiv: Laboratoria po socialna epidemiologia Ltd. / Social Epidemiology Lab, 2027).
+
+**ISBN:** `978-619-7897-01-2` · **DOI:** [10.5281/zenodo.25793489](https://doi.org/10.5281/zenodo.25793489){target="_blank"}
+
+```{=html}
+<div class="pdf-container">
+    <p>If the PDF does not appear, you can <a href="social-medicine-study-guide-en-2027.pdf" target="_blank">download it here (PDF)</a> or from the <a href="https://doi.org/10.5281/zenodo.25793489" target="_blank">Zenodo archive</a>.</p>
+    <iframe src="social-medicine-study-guide-en-2027.pdf" width="100%" height="800px" style="border: none;" loading="lazy"></iframe>
 </div>
 ```
 

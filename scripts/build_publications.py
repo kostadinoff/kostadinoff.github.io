@@ -177,6 +177,9 @@ def render(entry: dict, number: int) -> str:
         if locator:
             bits.append(locator.strip() + ".")
 
+    if entry.get("isbn"):
+        bits.append(f"ISBN {entry['isbn']}.")
+
     if entry.get("doi"):
         doi = entry["doi"].replace("https://doi.org/", "")
         bits.append(f"[doi:{doi}](https://doi.org/{doi})")

@@ -2,7 +2,8 @@ project:
   type: website
   output-dir: docs
   resources:
-    - SOCIAL_SEMESTER_BOOK_EN.pdf
+    - social-medicine-study-guide-bg-2027.pdf
+    - social-medicine-study-guide-en-2027.pdf
     - medical-statistics-practical-guide-bg.pdf
     - medical-statistics-practical-guide-en.pdf
     - medical-ethics-deontology-bg.pdf

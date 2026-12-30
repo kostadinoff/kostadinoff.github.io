@@ -185,14 +185,15 @@
                 },
                 {
                   "id": "socmed-en-semester-book",
-                  "title": "Social Medicine Semester Book",
-                  "description": "The complete semester workbook for the English-language social medicine course.",
-                  "tags": ["social medicine", "workbook"],
-                  "date": "2026-07-12",
-                  "version": "2025/2026 · v1",
-                  "files": [{ "label": "PDF", "href": "SOCIAL_SEMESTER_BOOK_EN.pdf" }],
+                  "title": "Social Medicine & Public Health — Study Reference Guide (2027 Edition)",
+                  "description": "Second revised and expanded electronic edition (52 chapters, 9 parts; ISBN 978-619-7897-01-2; DOI 10.5281/zenodo.25793489).",
+                  "tags": ["social medicine", "textbook", "study guide"],
+                  "date": "2026-12-30",
+                  "version": "2026/2027 · 2nd ed.",
+                  "files": [{ "label": "PDF", "href": "social-medicine-study-guide-en-2027.pdf" }],
                   "links": [
-                    { "label": "Study guide", "href": "study-guide.html" },
+                    { "label": "Zenodo DOI", "href": "https://doi.org/10.5281/zenodo.25793489" },
+                    { "label": "Study guide", "href": "study-guide.html#social-medicine-guide-en" },
                     { "label": "AI study notebook", "href": "https://notebooklm.google.com/notebook/8239ce6e-f545-4cca-b3b3-a808487a6ce2" }
                   ]
                 }
@@ -353,6 +354,20 @@
                   "date": "2026-07-12",
                   "version": "2025/2026 · v1",
                   "files": [{ "label": "PDF", "href": "slides/social-medicine-bg/colloquium.pdf" }]
+                },
+                {
+                  "id": "socmed-bg-semester-book",
+                  "title": "Социална медицина и обществено здраве — Учебно помагало (изд. 2027)",
+                  "description": "Второ преработено и допълнено електронно издание (52 глави, 9 части; ISBN 978-619-7897-00-5; DOI 10.5281/zenodo.25793487).",
+                  "tags": ["social medicine", "textbook", "учебно помагало"],
+                  "date": "2026-12-30",
+                  "version": "2026/2027 · 2-ро изд.",
+                  "files": [{ "label": "PDF", "href": "social-medicine-study-guide-bg-2027.pdf" }],
+                  "links": [
+                    { "label": "Zenodo DOI", "href": "https://doi.org/10.5281/zenodo.25793487" },
+                    { "label": "Study guide", "href": "study-guide.html#social-medicine-guide-bg" },
+                    { "label": "AI study notebook", "href": "https://notebooklm.google.com/notebook/8239ce6e-f545-4cca-b3b3-a808487a6ce2" }
+                  ]
                 }
               ]
             }

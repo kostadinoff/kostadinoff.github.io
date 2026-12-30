@@ -95,7 +95,7 @@
 
 46. Kiani F, **Kostadinov K**, Stefanov R, Mandova V. Dentophobia-latent Component Factor Analysis of Dental Concerns Assessment Scale. *Open Access Maced J Med Sci*. 2023;11(E):53–58. [doi:10.3889/oamjms.2023.9749](https://doi.org/10.3889/oamjms.2023.9749)
 
-47. **Kostadinov K**, Musurlieva N. Rare Tumors in the Context of Assisted Reproduction (in Bulgarian). *Journal "Medical Law and Healthcare" (Списание "Медицинско право и здравеопазване")*. 2023;4:6–12.
+47. **Kostadinov K**, Musurlieva N. Rare Tumors in the Context of Assisted Reproduction (in Bulgarian). *Journal "Medical Law and Healthcare" (Списание "Медицинско право и здравеопазване")*. 2023;4:6–12. ISBN 2748-7070-4-2023.
 
 48. Raycheva R, **Kostadinov K**, Mitova E, Bogoeva N, Iskrov G, Stefanov G, Stefanov R. Challenges in mapping European rare disease databases, relevant for ML-based screening technologies in terms of organizational, FAIR and legal principles: scoping review. *Frontiers in Public Health*. 2023;11. [doi:10.3389/fpubh.2023.1214766](https://doi.org/10.3389/fpubh.2023.1214766)
 
@@ -109,42 +109,46 @@
 
 52. **Kostadinov K**. Selection bias and inferential validity in fever of unknown origin studies. Comment on: Poposki et al. Visceral leishmaniasis as a leading cause of fever of unknown origin in immunocompetent adults. *Folia Medica*. 2026;68(3):e184403. [doi:10.3897/folmed.68.e184403](https://doi.org/10.3897/folmed.68.e184403)
 
-## Books and monographs (2)
+## Books and monographs (4)
 
-53. Hadzhieva B, Tilov B, Tosheva G, Argilashki D, Tabakov D, Makakova D, Babadzhanova E, Dagnev I, Kostadinova I, **Kostadinov K**, Sapundzhieva M, Becheva M, Bozhkova M, Dimitrova M, Rosenova M, Shangova M, Bozhinova N, Traykova N, Stanchev P, Antonov P, Karidova S. Obesity in Adolescence: A Biopsychosocial Analysis of Risk Factors in School Students from Plovdiv (14–18 Years) (in Bulgarian). *Intel Design EOOD (Интел дизайн ЕООД)*. 2026.
+53. **Kostadinov KR**. Social Medicine & Public Health: Study Reference Guide for the Semester and State Exam. *Laboratoria po socialna epidemiologia Ltd. (Social Epidemiology Lab)*. 2027. ISBN 978-619-7897-01-2. [doi:10.5281/zenodo.25793489](https://doi.org/10.5281/zenodo.25793489)
 
-54. Kevorkyan A, **Kostadinov K**, Rangelova V, Raycheva R. COVID-19 in Bulgaria: Epidemiological Analysis (in Bulgarian). *Paisii Hilendarski University Press (Университетско издателство „Паисий Хилендарски“)*. 2023.
+54. **Kostadinov KR**. Social Medicine and Public Health: Study Reference Guide for the Semester and State Exam (in Bulgarian). *Laboratoria po socialna epidemiologia EOOD („Лаборатория по социална епидемиология“ ЕООД)*. 2027. ISBN 978-619-7897-00-5. [doi:10.5281/zenodo.25793487](https://doi.org/10.5281/zenodo.25793487)
+
+55. Hadzhieva B, Tilov B, Tosheva G, Argilashki D, Tabakov D, Makakova D, Babadzhanova E, Dagnev I, Kostadinova I, **Kostadinov K**, Sapundzhieva M, Becheva M, Bozhkova M, Dimitrova M, Rosenova M, Shangova M, Bozhinova N, Traykova N, Stanchev P, Antonov P, Karidova S. Obesity in Adolescence: A Biopsychosocial Analysis of Risk Factors in School Students from Plovdiv (14–18 Years) (in Bulgarian). *Intel Design EOOD (Интел дизайн ЕООД)*. 2026. ISBN 978-619-7178-66-1.
+
+56. Kevorkyan A, **Kostadinov K**, Rangelova V, Raycheva R. COVID-19 in Bulgaria: Epidemiological Analysis (in Bulgarian). *Paisii Hilendarski University Press (Университетско издателство „Паисий Хилендарски“)*. 2023. ISBN 978-619-202-922-7.
 
 ## Book chapters (1)
 
-55. Petrova G, **Kostadinov K**, Lalova V, Ivanova S. Virtual simulation education of students from specialty of “Nursing care”. In: Chmiel Z, Sałacińska I, Lesiak A, editors. *Medical simulation and international training ground for teaching and scientific experiences*. Rzeszów University Press; 2026:91–100. [doi:10.15584/978-83-8277-356-9_6](https://doi.org/10.15584/978-83-8277-356-9_6)
+57. Petrova G, **Kostadinov K**, Lalova V, Ivanova S. Virtual simulation education of students from specialty of “Nursing care”. In: Chmiel Z, Sałacińska I, Lesiak A, editors. *Medical simulation and international training ground for teaching and scientific experiences*. Rzeszów University Press; 2026:91–100. ISBN 978-83-8277-354-5. [doi:10.15584/978-83-8277-356-9_6](https://doi.org/10.15584/978-83-8277-356-9_6)
 
 ## Conference abstracts published in journals (12)
 
-56. Markevych I, Baumbach C, Burov A, Helbich M, Dimitrova D, **Kostadinov KR**, Nieuwenhuijsen MJ, Dzhambov AM. Land cover diversity and prevalence of allergic rhinitis/hay fever among Bulgarian urban adults. *Environmental Epidemiology*. 2026;10(2S). [doi:10.1097/01.ee9.0001298268.23166.47](https://doi.org/10.1097/01.ee9.0001298268.23166.47)
+58. Markevych I, Baumbach C, Burov A, Helbich M, Dimitrova D, **Kostadinov KR**, Nieuwenhuijsen MJ, Dzhambov AM. Land cover diversity and prevalence of allergic rhinitis/hay fever among Bulgarian urban adults. *Environmental Epidemiology*. 2026;10(2S). [doi:10.1097/01.ee9.0001298268.23166.47](https://doi.org/10.1097/01.ee9.0001298268.23166.47)
 
-57. Rupcheva MY, **Kostadinov K**, Tashev R, Markova P, Zheleva V, Tsvetkova Y, Atanasova M, Petrov MM. Accelerated Antimicrobial Susceptibility Testing in Patients with UTIs: A Comparative Study of the Laser Light Scattering vs. Disk Diffusion Method. *The EuroBiotech Journal*. 2026;10(3):123. [link](https://reference-global.com/download/article/10.2478/ebtj-2026-0010.pdf#page=21)
+59. Rupcheva MY, **Kostadinov K**, Tashev R, Markova P, Zheleva V, Tsvetkova Y, Atanasova M, Petrov MM. Accelerated Antimicrobial Susceptibility Testing in Patients with UTIs: A Comparative Study of the Laser Light Scattering vs. Disk Diffusion Method. *The EuroBiotech Journal*. 2026;10(3):123. [link](https://reference-global.com/download/article/10.2478/ebtj-2026-0010.pdf#page=21)
 
-58. Sitnikov I, Halil E, Atanasova N, Popova P, **Kostadinov K**, Atanasova P. Real-World External Validation of BrainScan Artificial Intelligence for Intracranial Hemorrhage Detection on Non-Contrast Head Computed Tomography. *The EuroBiotech Journal*. 2026;10(3):120. [link](https://reference-global.com/download/article/10.2478/ebtj-2026-0010.pdf#page=18)
+60. Sitnikov I, Halil E, Atanasova N, Popova P, **Kostadinov K**, Atanasova P. Real-World External Validation of BrainScan Artificial Intelligence for Intracranial Hemorrhage Detection on Non-Contrast Head Computed Tomography. *The EuroBiotech Journal*. 2026;10(3):120. [link](https://reference-global.com/download/article/10.2478/ebtj-2026-0010.pdf#page=18)
 
-59. Dzhambazova E, **Kostadinov K**, Ezeldin F, Iskrov G. The socioeconomic burden of osteoporosis: a cost of illness study in Bulgaria. *European Journal of Public Health*. 2025;35(Supplement_4):ckaf161.1078. [doi:10.1093/eurpub/ckaf161.1078](https://doi.org/10.1093/eurpub/ckaf161.1078)
+61. Dzhambazova E, **Kostadinov K**, Ezeldin F, Iskrov G. The socioeconomic burden of osteoporosis: a cost of illness study in Bulgaria. *European Journal of Public Health*. 2025;35(Supplement_4):ckaf161.1078. [doi:10.1093/eurpub/ckaf161.1078](https://doi.org/10.1093/eurpub/ckaf161.1078)
 
-60. Dzhambazova EK, **Kostadinov KR**, Ezeldin F, Iskrov G. RWD235 The socio-economic burden of terminal cancer: real-world evidence from Bulgaria. *Value in Health Regional Issues*. 2025;49:101385. [doi:10.1016/j.vhri.2025.101385](https://doi.org/10.1016/j.vhri.2025.101385)
+62. Dzhambazova EK, **Kostadinov KR**, Ezeldin F, Iskrov G. RWD235 The socio-economic burden of terminal cancer: real-world evidence from Bulgaria. *Value in Health Regional Issues*. 2025;49:101385. [doi:10.1016/j.vhri.2025.101385](https://doi.org/10.1016/j.vhri.2025.101385)
 
-61. Dzhambazova EK, **Kostadinov KR**, Ezeldin F, Iskrov G. RWD73 The socio-economic burden of end-stage kidney disease: real-world evidence from Bulgaria. *Value in Health Regional Issues*. 2025;49:101303. [doi:10.1016/j.vhri.2025.101303](https://doi.org/10.1016/j.vhri.2025.101303)
+63. Dzhambazova EK, **Kostadinov KR**, Ezeldin F, Iskrov G. RWD73 The socio-economic burden of end-stage kidney disease: real-world evidence from Bulgaria. *Value in Health Regional Issues*. 2025;49:101303. [doi:10.1016/j.vhri.2025.101303](https://doi.org/10.1016/j.vhri.2025.101303)
 
-62. Halil E, Atanasova P, Traykova N, **Kostadinov K**. CT Perfusion and Laboratory Markers as Predictors of Long-Term Functional Outcome and Survival in Acute Ischemic Stroke. *International Journal of Stroke*. 2025;20(2_suppl). [doi:10.1177/17474930251371440](https://doi.org/10.1177/17474930251371440)
+64. Halil E, Atanasova P, Traykova N, **Kostadinov K**. CT Perfusion and Laboratory Markers as Predictors of Long-Term Functional Outcome and Survival in Acute Ischemic Stroke. *International Journal of Stroke*. 2025;20(2_suppl). [doi:10.1177/17474930251371440](https://doi.org/10.1177/17474930251371440)
 
-63. Velikova T, **Kostadinov K**, Naseva E, Rubinstein T, Sarkar M, Mangla L, Makowska J, Micheroli R, Ferreyra L, Kobert L, Parodis I, Nikiphorou E, Shinjo S, Caballero Uribe CV, Venerito V, Agarwal V, Gupta L. Social Determinants Shape Health Outcomes in Idiopathic Inflammatory Myopathies: Insights from Lived Experience of 1,252 Patients. *Arthritis & Rheumatology*. 2025;77(suppl 9). [link](https://acrabstracts.org/abstract/social-determinants-shape-health-outcomes-in-idiopathic-inflammatory-myopathies-insights-from-lived-experience-of-1252-patients/)
+65. Velikova T, **Kostadinov K**, Naseva E, Rubinstein T, Sarkar M, Mangla L, Makowska J, Micheroli R, Ferreyra L, Kobert L, Parodis I, Nikiphorou E, Shinjo S, Caballero Uribe CV, Venerito V, Agarwal V, Gupta L. Social Determinants Shape Health Outcomes in Idiopathic Inflammatory Myopathies: Insights from Lived Experience of 1,252 Patients. *Arthritis & Rheumatology*. 2025;77(suppl 9). [link](https://acrabstracts.org/abstract/social-determinants-shape-health-outcomes-in-idiopathic-inflammatory-myopathies-insights-from-lived-experience-of-1252-patients/)
 
-64. **Kostadinov K**, Hristova-Atanasova E, Musurlieva N, Iskrov G, Stefanov R. Mapping the Policy Alternatives for Rare Cancer. *European Journal of Public Health*. 2024;34:842-843. [doi:10.1093/eurpub/ckae144.2172](https://doi.org/10.1093/eurpub/ckae144.2172)
+66. **Kostadinov K**, Hristova-Atanasova E, Musurlieva N, Iskrov G, Stefanov R. Mapping the Policy Alternatives for Rare Cancer. *European Journal of Public Health*. 2024;34:842-843. [doi:10.1093/eurpub/ckae144.2172](https://doi.org/10.1093/eurpub/ckae144.2172)
 
-65. Petrova G, **Kostadinov K**, Lalova V, Ivanova S. Exploring Empathy Dynamics in Virtual Patient Training. *European Journal of Public Health*. 2024;34(Supplement_3):444-445. [doi:10.1093/eurpub/ckae144.1139](https://doi.org/10.1093/eurpub/ckae144.1139)
+67. Petrova G, **Kostadinov K**, Lalova V, Ivanova S. Exploring Empathy Dynamics in Virtual Patient Training. *European Journal of Public Health*. 2024;34(Supplement_3):444-445. [doi:10.1093/eurpub/ckae144.1139](https://doi.org/10.1093/eurpub/ckae144.1139)
 
-66. Raycheva R, **Kostadinov K**. HTA7 The Price of Innovation – Oncology Treatments Expenditures: Case from Bulgaria. *Value in Health*. 2023;26(6):S260. [doi:10.1016/j.jval.2023.03.1436](https://doi.org/10.1016/j.jval.2023.03.1436)
+68. Raycheva R, **Kostadinov K**. HTA7 The Price of Innovation – Oncology Treatments Expenditures: Case from Bulgaria. *Value in Health*. 2023;26(6):S260. [doi:10.1016/j.jval.2023.03.1436](https://doi.org/10.1016/j.jval.2023.03.1436)
 
-67. Raycheva R, **Kostadinov K**. HTA69 Delay of Innovative Oncology Treatments - Case From Bulgaria. *Value in Health*. 2022;25(12):S309–S310. [doi:10.1016/j.jval.2022.09.1529](https://doi.org/10.1016/j.jval.2022.09.1529)
+69. Raycheva R, **Kostadinov K**. HTA69 Delay of Innovative Oncology Treatments - Case From Bulgaria. *Value in Health*. 2022;25(12):S309–S310. [doi:10.1016/j.jval.2022.09.1529](https://doi.org/10.1016/j.jval.2022.09.1529)
 
 ## Other scholarly outputs (conference proceedings) (1)
 
-68. Burov A, Dzhambov A, Dimitrova D, Markevych I, **Kostadinov K**, Helbich M, Nieuwenhuijsen M. Reintroduction of Health Impact Assessment in Bulgarian City Planning – Why and How? *AESOP Congress 2025*. 2025:1467–1485. [link](https://archive.aesop-planning.eu/items/13b23e16-2410-40c6-a6df-3976a7457c54)
+70. Burov A, Dzhambov A, Dimitrova D, Markevych I, **Kostadinov K**, Helbich M, Nieuwenhuijsen M. Reintroduction of Health Impact Assessment in Bulgarian City Planning – Why and How? *AESOP Congress 2025*. 2025:1467–1485. ISBN 978-94-6498-185-8. [link](https://archive.aesop-planning.eu/items/13b23e16-2410-40c6-a6df-3976a7457c54)
